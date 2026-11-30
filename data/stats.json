@@ -1,7 +1,7 @@
 {
   "by_cvss_band": {
     "critical": 2421,
-    "high": 9772,
+    "high": 9777,
     "low": 1523,
     "medium": 4170,
     "unknown": 337
@@ -23,7 +23,7 @@
     "IrfanView": 180,
     "Ivanti": 179,
     "Linux": 182,
-    "Microsoft": 1985,
+    "Microsoft": 1986,
     "Novell": 130,
     "Oracle": 542,
     "PDF-XChange": 283,
@@ -58,12 +58,12 @@
     "2026": 1160
   },
   "cve_coverage": 15855,
-  "high_cvss": 12193,
+  "high_cvss": 12198,
   "total_published": 17567,
-  "total_upcoming": 656,
+  "total_upcoming": 661,
   "upcoming_deadline_state": {
-    "due_soon": 57,
-    "future": 405,
-    "past_due": 194
+    "due_soon": 55,
+    "future": 410,
+    "past_due": 196
   }
 }
