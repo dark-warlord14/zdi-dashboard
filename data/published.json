@@ -4710,14 +4710,14 @@
     "zdi_id": "ZDI-26-846"
   },
   {
-    "cve": null,
+    "cve": "CVE-2026-133996",
     "cvss": 7.8,
     "cvss_vector": null,
     "description_snippet": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exi...",
     "kind": "published",
     "published_date": "2026-10-29",
     "title": "MLflow Statsmodels _load_model Deserialization of Untrusted Data Remote Code Execution Vulnerability",
-    "updated_date": "2026-11-19",
+    "updated_date": "2026-11-30",
     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-845/",
     "vendor": "MLflow",
     "vendor_url": null,
@@ -4890,14 +4890,14 @@
     "zdi_id": "ZDI-26-834"
   },
   {
-    "cve": null,
+    "cve": "CVE-2026-136156",
     "cvss": 8.8,
     "cvss_vector": null,
     "description_snippet": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Valkey. Authentication is required to exploit this vulnerability. The specific flaw exists within the handling of the parameters supplied to the PUBLISH message...",
     "kind": "published",
     "published_date": "2026-10-28",
     "title": "Valkey clusterCreatePublishMsgBlock Numeric Truncation Error Remote Code Execution Vulnerability",
-    "updated_date": "2026-10-28",
+    "updated_date": "2026-11-30",
     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-833/",
     "vendor": "Valkey",
     "vendor_url": null,

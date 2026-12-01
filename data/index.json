@@ -5652,7 +5652,7 @@
     "zdi_id": "ZDI-26-846"
   },
   {
-    "cve": null,
+    "cve": "CVE-2026-133996",
     "cvss": 7.8,
     "cvss_vector": null,
     "description_snippet": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exi...",
@@ -5662,7 +5662,7 @@
     "published_date": "2026-10-29",
     "status": "published",
     "title": "MLflow Statsmodels _load_model Deserialization of Untrusted Data Remote Code Execution Vulnerability",
-    "updated_date": "2026-11-19",
+    "updated_date": "2026-11-30",
     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-845/",
     "vendor": "MLflow",
     "vendor_url": null,
@@ -5868,7 +5868,7 @@
     "zdi_id": "ZDI-26-834"
   },
   {
-    "cve": null,
+    "cve": "CVE-2026-136156",
     "cvss": 8.8,
     "cvss_vector": null,
     "description_snippet": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Valkey. Authentication is required to exploit this vulnerability. The specific flaw exists within the handling of the parameters supplied to the PUBLISH message...",
@@ -5878,7 +5878,7 @@
     "published_date": "2026-10-28",
     "status": "published",
     "title": "Valkey clusterCreatePublishMsgBlock Numeric Truncation Error Remote Code Execution Vulnerability",
-    "updated_date": "2026-10-28",
+    "updated_date": "2026-11-30",
     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-833/",
     "vendor": "Valkey",
     "vendor_url": null,
@@ -316206,6 +316206,71 @@
     "zdi_id": "ZDI-05-001"
   },
   {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-03-30",
+    "discoverer": "Nico Yip (@_cyeaa_)",
+    "id": "ZDI-CAN-35824",
+    "kind": "upcoming",
+    "reported_date": "2026-11-30",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-35824"
+  },
+  {
+    "cvss": 9.0,
+    "cvss_vector": "AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-03-30",
+    "discoverer": "Seokgyu Choi",
+    "id": "ZDI-CAN-35840",
+    "kind": "upcoming",
+    "reported_date": "2026-11-30",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-35840"
+  },
+  {
+    "cvss": 5.6,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+    "deadline": "2027-03-30",
+    "discoverer": "parkjunhyun",
+    "id": "ZDI-CAN-35509",
+    "kind": "upcoming",
+    "reported_date": "2026-11-30",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-35509"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-03-30",
+    "discoverer": "parkjunhyun",
+    "id": "ZDI-CAN-35530",
+    "kind": "upcoming",
+    "reported_date": "2026-11-30",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-35530"
+  },
+  {
+    "cvss": 8.8,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-03-30",
+    "discoverer": "parkjunhyun",
+    "id": "ZDI-CAN-37231",
+    "kind": "upcoming",
+    "reported_date": "2026-11-30",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-37231"
+  },
+  {
     "cvss": 7.3,
     "cvss_vector": "AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
     "deadline": "2027-03-29",
@@ -316295,6 +316360,45 @@
     "vendor": "FreeBSD",
     "vendor_url": "https://www.freebsd.org/",
     "zdi_can": "ZDI-CAN-35961"
+  },
+  {
+    "cvss": 8.8,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-03-27",
+    "discoverer": "secuholic",
+    "id": "ZDI-CAN-35362",
+    "kind": "upcoming",
+    "reported_date": "2026-11-27",
+    "status": "upcoming",
+    "vendor": "MariaDB",
+    "vendor_url": null,
+    "zdi_can": "ZDI-CAN-35362"
+  },
+  {
+    "cvss": 7.5,
+    "cvss_vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-03-27",
+    "discoverer": "secuholic",
+    "id": "ZDI-CAN-35444",
+    "kind": "upcoming",
+    "reported_date": "2026-11-27",
+    "status": "upcoming",
+    "vendor": "MariaDB",
+    "vendor_url": null,
+    "zdi_can": "ZDI-CAN-35444"
+  },
+  {
+    "cvss": 7.5,
+    "cvss_vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-03-27",
+    "discoverer": "secuholic",
+    "id": "ZDI-CAN-35355",
+    "kind": "upcoming",
+    "reported_date": "2026-11-27",
+    "status": "upcoming",
+    "vendor": "MariaDB",
+    "vendor_url": null,
+    "zdi_can": "ZDI-CAN-35355"
   },
   {
     "cvss": 4.4,

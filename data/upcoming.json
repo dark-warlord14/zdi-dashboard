@@ -1,5 +1,65 @@
 [
   {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-03-30",
+    "discoverer": "Nico Yip (@_cyeaa_)",
+    "kind": "upcoming",
+    "reported_date": "2026-11-30",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-35824"
+  },
+  {
+    "cvss": 9.0,
+    "cvss_vector": "AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-03-30",
+    "discoverer": "Seokgyu Choi",
+    "kind": "upcoming",
+    "reported_date": "2026-11-30",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-35840"
+  },
+  {
+    "cvss": 5.6,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+    "deadline": "2027-03-30",
+    "discoverer": "parkjunhyun",
+    "kind": "upcoming",
+    "reported_date": "2026-11-30",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-35509"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-03-30",
+    "discoverer": "parkjunhyun",
+    "kind": "upcoming",
+    "reported_date": "2026-11-30",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-35530"
+  },
+  {
+    "cvss": 8.8,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-03-30",
+    "discoverer": "parkjunhyun",
+    "kind": "upcoming",
+    "reported_date": "2026-11-30",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-37231"
+  },
+  {
     "cvss": 7.3,
     "cvss_vector": "AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
     "deadline": "2027-03-29",
@@ -82,6 +142,42 @@
     "vendor": "FreeBSD",
     "vendor_url": "https://www.freebsd.org/",
     "zdi_can": "ZDI-CAN-35961"
+  },
+  {
+    "cvss": 8.8,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-03-27",
+    "discoverer": "secuholic",
+    "kind": "upcoming",
+    "reported_date": "2026-11-27",
+    "status": "upcoming",
+    "vendor": "MariaDB",
+    "vendor_url": null,
+    "zdi_can": "ZDI-CAN-35362"
+  },
+  {
+    "cvss": 7.5,
+    "cvss_vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-03-27",
+    "discoverer": "secuholic",
+    "kind": "upcoming",
+    "reported_date": "2026-11-27",
+    "status": "upcoming",
+    "vendor": "MariaDB",
+    "vendor_url": null,
+    "zdi_can": "ZDI-CAN-35444"
+  },
+  {
+    "cvss": 7.5,
+    "cvss_vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-03-27",
+    "discoverer": "secuholic",
+    "kind": "upcoming",
+    "reported_date": "2026-11-27",
+    "status": "upcoming",
+    "vendor": "MariaDB",
+    "vendor_url": null,
+    "zdi_can": "ZDI-CAN-35355"
   },
   {
     "cvss": 4.4,
