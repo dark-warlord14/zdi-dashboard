@@ -7755,6 +7755,230 @@
     "zdi_can": "ZDI-CAN-25480",
     "zdi_id": "ZDI-26-116"
   },
+  "ZDI-26-1160": {
+    "additional_details": "Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027",
+    "advisory_date": "2026-12-01",
+    "affected_products": [
+      "Fusion"
+    ],
+    "affected_vendors": [
+      "Autodesk"
+    ],
+    "credit": "Berat.\u0130",
+    "cve": "CVE-2026-88911",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-88911",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-09-09 - Vulnerability reported to vendor",
+      "2026-12-01 - Coordinated public release of advisory",
+      "2026-12-01 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1160 ZDI-CAN-33415 Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability 2026-12-01 CVE-2026-88911 https://www.cve.org/CVERecord?id=CVE-2026-88911 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['Autodesk'] ['Fusion'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of F3D files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process. Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027 ['2026-09-09 - Vulnerability reported to vendor', '2026-12-01 - Coordinated public release of advisory', '2026-12-01 - Advisory Updated'] Berat.\u0130 https://www.zerodayinitiative.com/advisories/ZDI-26-1160/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1160/",
+    "title": "Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-01",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of F3D files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-33415",
+    "zdi_id": "ZDI-26-1160"
+  },
+  "ZDI-26-1161": {
+    "additional_details": "Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027",
+    "advisory_date": "2026-12-01",
+    "affected_products": [
+      "Fusion"
+    ],
+    "affected_vendors": [
+      "Autodesk"
+    ],
+    "credit": "Berat.\u0130",
+    "cve": "CVE-2026-88913",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-88913",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-09-09 - Vulnerability reported to vendor",
+      "2026-12-01 - Coordinated public release of advisory",
+      "2026-12-01 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1161 ZDI-CAN-32892 Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability 2026-12-01 CVE-2026-88913 https://www.cve.org/CVERecord?id=CVE-2026-88913 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['Autodesk'] ['Fusion'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of F3D files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process. Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027 ['2026-09-09 - Vulnerability reported to vendor', '2026-12-01 - Coordinated public release of advisory', '2026-12-01 - Advisory Updated'] Berat.\u0130 https://www.zerodayinitiative.com/advisories/ZDI-26-1161/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1161/",
+    "title": "Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-01",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of F3D files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-32892",
+    "zdi_id": "ZDI-26-1161"
+  },
+  "ZDI-26-1162": {
+    "additional_details": "AutomationDirect has issued an update to correct this vulnerability. More details can be found at: https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+    "advisory_date": "2026-12-01",
+    "affected_products": [
+      "C-More EA9"
+    ],
+    "affected_vendors": [
+      "AutomationDirect"
+    ],
+    "credit": "rgod",
+    "cve": "CVE-2026-127280",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-127280",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-06-02 - Vulnerability reported to vendor",
+      "2026-12-01 - Coordinated public release of advisory",
+      "2026-12-01 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1162 ZDI-CAN-27859 AutomationDirect C-More EA9 EAP9 File Parsing Memory Corruption Remote Code Execution Vulnerability 2026-12-01 CVE-2026-127280 https://www.cve.org/CVERecord?id=CVE-2026-127280 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['AutomationDirect'] ['C-More EA9'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of AutomationDirect C-More EA9. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of EAP9 files. The issue results from the lack of proper validation of user-supplied data, which can result in a memory corruption condition. An attacker can leverage this vulnerability to execute code in the context of the current process. AutomationDirect has issued an update to correct this vulnerability. More details can be found at: https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01 ['2026-06-02 - Vulnerability reported to vendor', '2026-12-01 - Coordinated public release of advisory', '2026-12-01 - Advisory Updated'] rgod https://www.zerodayinitiative.com/advisories/ZDI-26-1162/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1162/",
+    "title": "AutomationDirect C-More EA9 EAP9 File Parsing Memory Corruption Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-01",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of AutomationDirect C-More EA9. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of EAP9 files. The issue results from the lack of proper validation of user-supplied data, which can result in a memory corruption condition. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-27859",
+    "zdi_id": "ZDI-26-1162"
+  },
+  "ZDI-26-1163": {
+    "additional_details": "GIMP has issued an update to correct this vulnerability. More details can be found at: https://gitlab.gnome.org/GNOME/gimp/-/commit/22d5f4c13521096cc71a8feb2f40df9774982a63",
+    "advisory_date": "2026-12-01",
+    "affected_products": [
+      "GIMP"
+    ],
+    "affected_vendors": [
+      "GIMP"
+    ],
+    "credit": "Anonymous",
+    "cve": "CVE-2026-134008",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-134008",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-03-31 - Vulnerability reported to vendor",
+      "2026-12-01 - Coordinated public release of advisory",
+      "2026-12-01 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1163 ZDI-CAN-28898 GIMP XPM File Parsing Vulnerable Third-Party Component Remote Code Execution Vulnerability 2026-12-01 CVE-2026-134008 https://www.cve.org/CVERecord?id=CVE-2026-134008 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['GIMP'] ['GIMP'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The issue results from the use of a vulnerable version of libXpm. An attacker can leverage this vulnerability to execute code in the context of the current process. GIMP has issued an update to correct this vulnerability. More details can be found at: https://gitlab.gnome.org/GNOME/gimp/-/commit/22d5f4c13521096cc71a8feb2f40df9774982a63 ['2026-03-31 - Vulnerability reported to vendor', '2026-12-01 - Coordinated public release of advisory', '2026-12-01 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1163/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1163/",
+    "title": "GIMP XPM File Parsing Vulnerable Third-Party Component Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-01",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The issue results from the use of a vulnerable version of libXpm. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-28898",
+    "zdi_id": "ZDI-26-1163"
+  },
+  "ZDI-26-1164": {
+    "additional_details": "Foxit has issued an update to correct this vulnerability. More details can be found at: https://www.foxit.com/support/security-bulletins/",
+    "advisory_date": "2026-12-01",
+    "affected_products": [
+      "PDF Reader"
+    ],
+    "affected_vendors": [
+      "Foxit"
+    ],
+    "credit": "Anonymous",
+    "cve": "CVE-2026-130472",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-130472",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-09-16 - Vulnerability reported to vendor",
+      "2026-12-01 - Coordinated public release of advisory",
+      "2026-12-01 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1164 ZDI-CAN-33991 Foxit PDF Reader PDF File Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability 2026-12-01 CVE-2026-130472 https://www.cve.org/CVERecord?id=CVE-2026-130472 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['Foxit'] ['PDF Reader'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Reader. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process. Foxit has issued an update to correct this vulnerability. More details can be found at: https://www.foxit.com/support/security-bulletins/ ['2026-09-16 - Vulnerability reported to vendor', '2026-12-01 - Coordinated public release of advisory', '2026-12-01 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1164/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1164/",
+    "title": "Foxit PDF Reader PDF File Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-01",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Reader. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-33991",
+    "zdi_id": "ZDI-26-1164"
+  },
+  "ZDI-26-1165": {
+    "additional_details": "Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50489",
+    "advisory_date": "2026-12-01",
+    "affected_products": [
+      "Windows"
+    ],
+    "affected_vendors": [
+      "Microsoft"
+    ],
+    "credit": "Marcin Wiazowski",
+    "cve": "CVE-2026-50489",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-50489",
+    "cvss": 8.8,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-05-21 - Vulnerability reported to vendor",
+      "2026-12-01 - Coordinated public release of advisory",
+      "2026-12-01 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1165 ZDI-CAN-31308 (Pwn2Own) Microsoft Windows win32kfull Heap-based Buffer Overflow Local Privilege Escalation Vulnerability 2026-12-01 CVE-2026-50489 https://www.cve.org/CVERecord?id=CVE-2026-50489 8.8 AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H ['Microsoft'] ['Windows'] This vulnerability allows local attackers to escalate privileges on affected installations of Microsoft Windows. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the win32kfull driver. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM. Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50489 ['2026-05-21 - Vulnerability reported to vendor', '2026-12-01 - Coordinated public release of advisory', '2026-12-01 - Advisory Updated'] Marcin Wiazowski https://www.zerodayinitiative.com/advisories/ZDI-26-1165/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1165/",
+    "title": "(Pwn2Own) Microsoft Windows win32kfull Heap-based Buffer Overflow Local Privilege Escalation Vulnerability",
+    "updated_date": "2026-12-01",
+    "vulnerability_details": "This vulnerability allows local attackers to escalate privileges on affected installations of Microsoft Windows. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the win32kfull driver. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.",
+    "zdi_can": "ZDI-CAN-31308",
+    "zdi_id": "ZDI-26-1165"
+  },
+  "ZDI-26-1166": {
+    "additional_details": "Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html",
+    "advisory_date": "2026-12-01",
+    "affected_products": [
+      "Autonomous AI Database"
+    ],
+    "affected_vendors": [
+      "Oracle"
+    ],
+    "credit": "sangoo jeong and crixer(@pwning_me)",
+    "cve": "CVE-2026-114849",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-114849",
+    "cvss": 5.3,
+    "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-11-13 - Vulnerability reported to vendor",
+      "2026-12-01 - Coordinated public release of advisory",
+      "2026-12-01 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1166 ZDI-CAN-36374 Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability 2026-12-01 CVE-2026-114849 https://www.cve.org/CVERecord?id=CVE-2026-114849 5.3 AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N ['Oracle'] ['Autonomous AI Database'] This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of APEX page items. The issue results from the lack of authorization prior to allowing access to functionality. An attacker can leverage this vulnerability to disclose information in the context of the database. Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html ['2026-11-13 - Vulnerability reported to vendor', '2026-12-01 - Coordinated public release of advisory', '2026-12-01 - Advisory Updated'] sangoo jeong and crixer(@pwning_me) https://www.zerodayinitiative.com/advisories/ZDI-26-1166/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1166/",
+    "title": "Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability",
+    "updated_date": "2026-12-01",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of APEX page items. The issue results from the lack of authorization prior to allowing access to functionality. An attacker can leverage this vulnerability to disclose information in the context of the database.",
+    "zdi_can": "ZDI-CAN-36374",
+    "zdi_id": "ZDI-26-1166"
+  },
+  "ZDI-26-1167": {
+    "additional_details": "Apache has issued an update to correct this vulnerability. More details can be found at: https://lists.apache.org/thread/wy2qgxxvzgb90c1z1c0704zf2py72zdz",
+    "advisory_date": "2026-12-01",
+    "affected_products": [
+      "Pinot"
+    ],
+    "affected_vendors": [
+      "Apache"
+    ],
+    "credit": "pl4tyz",
+    "cve": "CVE-2026-134858",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-134858",
+    "cvss": 6.5,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-05-28 - Vulnerability reported to vendor",
+      "2026-12-01 - Coordinated public release of advisory",
+      "2026-12-01 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1167 ZDI-CAN-28625 Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability 2026-12-01 CVE-2026-134858 https://www.cve.org/CVERecord?id=CVE-2026-134858 6.5 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N ['Apache'] ['Pinot'] This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The specific flaw exists within the copyToLocalFile method. The issue results from an exposed dangerous method. An attacker can leverage this vulnerability to disclose information in the context of the service account. Apache has issued an update to correct this vulnerability. More details can be found at: https://lists.apache.org/thread/wy2qgxxvzgb90c1z1c0704zf2py72zdz ['2026-05-28 - Vulnerability reported to vendor', '2026-12-01 - Coordinated public release of advisory', '2026-12-01 - Advisory Updated'] pl4tyz https://www.zerodayinitiative.com/advisories/ZDI-26-1167/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1167/",
+    "title": "Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability",
+    "updated_date": "2026-12-01",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The specific flaw exists within the copyToLocalFile method. The issue results from an exposed dangerous method. An attacker can leverage this vulnerability to disclose information in the context of the service account.",
+    "zdi_can": "ZDI-CAN-28625",
+    "zdi_id": "ZDI-26-1167"
+  },
   "ZDI-26-117": {
     "additional_details": "RustDesk has issued an update to correct this vulnerability. More details can be found at: https://github.com/rustdesk/rustdesk/pull/13736",
     "advisory_date": "2026-02-19",
