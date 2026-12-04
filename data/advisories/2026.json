@@ -7979,6 +7979,62 @@
     "zdi_can": "ZDI-CAN-28625",
     "zdi_id": "ZDI-26-1167"
   },
+  "ZDI-26-1168": {
+    "additional_details": "AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "Cyber Backup"
+    ],
+    "affected_vendors": [
+      "AOMEI"
+    ],
+    "credit": "Anonymous",
+    "cve": "CVE-2026-131823",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-131823",
+    "cvss": 8.8,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-02-25 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1168 ZDI-CAN-27906 AOMEI Cyber Backup Hardcoded Cryptographic Key Privilege Escalation Vulnerability 2026-12-03 CVE-2026-131823 https://www.cve.org/CVERecord?id=CVE-2026-131823 8.8 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H ['AOMEI'] ['Cyber Backup'] This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup. Authentication is required to exploit this vulnerability. The specific flaw exists within the handling of JWT tokens. The issue results from the use of a hardcoded cryptographic key. An attacker can leverage this vulnerability to escalate privileges to an administrator account. AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html ['2026-02-25 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1168/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1168/",
+    "title": "AOMEI Cyber Backup Hardcoded Cryptographic Key Privilege Escalation Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup. Authentication is required to exploit this vulnerability. The specific flaw exists within the handling of JWT tokens. The issue results from the use of a hardcoded cryptographic key. An attacker can leverage this vulnerability to escalate privileges to an administrator account.",
+    "zdi_can": "ZDI-CAN-27906",
+    "zdi_id": "ZDI-26-1168"
+  },
+  "ZDI-26-1169": {
+    "additional_details": "AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "Cyber Backup"
+    ],
+    "affected_vendors": [
+      "AOMEI"
+    ],
+    "credit": "Bobby Gould (@bobbygould5) of Trend Zero Day Initiative",
+    "cve": "CVE-2026-131824",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-131824",
+    "cvss": 7.5,
+    "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-02-25 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1169 ZDI-CAN-28568 AOMEI Cyber Backup AOMEIApiGateway Directory Traversal Information Disclosure Vulnerability 2026-12-03 CVE-2026-131824 https://www.cve.org/CVERecord?id=CVE-2026-131824 7.5 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N ['AOMEI'] ['Cyber Backup'] This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability. The specific flaw exists within the AOMEIApiGateway service. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to disclose information in the context of SYSTEM. AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html ['2026-02-25 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] Bobby Gould (@bobbygould5) of Trend Zero Day Initiative https://www.zerodayinitiative.com/advisories/ZDI-26-1169/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1169/",
+    "title": "AOMEI Cyber Backup AOMEIApiGateway Directory Traversal Information Disclosure Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability. The specific flaw exists within the AOMEIApiGateway service. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to disclose information in the context of SYSTEM.",
+    "zdi_can": "ZDI-CAN-28568",
+    "zdi_id": "ZDI-26-1169"
+  },
   "ZDI-26-117": {
     "additional_details": "RustDesk has issued an update to correct this vulnerability. More details can be found at: https://github.com/rustdesk/rustdesk/pull/13736",
     "advisory_date": "2026-02-19",
@@ -8007,6 +8063,286 @@
     "zdi_can": "ZDI-CAN-27909",
     "zdi_id": "ZDI-26-117"
   },
+  "ZDI-26-1170": {
+    "additional_details": "AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "Cyber Backup"
+    ],
+    "affected_vendors": [
+      "AOMEI"
+    ],
+    "credit": "Anonymous",
+    "cve": "CVE-2026-131825",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-131825",
+    "cvss": 4.9,
+    "cvss_vector": "AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-09-03 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1170 ZDI-CAN-28931 AOMEI Cyber Backup explorer Directory Traversal Information Disclosure Vulnerability 2026-12-03 CVE-2026-131825 https://www.cve.org/CVERecord?id=CVE-2026-131825 4.9 AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N ['AOMEI'] ['Cyber Backup'] This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the explorer endpoint. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to disclose information in the context of SYSTEM. AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html ['2026-09-03 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1170/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1170/",
+    "title": "AOMEI Cyber Backup explorer Directory Traversal Information Disclosure Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the explorer endpoint. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to disclose information in the context of SYSTEM.",
+    "zdi_can": "ZDI-CAN-28931",
+    "zdi_id": "ZDI-26-1170"
+  },
+  "ZDI-26-1171": {
+    "additional_details": "AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "Cyber Backup"
+    ],
+    "affected_vendors": [
+      "AOMEI"
+    ],
+    "credit": "Anonymous",
+    "cve": "CVE-2026-131826",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-131826",
+    "cvss": 8.6,
+    "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+    "disclosure_timeline": [
+      "2026-09-03 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1171 ZDI-CAN-28930 AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability 2026-12-03 CVE-2026-131826 https://www.cve.org/CVERecord?id=CVE-2026-131826 8.6 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L ['AOMEI'] ['Cyber Backup'] This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of the username parameter provided to the login endpoint. The issue results from the lack of proper validation of a user-supplied string before using it to construct SQL queries. An attacker can leverage this vulnerability to bypass authentication on the system. AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html ['2026-09-03 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1171/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1171/",
+    "title": "AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of the username parameter provided to the login endpoint. The issue results from the lack of proper validation of a user-supplied string before using it to construct SQL queries. An attacker can leverage this vulnerability to bypass authentication on the system.",
+    "zdi_can": "ZDI-CAN-28930",
+    "zdi_id": "ZDI-26-1171"
+  },
+  "ZDI-26-1172": {
+    "additional_details": "Apple has issued an update to correct this vulnerability. More details can be found at: https://support.apple.com/149521",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "macOS"
+    ],
+    "affected_vendors": [
+      "Apple"
+    ],
+    "credit": "Musaab Khan (@bxff)",
+    "cve": "CVE-2026-113953",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-113953",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-06-23 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1172 ZDI-CAN-31561 Apple macOS USD Integer Overflow Remote Code Execution Vulnerability 2026-12-03 CVE-2026-113953 https://www.cve.org/CVERecord?id=CVE-2026-113953 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['Apple'] ['macOS'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The specific flaw exists within the USD library. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before allocating a buffer. An attacker can leverage this vulnerability to execute code in the context of the current process. Apple has issued an update to correct this vulnerability. More details can be found at: https://support.apple.com/149521 ['2026-06-23 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] Musaab Khan (@bxff) https://www.zerodayinitiative.com/advisories/ZDI-26-1172/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1172/",
+    "title": "Apple macOS USD Integer Overflow Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The specific flaw exists within the USD library. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before allocating a buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-31561",
+    "zdi_id": "ZDI-26-1172"
+  },
+  "ZDI-26-1173": {
+    "additional_details": "LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-101351",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "LibreOffice"
+    ],
+    "affected_vendors": [
+      "LibreOffice"
+    ],
+    "credit": "truff",
+    "cve": "CVE-2026-101351",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-101351",
+    "cvss": 3.3,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-04-23 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1173 ZDI-CAN-29454 LibreOffice PICT Image Parsing Uninitialized Memory Information Disclosure Vulnerability 2026-12-03 CVE-2026-101351 https://www.cve.org/CVERecord?id=CVE-2026-101351 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N ['LibreOffice'] ['LibreOffice'] This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of PICT images within ODT files. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process. LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-101351 ['2026-04-23 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] truff https://www.zerodayinitiative.com/advisories/ZDI-26-1173/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1173/",
+    "title": "LibreOffice PICT Image Parsing Uninitialized Memory Information Disclosure Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of PICT images within ODT files. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-29454",
+    "zdi_id": "ZDI-26-1173"
+  },
+  "ZDI-26-1174": {
+    "additional_details": "LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-101353",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "LibreOffice"
+    ],
+    "affected_vendors": [
+      "LibreOffice"
+    ],
+    "credit": "truff",
+    "cve": "CVE-2026-101353",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-101353",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-07-03 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1174 ZDI-CAN-31151 LibreOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability 2026-12-03 CVE-2026-101353 https://www.cve.org/CVERecord?id=CVE-2026-101353 7.8 AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H ['LibreOffice'] ['LibreOffice'] This vulnerability allows remote attackers to create arbitrary files on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the use of HyperSQL. By performing actions in HyperSQL, an attacker can create arbitrary files. An attacker can leverage this vulnerability to execute arbitrary code in the context of the current user. LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-101353 ['2026-07-03 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] truff https://www.zerodayinitiative.com/advisories/ZDI-26-1174/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1174/",
+    "title": "LibreOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to create arbitrary files on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the use of HyperSQL. By performing actions in HyperSQL, an attacker can create arbitrary files. An attacker can leverage this vulnerability to execute arbitrary code in the context of the current user.",
+    "zdi_can": "ZDI-CAN-31151",
+    "zdi_id": "ZDI-26-1174"
+  },
+  "ZDI-26-1175": {
+    "additional_details": "OpenOffice has issued an update to correct this vulnerability. More details can be found at: https://lists.apache.org/thread/99kjogblwjjfxns6vnzrnkrgx2lokjoj",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "OpenOffice"
+    ],
+    "affected_vendors": [
+      "OpenOffice"
+    ],
+    "credit": "truff",
+    "cve": "CVE-2026-90625",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-90625",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-11-06 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1175 ZDI-CAN-36841 OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability 2026-12-03 CVE-2026-90625 https://www.cve.org/CVERecord?id=CVE-2026-90625 7.8 AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H ['OpenOffice'] ['OpenOffice'] This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the use of HyperSQL. By performing actions in HyperSQL, an attacker can create arbitrary files. An attacker can leverage this vulnerability to execute arbitrary code in the context of the current user. OpenOffice has issued an update to correct this vulnerability. More details can be found at: https://lists.apache.org/thread/99kjogblwjjfxns6vnzrnkrgx2lokjoj ['2026-11-06 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] truff https://www.zerodayinitiative.com/advisories/ZDI-26-1175/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1175/",
+    "title": "OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the use of HyperSQL. By performing actions in HyperSQL, an attacker can create arbitrary files. An attacker can leverage this vulnerability to execute arbitrary code in the context of the current user.",
+    "zdi_can": "ZDI-CAN-36841",
+    "zdi_id": "ZDI-26-1175"
+  },
+  "ZDI-26-1176": {
+    "additional_details": "LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-5202",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "LibreOffice"
+    ],
+    "affected_vendors": [
+      "LibreOffice"
+    ],
+    "credit": "Anonymous",
+    "cve": "CVE-2026-5202",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-5202",
+    "cvss": 3.3,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-07-03 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1176 ZDI-CAN-30609 LibreOffice Writer NTLM Response Information Disclosure Vulnerability 2026-12-03 CVE-2026-5202 https://www.cve.org/CVERecord?id=CVE-2026-5202 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N ['LibreOffice'] ['LibreOffice'] This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of embedded media. The issue results from the lack of proper input validation. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user. LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-5202 ['2026-07-03 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1176/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1176/",
+    "title": "LibreOffice Writer NTLM Response Information Disclosure Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of embedded media. The issue results from the lack of proper input validation. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.",
+    "zdi_can": "ZDI-CAN-30609",
+    "zdi_id": "ZDI-26-1176"
+  },
+  "ZDI-26-1177": {
+    "additional_details": "LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-101352",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "LibreOffice"
+    ],
+    "affected_vendors": [
+      "LibreOffice"
+    ],
+    "credit": "truff",
+    "cve": "CVE-2026-101352",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-101352",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-06-26 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1177 ZDI-CAN-31152 LibreOffice Configuration2 Insufficient UI Warning Remote Code Execution Vulnerability 2026-12-03 CVE-2026-101352 https://www.cve.org/CVERecord?id=CVE-2026-101352 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['LibreOffice'] ['LibreOffice'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of per-document user interface customizations. The user interface fails to warn the user of unsafe actions. An attacker can leverage this vulnerability to execute code in the context of the current user. LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-101352 ['2026-06-26 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] truff https://www.zerodayinitiative.com/advisories/ZDI-26-1177/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1177/",
+    "title": "LibreOffice Configuration2 Insufficient UI Warning Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of per-document user interface customizations. The user interface fails to warn the user of unsafe actions. An attacker can leverage this vulnerability to execute code in the context of the current user.",
+    "zdi_can": "ZDI-CAN-31152",
+    "zdi_id": "ZDI-26-1177"
+  },
+  "ZDI-26-1178": {
+    "additional_details": "LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-98100",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "LibreOffice"
+    ],
+    "affected_vendors": [
+      "LibreOffice"
+    ],
+    "credit": "Anonymous",
+    "cve": "CVE-2026-98100",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-98100",
+    "cvss": 2.5,
+    "cvss_vector": "AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-06-17 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1178 ZDI-CAN-31053 LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability 2026-12-03 CVE-2026-98100 https://www.cve.org/CVERecord?id=CVE-2026-98100 2.5 AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N ['LibreOffice'] ['LibreOffice'] This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The specific flaw exists within the parsing of HWP files. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this vulnerability to disclose information in the context of the current process. LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-98100 ['2026-06-17 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1178/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1178/",
+    "title": "LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The specific flaw exists within the parsing of HWP files. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this vulnerability to disclose information in the context of the current process.",
+    "zdi_can": "ZDI-CAN-31053",
+    "zdi_id": "ZDI-26-1178"
+  },
+  "ZDI-26-1179": {
+    "additional_details": "LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-84234",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "LibreOffice"
+    ],
+    "affected_vendors": [
+      "LibreOffice"
+    ],
+    "credit": "Anonymous",
+    "cve": "CVE-2026-84234",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-84234",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-07-09 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1179 ZDI-CAN-31076 LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability 2026-12-03 CVE-2026-84234 https://www.cve.org/CVERecord?id=CVE-2026-84234 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['LibreOffice'] ['LibreOffice'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of PNG images within PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the current user. LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-84234 ['2026-07-09 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1179/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1179/",
+    "title": "LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of PNG images within PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the current user.",
+    "zdi_can": "ZDI-CAN-31076",
+    "zdi_id": "ZDI-26-1179"
+  },
   "ZDI-26-118": {
     "additional_details": "GIMP has issued an update to correct this vulnerability. More details can be found at: https://gitlab.gnome.org/GNOME/gimp/-/merge_requests/2569/diffs?commit_id=112a5e038f0646eae5ae314988ec074433d2b365",
     "advisory_date": "2026-02-19",
@@ -8034,6 +8370,62 @@
     "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of PGM files. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this vulnerability to execute code in the context of the current process.",
     "zdi_can": "ZDI-CAN-28158",
     "zdi_id": "ZDI-26-118"
+  },
+  "ZDI-26-1180": {
+    "additional_details": "FreeBSD has issued an update to correct this vulnerability. More details can be found at: https://www.freebsd.org/security/advisories/FreeBSD-SA-26:101.setrlimit.asc",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "Kernel"
+    ],
+    "affected_vendors": [
+      "FreeBSD"
+    ],
+    "credit": "tsune of GMO Cybersecurity by IERAE, inc.",
+    "cve": "CVE-2026-127760",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-127760",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-11-27 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1180 ZDI-CAN-35961 FreeBSD Kernel Resource Limit Use-After-Free Local Privilege Escalation Vulnerability 2026-12-03 CVE-2026-127760 https://www.cve.org/CVERecord?id=CVE-2026-127760 7.8 AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H ['FreeBSD'] ['Kernel'] This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the kern_proc_setrlimit function. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel. FreeBSD has issued an update to correct this vulnerability. More details can be found at: https://www.freebsd.org/security/advisories/FreeBSD-SA-26:101.setrlimit.asc ['2026-11-27 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] tsune of GMO Cybersecurity by IERAE, inc. https://www.zerodayinitiative.com/advisories/ZDI-26-1180/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1180/",
+    "title": "FreeBSD Kernel Resource Limit Use-After-Free Local Privilege Escalation Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the kern_proc_setrlimit function. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.",
+    "zdi_can": "ZDI-CAN-35961",
+    "zdi_id": "ZDI-26-1180"
+  },
+  "ZDI-26-1181": {
+    "additional_details": "FreeBSD has issued an update to correct this vulnerability. More details can be found at: https://www.freebsd.org/security/advisories/FreeBSD-SA-26:100.unix.asc",
+    "advisory_date": "2026-12-03",
+    "affected_products": [
+      "Kernel"
+    ],
+    "affected_vendors": [
+      "FreeBSD"
+    ],
+    "credit": "tsune of GMO Cybersecurity by IERAE, inc.",
+    "cve": "CVE-2026-127759",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-127759",
+    "cvss": 8.8,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-11-27 - Vulnerability reported to vendor",
+      "2026-12-03 - Coordinated public release of advisory",
+      "2026-12-03 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1181 ZDI-CAN-35324 FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability 2026-12-03 CVE-2026-127759 https://www.cve.org/CVERecord?id=CVE-2026-127759 8.8 AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H ['FreeBSD'] ['Kernel'] This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the handling of MSG_PEEK requests on AF_UNIX datagram sockets. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel. FreeBSD has issued an update to correct this vulnerability. More details can be found at: https://www.freebsd.org/security/advisories/FreeBSD-SA-26:100.unix.asc ['2026-11-27 - Vulnerability reported to vendor', '2026-12-03 - Coordinated public release of advisory', '2026-12-03 - Advisory Updated'] tsune of GMO Cybersecurity by IERAE, inc. https://www.zerodayinitiative.com/advisories/ZDI-26-1181/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1181/",
+    "title": "FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability",
+    "updated_date": "2026-12-03",
+    "vulnerability_details": "This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the handling of MSG_PEEK requests on AF_UNIX datagram sockets. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.",
+    "zdi_can": "ZDI-CAN-35324",
+    "zdi_id": "ZDI-26-1181"
   },
   "ZDI-26-119": {
     "additional_details": "GIMP has issued an update to correct this vulnerability. More details can be found at: https://gitlab.gnome.org/GNOME/gimp/-/commit/68b27dfb1cbd9b3f22d7fa624dbab8647ee5f275",

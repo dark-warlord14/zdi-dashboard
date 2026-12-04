@@ -1,5 +1,293 @@
 [
   {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "Phan Vinh Khang of Viettel Cyber Security",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "NVIDIA",
+    "vendor_url": "https://www.nvidia.com/en-us/",
+    "zdi_can": "ZDI-CAN-33287"
+  },
+  {
+    "cvss": 7.5,
+    "cvss_vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "Petals and GusBTC",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "Samba",
+    "vendor_url": "https://www.samba.org/",
+    "zdi_can": "ZDI-CAN-36879"
+  },
+  {
+    "cvss": 3.1,
+    "cvss_vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+    "deadline": "2027-04-02",
+    "discoverer": "Petals and Gus",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "Samba",
+    "vendor_url": "https://www.samba.org/",
+    "zdi_can": "ZDI-CAN-37896"
+  },
+  {
+    "cvss": 7.5,
+    "cvss_vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "Petals and Gus",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "Samba",
+    "vendor_url": "https://www.samba.org/",
+    "zdi_can": "ZDI-CAN-36876"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "zKltch",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "Delta Electronics",
+    "vendor_url": "https://www.deltaww.com/",
+    "zdi_can": "ZDI-CAN-32999"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "ub1cu0",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "Delta Electronics",
+    "vendor_url": "https://www.deltaww.com/",
+    "zdi_can": "ZDI-CAN-32509"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "ub1cu0",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "Delta Electronics",
+    "vendor_url": "https://www.deltaww.com/",
+    "zdi_can": "ZDI-CAN-32447"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "Andy Niu of TrendAI Research",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "Microsoft",
+    "vendor_url": "https://www.microsoft.com",
+    "zdi_can": "ZDI-CAN-37898"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "ub1cu0",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "Delta Electronics",
+    "vendor_url": "https://www.deltaww.com/",
+    "zdi_can": "ZDI-CAN-32430"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "Minse Kim (@s3min141)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-35678"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "Minse Kim (@s3min141)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36160"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "Anonymous",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-35600"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "Connor Kastner (ret2c)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36221"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "WonJoon Hwang (@joon1337)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36397"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "tracenull",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36273"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "Anonymous",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-35577"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "tracenull",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36276"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "WonJoon Hwang (@joon1337)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36267"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "tracenull",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36279"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "WonJoon Hwang (@joon1337)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36238"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "GR3Y",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36424"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "WonJoon Hwang (@joon1337)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36311"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "parkjunhyun",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-36312"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-02",
+    "discoverer": "Minse Kim (@s3min141)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-03",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36299"
+  },
+  {
     "cvss": 8.2,
     "cvss_vector": "AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
     "deadline": "2027-04-01",
@@ -214,30 +502,6 @@
     "vendor": "OpenPrinting",
     "vendor_url": "http://www.openprinting.org/",
     "zdi_can": "ZDI-CAN-34536"
-  },
-  {
-    "cvss": 8.8,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "deadline": "2027-03-27",
-    "discoverer": "tsune of GMO Cybersecurity by IERAE, inc.",
-    "kind": "upcoming",
-    "reported_date": "2026-11-27",
-    "status": "upcoming",
-    "vendor": "FreeBSD",
-    "vendor_url": "https://www.freebsd.org/",
-    "zdi_can": "ZDI-CAN-35324"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "deadline": "2027-03-27",
-    "discoverer": "tsune of GMO Cybersecurity by IERAE, inc.",
-    "kind": "upcoming",
-    "reported_date": "2026-11-27",
-    "status": "upcoming",
-    "vendor": "FreeBSD",
-    "vendor_url": "https://www.freebsd.org/",
-    "zdi_can": "ZDI-CAN-35961"
   },
   {
     "cvss": 8.8,
@@ -4860,18 +5124,6 @@
     "zdi_can": "ZDI-CAN-31571"
   },
   {
-    "cvss": 4.9,
-    "cvss_vector": "AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
-    "deadline": "2027-01-01",
-    "discoverer": "Anonymous",
-    "kind": "upcoming",
-    "reported_date": "2026-09-03",
-    "status": "upcoming",
-    "vendor": "AOMEI",
-    "vendor_url": "https://www.aomeitech.com/",
-    "zdi_can": "ZDI-CAN-28931"
-  },
-  {
     "cvss": 7.8,
     "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "deadline": "2027-01-01",
@@ -6264,18 +6516,6 @@
     "zdi_can": "ZDI-CAN-31097"
   },
   {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-11-06",
-    "discoverer": "Anonymous",
-    "kind": "upcoming",
-    "reported_date": "2026-07-09",
-    "status": "upcoming",
-    "vendor": "LibreOffice",
-    "vendor_url": "https://www.libreoffice.org/about-us/security/",
-    "zdi_can": "ZDI-CAN-31076"
-  },
-  {
     "cvss": 8.8,
     "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "deadline": "2026-11-04",
@@ -6298,30 +6538,6 @@
     "vendor": "Linux",
     "vendor_url": "https://www.linux.org/",
     "zdi_can": "ZDI-CAN-31739"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2026-10-31",
-    "discoverer": "truff",
-    "kind": "upcoming",
-    "reported_date": "2026-07-03",
-    "status": "upcoming",
-    "vendor": "LibreOffice",
-    "vendor_url": "https://www.libreoffice.org/about-us/security/",
-    "zdi_can": "ZDI-CAN-31151"
-  },
-  {
-    "cvss": 3.3,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
-    "deadline": "2026-10-31",
-    "discoverer": "Anonymous",
-    "kind": "upcoming",
-    "reported_date": "2026-07-03",
-    "status": "upcoming",
-    "vendor": "LibreOffice",
-    "vendor_url": "https://www.libreoffice.org/about-us/security/",
-    "zdi_can": "ZDI-CAN-30609"
   },
   {
     "cvss": 8.4,
@@ -6370,18 +6586,6 @@
     "vendor": "Wibu-Systems",
     "vendor_url": "https://www.wibu.com/",
     "zdi_can": "ZDI-CAN-30087"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-10-24",
-    "discoverer": "truff",
-    "kind": "upcoming",
-    "reported_date": "2026-06-26",
-    "status": "upcoming",
-    "vendor": "LibreOffice",
-    "vendor_url": "https://www.libreoffice.org/about-us/security/",
-    "zdi_can": "ZDI-CAN-31152"
   },
   {
     "cvss": 8.8,
@@ -6504,18 +6708,6 @@
     "zdi_can": "ZDI-CAN-29962"
   },
   {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-10-21",
-    "discoverer": "Musaab Khan (@bxff)",
-    "kind": "upcoming",
-    "reported_date": "2026-06-23",
-    "status": "upcoming",
-    "vendor": "Apple",
-    "vendor_url": "https://www.apple.com",
-    "zdi_can": "ZDI-CAN-31561"
-  },
-  {
     "cvss": 7.1,
     "cvss_vector": "AV:A/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "deadline": "2026-10-21",
@@ -6586,18 +6778,6 @@
     "vendor": "DLR-RM",
     "vendor_url": "https://www.dlr.de/en/rm",
     "zdi_can": "ZDI-CAN-30132"
-  },
-  {
-    "cvss": 2.5,
-    "cvss_vector": "AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
-    "deadline": "2026-10-15",
-    "discoverer": "Anonymous",
-    "kind": "upcoming",
-    "reported_date": "2026-06-17",
-    "status": "upcoming",
-    "vendor": "LibreOffice",
-    "vendor_url": "https://www.libreoffice.org/about-us/security/",
-    "zdi_can": "ZDI-CAN-31053"
   },
   {
     "cvss": 7.3,
@@ -6984,18 +7164,6 @@
     "zdi_can": "ZDI-CAN-28519"
   },
   {
-    "cvss": 3.3,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
-    "deadline": "2026-08-21",
-    "discoverer": "truff",
-    "kind": "upcoming",
-    "reported_date": "2026-04-23",
-    "status": "upcoming",
-    "vendor": "LibreOffice",
-    "vendor_url": "https://www.libreoffice.org/about-us/security/",
-    "zdi_can": "ZDI-CAN-29454"
-  },
-  {
     "cvss": 8.4,
     "cvss_vector": "AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "deadline": "2026-08-20",
@@ -7366,30 +7534,6 @@
     "vendor": "Linux",
     "vendor_url": "https://www.linux.org/",
     "zdi_can": "ZDI-CAN-29132"
-  },
-  {
-    "cvss": 8.8,
-    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2026-06-25",
-    "discoverer": "Anonymous",
-    "kind": "upcoming",
-    "reported_date": "2026-02-25",
-    "status": "upcoming",
-    "vendor": "AOMEI",
-    "vendor_url": "https://www.aomeitech.com/",
-    "zdi_can": "ZDI-CAN-27906"
-  },
-  {
-    "cvss": 7.5,
-    "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-    "deadline": "2026-06-25",
-    "discoverer": "Bobby Gould (@bobbygould5) of Trend Zero Day Initiative",
-    "kind": "upcoming",
-    "reported_date": "2026-02-25",
-    "status": "upcoming",
-    "vendor": "AOMEI",
-    "vendor_url": "https://www.aomeitech.com/",
-    "zdi_can": "ZDI-CAN-28568"
   },
   {
     "cvss": 9.8,
