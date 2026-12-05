@@ -316602,6 +316602,84 @@
     "zdi_id": "ZDI-05-001"
   },
   {
+    "cvss": 8.1,
+    "cvss_vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-03",
+    "discoverer": "Yves Bieri (@yves_bieri) of Xint (@xint_official)",
+    "id": "ZDI-CAN-38324",
+    "kind": "upcoming",
+    "reported_date": "2026-12-04",
+    "status": "upcoming",
+    "vendor": "Oracle",
+    "vendor_url": "https://www.oracle.com",
+    "zdi_can": "ZDI-CAN-38324"
+  },
+  {
+    "cvss": 5.4,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
+    "deadline": "2027-04-03",
+    "discoverer": "fb31f50d9f833893b4d6032401f448568f3861e3897b5c7fceaac96fe3bb4859",
+    "id": "ZDI-CAN-34424",
+    "kind": "upcoming",
+    "reported_date": "2026-12-04",
+    "status": "upcoming",
+    "vendor": "Oracle",
+    "vendor_url": "https://www.oracle.com",
+    "zdi_can": "ZDI-CAN-34424"
+  },
+  {
+    "cvss": 8.8,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-03",
+    "discoverer": "Opus 4.8 driven by 06fe5fd2bc53027c4a3b7e395af0b850e7b8a044",
+    "id": "ZDI-CAN-34047",
+    "kind": "upcoming",
+    "reported_date": "2026-12-04",
+    "status": "upcoming",
+    "vendor": "Quest",
+    "vendor_url": null,
+    "zdi_can": "ZDI-CAN-34047"
+  },
+  {
+    "cvss": 7.3,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+    "deadline": "2027-04-03",
+    "discoverer": "Vladislav Berghici & Axel Mierczuk of 1Password Research",
+    "id": "ZDI-CAN-36564",
+    "kind": "upcoming",
+    "reported_date": "2026-12-04",
+    "status": "upcoming",
+    "vendor": "Microsoft",
+    "vendor_url": "https://www.microsoft.com",
+    "zdi_can": "ZDI-CAN-36564"
+  },
+  {
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-03",
+    "discoverer": "Manan Patel (0xManan)",
+    "id": "ZDI-CAN-35223",
+    "kind": "upcoming",
+    "reported_date": "2026-12-04",
+    "status": "upcoming",
+    "vendor": "llama.cpp",
+    "vendor_url": "https://github.com/ggerganov/llama.cpp",
+    "zdi_can": "ZDI-CAN-35223"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-03",
+    "discoverer": "Tim Hemingway",
+    "id": "ZDI-CAN-33180",
+    "kind": "upcoming",
+    "reported_date": "2026-12-04",
+    "status": "upcoming",
+    "vendor": "Schneider Electric",
+    "vendor_url": "https://www.schneider-electric.us",
+    "zdi_can": "ZDI-CAN-33180"
+  },
+  {
     "cvss": 7.8,
     "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "deadline": "2027-04-02",
@@ -318955,32 +319033,6 @@
     "zdi_can": "ZDI-CAN-34742"
   },
   {
-    "cvss": 8.8,
-    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2027-03-07",
-    "discoverer": "JINU KIM (@uz56764)",
-    "id": "ZDI-CAN-33193",
-    "kind": "upcoming",
-    "reported_date": "2026-11-07",
-    "status": "upcoming",
-    "vendor": "MariaDB",
-    "vendor_url": null,
-    "zdi_can": "ZDI-CAN-33193"
-  },
-  {
-    "cvss": 7.1,
-    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H",
-    "deadline": "2027-03-07",
-    "discoverer": "Tran Viet Hoang",
-    "id": "ZDI-CAN-33781",
-    "kind": "upcoming",
-    "reported_date": "2026-11-07",
-    "status": "upcoming",
-    "vendor": "MariaDB",
-    "vendor_url": null,
-    "zdi_can": "ZDI-CAN-33781"
-  },
-  {
     "cvss": 7.8,
     "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "deadline": "2027-03-07",
@@ -318992,19 +319044,6 @@
     "vendor": "Microsoft",
     "vendor_url": "https://www.microsoft.com",
     "zdi_can": "ZDI-CAN-32673"
-  },
-  {
-    "cvss": 8.8,
-    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2027-03-07",
-    "discoverer": "Connor Kastner (ret2c)",
-    "id": "ZDI-CAN-33790",
-    "kind": "upcoming",
-    "reported_date": "2026-11-07",
-    "status": "upcoming",
-    "vendor": "MariaDB",
-    "vendor_url": null,
-    "zdi_can": "ZDI-CAN-33790"
   },
   {
     "cvss": 8.8,
@@ -321334,19 +321373,6 @@
     "zdi_can": "ZDI-CAN-32552"
   },
   {
-    "cvss": 5.9,
-    "cvss_vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
-    "deadline": "2027-01-29",
-    "discoverer": "Jonathan Crosby (bitwize)",
-    "id": "ZDI-CAN-33447",
-    "kind": "upcoming",
-    "reported_date": "2026-10-01",
-    "status": "upcoming",
-    "vendor": "Sangoma",
-    "vendor_url": "https://www.sangoma.com",
-    "zdi_can": "ZDI-CAN-33447"
-  },
-  {
     "cvss": 3.3,
     "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
     "deadline": "2027-01-29",
@@ -321358,19 +321384,6 @@
     "vendor": "Apple",
     "vendor_url": "https://www.apple.com",
     "zdi_can": "ZDI-CAN-31717"
-  },
-  {
-    "cvss": 7.4,
-    "cvss_vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "deadline": "2027-01-29",
-    "discoverer": "Jonathan Crosby (bitwize)",
-    "id": "ZDI-CAN-33493",
-    "kind": "upcoming",
-    "reported_date": "2026-10-01",
-    "status": "upcoming",
-    "vendor": "Sangoma",
-    "vendor_url": "https://www.sangoma.com",
-    "zdi_can": "ZDI-CAN-33493"
   },
   {
     "cvss": 8.8,
@@ -321553,32 +321566,6 @@
     "vendor": "Adobe",
     "vendor_url": "https://www.adobe.com",
     "zdi_can": "ZDI-CAN-33246"
-  },
-  {
-    "cvss": 4.9,
-    "cvss_vector": "AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
-    "deadline": "2027-01-23",
-    "discoverer": "Ahmed Y. Elmogy",
-    "id": "ZDI-CAN-35116",
-    "kind": "upcoming",
-    "reported_date": "2026-09-25",
-    "status": "upcoming",
-    "vendor": "ATEN",
-    "vendor_url": "https://www.aten.com/us/en/",
-    "zdi_can": "ZDI-CAN-35116"
-  },
-  {
-    "cvss": 5.5,
-    "cvss_vector": "AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:H",
-    "deadline": "2027-01-23",
-    "discoverer": "Ahmed Y. Elmogy",
-    "id": "ZDI-CAN-28504",
-    "kind": "upcoming",
-    "reported_date": "2026-09-25",
-    "status": "upcoming",
-    "vendor": "ATEN",
-    "vendor_url": "https://www.aten.com/us/en/",
-    "zdi_can": "ZDI-CAN-28504"
   },
   {
     "cvss": 8.1,
@@ -323646,19 +323633,6 @@
     "vendor": "LibreOffice",
     "vendor_url": "https://www.libreoffice.org/about-us/security/",
     "zdi_can": "ZDI-CAN-31096"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-11-06",
-    "discoverer": "Anonymous",
-    "id": "ZDI-CAN-31097",
-    "kind": "upcoming",
-    "reported_date": "2026-07-09",
-    "status": "upcoming",
-    "vendor": "LibreOffice",
-    "vendor_url": "https://www.libreoffice.org/about-us/security/",
-    "zdi_can": "ZDI-CAN-31097"
   },
   {
     "cvss": 8.8,

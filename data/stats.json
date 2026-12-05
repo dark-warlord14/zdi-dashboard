@@ -3,7 +3,7 @@
     "critical": 2422,
     "high": 9815,
     "low": 1525,
-    "medium": 4172,
+    "medium": 4170,
     "unknown": 337
   },
   "by_vendor": {
@@ -23,12 +23,12 @@
     "IrfanView": 180,
     "Ivanti": 179,
     "Linux": 188,
-    "Microsoft": 1988,
+    "Microsoft": 1989,
     "Novell": 130,
-    "Oracle": 542,
+    "Oracle": 544,
     "PDF-XChange": 283,
     "SAP": 226,
-    "Schneider Electric": 162,
+    "Schneider Electric": 163,
     "Siemens": 398,
     "SolarWinds": 137,
     "Trend Micro": 619
@@ -60,10 +60,10 @@
   "cve_coverage": 15879,
   "high_cvss": 12237,
   "total_published": 17589,
-  "total_upcoming": 682,
+  "total_upcoming": 680,
   "upcoming_deadline_state": {
-    "due_soon": 61,
-    "future": 425,
+    "due_soon": 60,
+    "future": 424,
     "past_due": 196
   }
 }
