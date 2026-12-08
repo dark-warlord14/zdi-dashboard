@@ -1,5 +1,41 @@
 [
   {
+    "cvss": 7.5,
+    "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "deadline": "2027-04-06",
+    "discoverer": "NDIx",
+    "kind": "upcoming",
+    "reported_date": "2026-12-07",
+    "status": "upcoming",
+    "vendor": "XWiki.org",
+    "vendor_url": "https://dev.xwiki.org/xwiki/bin/view/Community/SecurityPolicy/",
+    "zdi_can": "ZDI-CAN-35946"
+  },
+  {
+    "cvss": 7.5,
+    "cvss_vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-06",
+    "discoverer": "Do Hai Dang (@d4ngvn)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-07",
+    "status": "upcoming",
+    "vendor": "Inductive Automation",
+    "vendor_url": "https://inductiveautomation.com/",
+    "zdi_can": "ZDI-CAN-31704"
+  },
+  {
+    "cvss": 5.5,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+    "deadline": "2027-04-06",
+    "discoverer": "Nitesh Surana (niteshsurana.com) of TrendAI Research",
+    "kind": "upcoming",
+    "reported_date": "2026-12-07",
+    "status": "upcoming",
+    "vendor": "Google",
+    "vendor_url": "https://www.google.com/",
+    "zdi_can": "ZDI-CAN-38289"
+  },
+  {
     "cvss": 8.1,
     "cvss_vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "deadline": "2027-04-03",
@@ -1359,7 +1395,7 @@
     "cvss": 9.8,
     "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "deadline": "2027-03-13",
-    "discoverer": "Anonymous",
+    "discoverer": "sangsoo jeong and crixer(@pwning_me)",
     "kind": "upcoming",
     "reported_date": "2026-11-13",
     "status": "upcoming",
@@ -1383,7 +1419,7 @@
     "cvss": 8.2,
     "cvss_vector": "AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
     "deadline": "2027-03-13",
-    "discoverer": "Ankur Saini of Volexity",
+    "discoverer": "Ankur Saini (@kernelm0de)",
     "kind": "upcoming",
     "reported_date": "2026-11-13",
     "status": "upcoming",
@@ -1419,7 +1455,7 @@
     "cvss": 8.2,
     "cvss_vector": "AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
     "deadline": "2027-03-13",
-    "discoverer": "Ankur Saini of Volexity",
+    "discoverer": "Ankur Saini (@kernelm0de)",
     "kind": "upcoming",
     "reported_date": "2026-11-13",
     "status": "upcoming",
@@ -1455,7 +1491,7 @@
     "cvss": 3.8,
     "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N",
     "deadline": "2027-03-13",
-    "discoverer": "Ankur Saini of Volexity",
+    "discoverer": "Ankur Saini (@kernelm0de)",
     "kind": "upcoming",
     "reported_date": "2026-11-13",
     "status": "upcoming",
@@ -2350,18 +2386,6 @@
     "vendor": "NVIDIA",
     "vendor_url": "https://www.nvidia.com/en-us/",
     "zdi_can": "ZDI-CAN-33230"
-  },
-  {
-    "cvss": 9.3,
-    "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
-    "deadline": "2027-03-07",
-    "discoverer": "Loserboy",
-    "kind": "upcoming",
-    "reported_date": "2026-11-07",
-    "status": "upcoming",
-    "vendor": "Octopus",
-    "vendor_url": "https://octopus.com/",
-    "zdi_can": "ZDI-CAN-29524"
   },
   {
     "cvss": 7.2,
@@ -3850,18 +3874,6 @@
     "vendor": "Clam AntiVirus",
     "vendor_url": null,
     "zdi_can": "ZDI-CAN-34495"
-  },
-  {
-    "cvss": 8.8,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "deadline": "2027-02-18",
-    "discoverer": "Leonardo Mazzorana, z0v3r1n",
-    "kind": "upcoming",
-    "reported_date": "2026-10-21",
-    "status": "upcoming",
-    "vendor": "Linux",
-    "vendor_url": "https://www.linux.org/",
-    "zdi_can": "ZDI-CAN-34068"
   },
   {
     "cvss": 7.0,
@@ -5784,18 +5796,6 @@
     "zdi_can": "ZDI-CAN-30704"
   },
   {
-    "cvss": 5.9,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
-    "deadline": "2026-12-05",
-    "discoverer": "Taha Siddiqi (@_atomiz_) of TrendAI Research",
-    "kind": "upcoming",
-    "reported_date": "2026-08-07",
-    "status": "upcoming",
-    "vendor": "LangGenius",
-    "vendor_url": "https://dify.ai/",
-    "zdi_can": "ZDI-CAN-33061"
-  },
-  {
     "cvss": 9.8,
     "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "deadline": "2026-12-05",
@@ -6027,18 +6027,6 @@
     "cvss": 7.8,
     "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "deadline": "2026-11-25",
-    "discoverer": "Ka\u011fan \u00c7apar",
-    "kind": "upcoming",
-    "reported_date": "2026-07-28",
-    "status": "upcoming",
-    "vendor": "Netdata",
-    "vendor_url": "https://www.netdata.cloud/",
-    "zdi_can": "ZDI-CAN-32160"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2026-11-25",
     "discoverer": "Lays (@_L4ys) of TRAPA Security",
     "kind": "upcoming",
     "reported_date": "2026-07-28",
@@ -6192,18 +6180,6 @@
     "zdi_can": "ZDI-CAN-32593"
   },
   {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2026-11-18",
-    "discoverer": "welpsigh",
-    "kind": "upcoming",
-    "reported_date": "2026-07-21",
-    "status": "upcoming",
-    "vendor": "Netdata",
-    "vendor_url": "https://www.netdata.cloud/",
-    "zdi_can": "ZDI-CAN-32158"
-  },
-  {
     "cvss": 5.9,
     "cvss_vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
     "deadline": "2026-11-18",
@@ -6214,18 +6190,6 @@
     "vendor": "Microsoft",
     "vendor_url": "https://www.microsoft.com",
     "zdi_can": "ZDI-CAN-30269"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2026-11-18",
-    "discoverer": "welpsigh",
-    "kind": "upcoming",
-    "reported_date": "2026-07-21",
-    "status": "upcoming",
-    "vendor": "Netdata",
-    "vendor_url": "https://www.netdata.cloud/",
-    "zdi_can": "ZDI-CAN-32157"
   },
   {
     "cvss": 6.5,
@@ -6480,18 +6444,6 @@
     "zdi_can": "ZDI-CAN-31734"
   },
   {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-11-06",
-    "discoverer": "Anonymous",
-    "kind": "upcoming",
-    "reported_date": "2026-07-09",
-    "status": "upcoming",
-    "vendor": "LibreOffice",
-    "vendor_url": "https://www.libreoffice.org/about-us/security/",
-    "zdi_can": "ZDI-CAN-31096"
-  },
-  {
     "cvss": 8.8,
     "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "deadline": "2026-11-04",
@@ -6564,18 +6516,6 @@
     "zdi_can": "ZDI-CAN-30087"
   },
   {
-    "cvss": 8.8,
-    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2026-10-24",
-    "discoverer": "Taha Siddiqi (@_atomiz_) of TrendAI Research",
-    "kind": "upcoming",
-    "reported_date": "2026-06-26",
-    "status": "upcoming",
-    "vendor": "RAGFlow",
-    "vendor_url": "https://ragflow.io/",
-    "zdi_can": "ZDI-CAN-32111"
-  },
-  {
     "cvss": 6.3,
     "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
     "deadline": "2026-10-24",
@@ -6586,18 +6526,6 @@
     "vendor": "RAGFlow",
     "vendor_url": "https://ragflow.io/",
     "zdi_can": "ZDI-CAN-32110"
-  },
-  {
-    "cvss": 7.3,
-    "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
-    "deadline": "2026-10-24",
-    "discoverer": "Taha Siddiqi (@_atomiz_) of TrendAI Research",
-    "kind": "upcoming",
-    "reported_date": "2026-06-26",
-    "status": "upcoming",
-    "vendor": "RAGFlow",
-    "vendor_url": "https://ragflow.io/",
-    "zdi_can": "ZDI-CAN-32109"
   },
   {
     "cvss": 5.8,
@@ -7008,18 +6936,6 @@
     "zdi_can": "ZDI-CAN-30091"
   },
   {
-    "cvss": 6.5,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
-    "deadline": "2026-09-26",
-    "discoverer": "0xDACA (Daniel Cohen Hillel)",
-    "kind": "upcoming",
-    "reported_date": "2026-05-29",
-    "status": "upcoming",
-    "vendor": "NVIDIA",
-    "vendor_url": "https://www.nvidia.com/en-us/",
-    "zdi_can": "ZDI-CAN-31494"
-  },
-  {
     "cvss": 6.7,
     "cvss_vector": "AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
     "deadline": "2026-09-25",
@@ -7054,18 +6970,6 @@
     "vendor": "Anysphere",
     "vendor_url": "https://anysphere.inc/",
     "zdi_can": "ZDI-CAN-30890"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-09-19",
-    "discoverer": "Javohir Abduxalilov (JavaSec.uz)",
-    "kind": "upcoming",
-    "reported_date": "2026-05-22",
-    "status": "upcoming",
-    "vendor": "NVIDIA",
-    "vendor_url": "https://www.nvidia.com/en-us/",
-    "zdi_can": "ZDI-CAN-30286"
   },
   {
     "cvss": 6.5,
@@ -7245,79 +7149,7 @@
     "status": "upcoming",
     "vendor": "MLflow",
     "vendor_url": "https://mlflow.org/",
-    "zdi_can": "ZDI-CAN-30298"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-08-13",
-    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
-    "kind": "upcoming",
-    "reported_date": "2026-04-15",
-    "status": "upcoming",
-    "vendor": "MLflow",
-    "vendor_url": "https://mlflow.org/",
-    "zdi_can": "ZDI-CAN-30410"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-08-13",
-    "discoverer": "Ben Koo (@kiddo_pwn)",
-    "kind": "upcoming",
-    "reported_date": "2026-04-15",
-    "status": "upcoming",
-    "vendor": "MLflow",
-    "vendor_url": "https://mlflow.org/",
-    "zdi_can": "ZDI-CAN-30300"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-08-13",
-    "discoverer": "Ben Koo (@kiddo_pwn)",
-    "kind": "upcoming",
-    "reported_date": "2026-04-15",
-    "status": "upcoming",
-    "vendor": "MLflow",
-    "vendor_url": "https://mlflow.org/",
     "zdi_can": "ZDI-CAN-30295"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-08-12",
-    "discoverer": "Michael DePlante (@izobashi) of TrendAI Zero Day Initiative",
-    "kind": "upcoming",
-    "reported_date": "2026-04-14",
-    "status": "upcoming",
-    "vendor": "Academy Software Foundation",
-    "vendor_url": "https://github.com/AcademySoftwareFoundation/openexr/security",
-    "zdi_can": "ZDI-CAN-30393"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-08-12",
-    "discoverer": "Michael DePlante (@izobashi) of TrendAI Zero Day Initiative",
-    "kind": "upcoming",
-    "reported_date": "2026-04-14",
-    "status": "upcoming",
-    "vendor": "Academy Software Foundation",
-    "vendor_url": "https://github.com/AcademySoftwareFoundation/openexr/security",
-    "zdi_can": "ZDI-CAN-30395"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-08-12",
-    "discoverer": "Michael DePlante (@izobashi) of TrendAI Zero Day Initiative",
-    "kind": "upcoming",
-    "reported_date": "2026-04-14",
-    "status": "upcoming",
-    "vendor": "Academy Software Foundation",
-    "vendor_url": "https://github.com/AcademySoftwareFoundation/openexr/security",
-    "zdi_can": "ZDI-CAN-30397"
   },
   {
     "cvss": 7.8,
@@ -7368,18 +7200,6 @@
     "zdi_can": "ZDI-CAN-29522"
   },
   {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-07-28",
-    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
-    "kind": "upcoming",
-    "reported_date": "2026-03-30",
-    "status": "upcoming",
-    "vendor": "MLflow",
-    "vendor_url": "https://mlflow.org/",
-    "zdi_can": "ZDI-CAN-29939"
-  },
-  {
     "cvss": 7.5,
     "cvss_vector": "AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "deadline": "2026-07-28",
@@ -7402,54 +7222,6 @@
     "vendor": "oFono",
     "vendor_url": "https://git.kernel.org/pub/scm/network/ofono/ofono.git",
     "zdi_can": "ZDI-CAN-29663"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-07-28",
-    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
-    "kind": "upcoming",
-    "reported_date": "2026-03-30",
-    "status": "upcoming",
-    "vendor": "MLflow",
-    "vendor_url": "https://mlflow.org/",
-    "zdi_can": "ZDI-CAN-29940"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-07-28",
-    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
-    "kind": "upcoming",
-    "reported_date": "2026-03-30",
-    "status": "upcoming",
-    "vendor": "MLflow",
-    "vendor_url": "https://mlflow.org/",
-    "zdi_can": "ZDI-CAN-29941"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-07-28",
-    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
-    "kind": "upcoming",
-    "reported_date": "2026-03-30",
-    "status": "upcoming",
-    "vendor": "MLflow",
-    "vendor_url": "https://mlflow.org/",
-    "zdi_can": "ZDI-CAN-29942"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-07-23",
-    "discoverer": "Bongeun Koo (@kiddo_pwn)",
-    "kind": "upcoming",
-    "reported_date": "2026-03-25",
-    "status": "upcoming",
-    "vendor": "MLflow",
-    "vendor_url": "https://mlflow.org/",
-    "zdi_can": "ZDI-CAN-29521"
   },
   {
     "cvss": 7.8,
@@ -7630,18 +7402,6 @@
     "vendor": "Medplum",
     "vendor_url": "https://www.medplum.com/",
     "zdi_can": "ZDI-CAN-28733"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2026-05-22",
-    "discoverer": "welpsigh",
-    "kind": "upcoming",
-    "reported_date": "2026-01-22",
-    "status": "upcoming",
-    "vendor": "Netdata",
-    "vendor_url": "https://www.netdata.cloud/",
-    "zdi_can": "ZDI-CAN-28834"
   },
   {
     "cvss": 6.7,
@@ -7834,18 +7594,6 @@
     "vendor": "Trend Micro",
     "vendor_url": "https://www.trendmicro.com",
     "zdi_can": "ZDI-CAN-27629"
-  },
-  {
-    "cvss": 8.8,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "deadline": "2025-10-08",
-    "discoverer": "p33zy",
-    "kind": "upcoming",
-    "reported_date": "2025-06-10",
-    "status": "upcoming",
-    "vendor": "NetBSD",
-    "vendor_url": "https://www.netbsd.org/support/security/",
-    "zdi_can": "ZDI-CAN-24013"
   },
   {
     "cvss": 6.5,
