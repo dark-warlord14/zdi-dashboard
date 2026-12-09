@@ -1,5 +1,17 @@
 [
   {
+    "cvss": 8.8,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-08",
+    "discoverer": "Yves Bieri (@yves_bieri) of Xint (@xint_official)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-09",
+    "status": "upcoming",
+    "vendor": "Git",
+    "vendor_url": "https://github.com/git",
+    "zdi_can": "ZDI-CAN-38587"
+  },
+  {
     "cvss": 7.5,
     "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
     "deadline": "2027-04-06",
@@ -4898,18 +4910,6 @@
   {
     "cvss": 7.8,
     "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "deadline": "2027-01-16",
-    "discoverer": "Mard @Exploit.Industries",
-    "kind": "upcoming",
-    "reported_date": "2026-09-18",
-    "status": "upcoming",
-    "vendor": "NVIDIA",
-    "vendor_url": "https://www.nvidia.com/en-us/",
-    "zdi_can": "ZDI-CAN-31715"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "deadline": "2027-01-13",
     "discoverer": "parkjunhyun",
     "kind": "upcoming",
@@ -5100,18 +5100,6 @@
     "zdi_can": "ZDI-CAN-32723"
   },
   {
-    "cvss": 3.1,
-    "cvss_vector": "AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
-    "deadline": "2027-01-02",
-    "discoverer": "Kyeongmin Kim (@hareh4ru) of KAIST Hacking Lab",
-    "kind": "upcoming",
-    "reported_date": "2026-09-04",
-    "status": "upcoming",
-    "vendor": "Microsoft",
-    "vendor_url": "https://www.microsoft.com",
-    "zdi_can": "ZDI-CAN-30923"
-  },
-  {
     "cvss": 4.3,
     "cvss_vector": "AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
     "deadline": "2027-01-02",
@@ -5146,18 +5134,6 @@
     "vendor": "Microsoft",
     "vendor_url": "https://www.microsoft.com",
     "zdi_can": "ZDI-CAN-32263"
-  },
-  {
-    "cvss": 3.3,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
-    "deadline": "2027-01-01",
-    "discoverer": "Len Sadowski (lytnc) and O\u011fuz Bekta\u015f (_ozb_)",
-    "kind": "upcoming",
-    "reported_date": "2026-09-03",
-    "status": "upcoming",
-    "vendor": "Microsoft",
-    "vendor_url": "https://www.microsoft.com",
-    "zdi_can": "ZDI-CAN-32580"
   },
   {
     "cvss": 7.5,
@@ -5916,30 +5892,6 @@
     "zdi_can": "ZDI-CAN-31882"
   },
   {
-    "cvss": 3.3,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
-    "deadline": "2026-12-02",
-    "discoverer": "Alex Williams from Pellera Technologies",
-    "kind": "upcoming",
-    "reported_date": "2026-08-04",
-    "status": "upcoming",
-    "vendor": "Microsoft",
-    "vendor_url": "https://www.microsoft.com",
-    "zdi_can": "ZDI-CAN-30928"
-  },
-  {
-    "cvss": 3.3,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
-    "deadline": "2026-12-02",
-    "discoverer": "Alex Williams from Pellera Technologies",
-    "kind": "upcoming",
-    "reported_date": "2026-08-04",
-    "status": "upcoming",
-    "vendor": "Microsoft",
-    "vendor_url": "https://www.microsoft.com",
-    "zdi_can": "ZDI-CAN-32265"
-  },
-  {
     "cvss": 9.8,
     "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "deadline": "2026-12-02",
@@ -6276,42 +6228,6 @@
     "zdi_can": "ZDI-CAN-32676"
   },
   {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-11-14",
-    "discoverer": "YJK(@YJK0805) of ZUSO ART",
-    "kind": "upcoming",
-    "reported_date": "2026-07-17",
-    "status": "upcoming",
-    "vendor": "Microsoft",
-    "vendor_url": "https://www.microsoft.com",
-    "zdi_can": "ZDI-CAN-32139"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-11-14",
-    "discoverer": "YJK(@YJK0805) of ZUSO ART",
-    "kind": "upcoming",
-    "reported_date": "2026-07-17",
-    "status": "upcoming",
-    "vendor": "Microsoft",
-    "vendor_url": "https://www.microsoft.com",
-    "zdi_can": "ZDI-CAN-32138"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-11-14",
-    "discoverer": "YJK(@YJK0805) of ZUSO ART",
-    "kind": "upcoming",
-    "reported_date": "2026-07-17",
-    "status": "upcoming",
-    "vendor": "Microsoft",
-    "vendor_url": "https://www.microsoft.com",
-    "zdi_can": "ZDI-CAN-32136"
-  },
-  {
     "cvss": 7.5,
     "cvss_vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "deadline": "2026-11-13",
@@ -6442,18 +6358,6 @@
     "vendor": "ABRT",
     "vendor_url": "https://github.com/abrt/abrt",
     "zdi_can": "ZDI-CAN-31734"
-  },
-  {
-    "cvss": 8.8,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "deadline": "2026-11-04",
-    "discoverer": "Gwangun Jung (@pr0ln) of Theori, with Xint Code",
-    "kind": "upcoming",
-    "reported_date": "2026-07-07",
-    "status": "upcoming",
-    "vendor": "VMware",
-    "vendor_url": "https://www.vmware.com",
-    "zdi_can": "ZDI-CAN-31451"
   },
   {
     "cvss": 7.8,
@@ -6612,18 +6516,6 @@
     "zdi_can": "ZDI-CAN-29962"
   },
   {
-    "cvss": 7.1,
-    "cvss_vector": "AV:A/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-10-21",
-    "discoverer": "Daniil Romanovych",
-    "kind": "upcoming",
-    "reported_date": "2026-06-23",
-    "status": "upcoming",
-    "vendor": "Microsoft",
-    "vendor_url": "https://www.microsoft.com",
-    "zdi_can": "ZDI-CAN-30411"
-  },
-  {
     "cvss": 7.6,
     "cvss_vector": "AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:L",
     "deadline": "2026-10-17",
@@ -6634,54 +6526,6 @@
     "vendor": "n8n",
     "vendor_url": "https://n8n.io/",
     "zdi_can": "ZDI-CAN-31611"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-10-16",
-    "discoverer": "Bongeun Koo (@kiddo_pwn)",
-    "kind": "upcoming",
-    "reported_date": "2026-06-18",
-    "status": "upcoming",
-    "vendor": "DLR-RM",
-    "vendor_url": "https://www.dlr.de/en/rm",
-    "zdi_can": "ZDI-CAN-30130"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-10-16",
-    "discoverer": "Bongeun Koo (@kiddo_pwn)",
-    "kind": "upcoming",
-    "reported_date": "2026-06-18",
-    "status": "upcoming",
-    "vendor": "DLR-RM",
-    "vendor_url": "https://www.dlr.de/en/rm",
-    "zdi_can": "ZDI-CAN-30133"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-10-16",
-    "discoverer": "Bongeun Koo (@kiddo_pwn)",
-    "kind": "upcoming",
-    "reported_date": "2026-06-18",
-    "status": "upcoming",
-    "vendor": "DLR-RM",
-    "vendor_url": "https://www.dlr.de/en/rm",
-    "zdi_can": "ZDI-CAN-30129"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-10-16",
-    "discoverer": "Bongeun Koo (@kiddo_pwn)",
-    "kind": "upcoming",
-    "reported_date": "2026-06-18",
-    "status": "upcoming",
-    "vendor": "DLR-RM",
-    "vendor_url": "https://www.dlr.de/en/rm",
-    "zdi_can": "ZDI-CAN-30132"
   },
   {
     "cvss": 7.3,
@@ -7150,18 +6994,6 @@
     "vendor": "MLflow",
     "vendor_url": "https://mlflow.org/",
     "zdi_can": "ZDI-CAN-30295"
-  },
-  {
-    "cvss": 7.8,
-    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2026-08-06",
-    "discoverer": "David Bors (@davidxbors), Catalin Iovita (@cataliniovita)",
-    "kind": "upcoming",
-    "reported_date": "2026-04-08",
-    "status": "upcoming",
-    "vendor": "MaterialX",
-    "vendor_url": "https://materialx.org/",
-    "zdi_can": "ZDI-CAN-29259"
   },
   {
     "cvss": 7.2,

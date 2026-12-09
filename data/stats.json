@@ -55,15 +55,15 @@
     "2023": 1908,
     "2024": 1748,
     "2025": 1203,
-    "2026": 1209
+    "2026": 1223
   },
-  "cve_coverage": 15896,
+  "cve_coverage": 15901,
   "high_cvss": 12240,
-  "total_published": 17616,
-  "total_upcoming": 659,
+  "total_published": 17630,
+  "total_upcoming": 645,
   "upcoming_deadline_state": {
-    "due_soon": 58,
-    "future": 422,
-    "past_due": 179
+    "due_soon": 64,
+    "future": 414,
+    "past_due": 167
   }
 }

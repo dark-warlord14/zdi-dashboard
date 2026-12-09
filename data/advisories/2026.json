@@ -9239,6 +9239,34 @@
     "zdi_can": "ZDI-CAN-29942",
     "zdi_id": "ZDI-26-1208"
   },
+  "ZDI-26-1209": {
+    "additional_details": "VMware has issued an update to correct this vulnerability. More details can be found at: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "ESXi"
+    ],
+    "affected_vendors": [
+      "VMware"
+    ],
+    "credit": "Gwangun Jung (@pr0ln) of Theori, with Xint Code",
+    "cve": "CVE-2026-123913",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-123913",
+    "cvss": 8.8,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-07-07 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1209 ZDI-CAN-31451 VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability 2026-12-08 CVE-2026-123913 https://www.cve.org/CVERecord?id=CVE-2026-123913 8.8 AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H ['VMware'] ['ESXi'] This vulnerability allows local attackers to escalate privileges on affected installations of VMware ESXi. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the parsing of binding records. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel. VMware has issued an update to correct this vulnerability. More details can be found at: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626 ['2026-07-07 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] Gwangun Jung (@pr0ln) of Theori, with Xint Code https://www.zerodayinitiative.com/advisories/ZDI-26-1209/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1209/",
+    "title": "VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware ESXi. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the parsing of binding records. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.",
+    "zdi_can": "ZDI-CAN-31451",
+    "zdi_id": "ZDI-26-1209"
+  },
   "ZDI-26-121": {
     "additional_details": "GIMP has issued an update to correct this vulnerability. More details can be found at: https://gitlab.gnome.org/GNOME/gimp/-/merge_requests/2586/diffs?commit_id=57712677007793118388c5be6fb8231f22a2b341",
     "advisory_date": "2026-02-19",
@@ -9267,6 +9295,286 @@
     "zdi_can": "ZDI-CAN-28591",
     "zdi_id": "ZDI-26-121"
   },
+  "ZDI-26-1210": {
+    "additional_details": "06/24/26 \u2013 ZDI reported the vulnerability to the vendor 06/24/26 \u2013 the vendor acknowledged the receipt of the report 10/13/26 \u2013 the vendor communicated that the issue did not meet the bar for immediate servicing 11/20/26 \u2013 ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "WinDbg"
+    ],
+    "affected_vendors": [
+      "Microsoft"
+    ],
+    "credit": "Daniil Romanovych",
+    "cve": null,
+    "cve_url": null,
+    "cvss": 7.1,
+    "cvss_vector": "AV:A/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-06-23 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1210 ZDI-CAN-30411 (0Day) Microsoft WinDbg Untrusted Pointer Dereference Remote Code Execution Vulnerability 2026-12-08 7.1 AV:A/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H ['Microsoft'] ['WinDbg'] This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Microsoft WinDbg. An attacker must first obtain the ability to execute high-privileged code on a kernel debugging target machine in order to exploit this vulnerability. The specific flaw exists within the debugging engine. The issue results from the lack of proper validation of a user-supplied value prior to dereferencing it as a pointer. An attacker can leverage this vulnerability to execute code in the context of the current process. 06/24/26 \u2013 ZDI reported the vulnerability to the vendor 06/24/26 \u2013 the vendor acknowledged the receipt of the report 10/13/26 \u2013 the vendor communicated that the issue did not meet the bar for immediate servicing 11/20/26 \u2013 ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2026-06-23 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] Daniil Romanovych https://www.zerodayinitiative.com/advisories/ZDI-26-1210/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1210/",
+    "title": "(0Day) Microsoft WinDbg Untrusted Pointer Dereference Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Microsoft WinDbg. An attacker must first obtain the ability to execute high-privileged code on a kernel debugging target machine in order to exploit this vulnerability. The specific flaw exists within the debugging engine. The issue results from the lack of proper validation of a user-supplied value prior to dereferencing it as a pointer. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-30411",
+    "zdi_id": "ZDI-26-1210"
+  },
+  "ZDI-26-1211": {
+    "additional_details": "07/17/26 \u2013 ZDI reported the vulnerability to the vendor 07/17/26 \u2013 the vendor communicated that the reported issue was not a security vulnerability 10/29/26 \u2013 ZDI disagreed with the vendor\u2019s assessment and provided more evidence 11/20/26 \u2013 ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Qlib"
+    ],
+    "affected_vendors": [
+      "Microsoft"
+    ],
+    "credit": "YJK(@YJK0805) of ZUSO ART",
+    "cve": null,
+    "cve_url": null,
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-07-17 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1211 ZDI-CAN-32139 (0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability 2026-12-08 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['Microsoft'] ['Qlib'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of data expressions. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process. 07/17/26 \u2013 ZDI reported the vulnerability to the vendor 07/17/26 \u2013 the vendor communicated that the reported issue was not a security vulnerability 10/29/26 \u2013 ZDI disagreed with the vendor\u2019s assessment and provided more evidence 11/20/26 \u2013 ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2026-07-17 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] YJK(@YJK0805) of ZUSO ART https://www.zerodayinitiative.com/advisories/ZDI-26-1211/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1211/",
+    "title": "(0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of data expressions. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-32139",
+    "zdi_id": "ZDI-26-1211"
+  },
+  "ZDI-26-1212": {
+    "additional_details": "07/17/26 - ZDI reported the vulnerability to the vendor 07/17/26 - the vendor communicated that the reported issue was not a security vulnerability 10/29/26 - ZDI disagreed with the vendor\u2019s assessment and provided more evidence 11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Qlib"
+    ],
+    "affected_vendors": [
+      "Microsoft"
+    ],
+    "credit": "YJK(@YJK0805) of ZUSO ART",
+    "cve": null,
+    "cve_url": null,
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-07-17 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1212 ZDI-CAN-32138 (0Day) Microsoft Qlib qrun Template Injection Remote Code Execution Vulnerability 2026-12-08 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['Microsoft'] ['Qlib'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the qrun command-line interface. The issue results from the lack of proper validation of a user-supplied string before processing it with the template engine. An attacker can leverage this vulnerability to execute code in the context of the current process. 07/17/26 - ZDI reported the vulnerability to the vendor 07/17/26 - the vendor communicated that the reported issue was not a security vulnerability 10/29/26 - ZDI disagreed with the vendor\u2019s assessment and provided more evidence 11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2026-07-17 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] YJK(@YJK0805) of ZUSO ART https://www.zerodayinitiative.com/advisories/ZDI-26-1212/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1212/",
+    "title": "(0Day) Microsoft Qlib qrun Template Injection Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the qrun command-line interface. The issue results from the lack of proper validation of a user-supplied string before processing it with the template engine. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-32138",
+    "zdi_id": "ZDI-26-1212"
+  },
+  "ZDI-26-1213": {
+    "additional_details": "07/17/26 - ZDI reported the vulnerability to the vendor 07/22/26 - the vendor acknowledged the receipt of the report 07/24/26 - the vendor communicated that the issue did not meet the bar for immediate servicing 11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Qlib"
+    ],
+    "affected_vendors": [
+      "Microsoft"
+    ],
+    "credit": "YJK(@YJK0805) of ZUSO ART",
+    "cve": null,
+    "cve_url": null,
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-07-17 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1213 ZDI-CAN-32136 (0Day) Microsoft Qlib Deserialization of Untrusted Data Remote Code Execution Vulnerability 2026-12-08 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['Microsoft'] ['Qlib'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the Serializable class. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user. 07/17/26 - ZDI reported the vulnerability to the vendor 07/22/26 - the vendor acknowledged the receipt of the report 07/24/26 - the vendor communicated that the issue did not meet the bar for immediate servicing 11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2026-07-17 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] YJK(@YJK0805) of ZUSO ART https://www.zerodayinitiative.com/advisories/ZDI-26-1213/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1213/",
+    "title": "(0Day) Microsoft Qlib Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the Serializable class. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.",
+    "zdi_can": "ZDI-CAN-32136",
+    "zdi_id": "ZDI-26-1213"
+  },
+  "ZDI-26-1214": {
+    "additional_details": "09/03/26 - ZDI reported the vulnerability to the vendor 06/24/26 - the vendor acknowledged the receipt of the report 11/16/26 - the vendor communicated that the issue did not meet the bar for immediate servicing 11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Windows"
+    ],
+    "affected_vendors": [
+      "Microsoft"
+    ],
+    "credit": "Len Sadowski (lytnc) and O\u011fuz Bekta\u015f (_ozb_)",
+    "cve": null,
+    "cve_url": null,
+    "cvss": 3.3,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-09-03 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1214 ZDI-CAN-32580 (0Day) Microsoft Windows LNK File Handling NTLM Response Information Disclosure Vulnerability 2026-12-08 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N ['Microsoft'] ['Windows'] This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of LNK files. The issue results from the failure to apply a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user. 09/03/26 - ZDI reported the vulnerability to the vendor 06/24/26 - the vendor acknowledged the receipt of the report 11/16/26 - the vendor communicated that the issue did not meet the bar for immediate servicing 11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2026-09-03 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] Len Sadowski (lytnc) and O\u011fuz Bekta\u015f (_ozb_) https://www.zerodayinitiative.com/advisories/ZDI-26-1214/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1214/",
+    "title": "(0Day) Microsoft Windows LNK File Handling NTLM Response Information Disclosure Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of LNK files. The issue results from the failure to apply a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.",
+    "zdi_can": "ZDI-CAN-32580",
+    "zdi_id": "ZDI-26-1214"
+  },
+  "ZDI-26-1215": {
+    "additional_details": "06/18/26 - ZDI submitted the report to the vendor 06/19/26 - the vendor acknowledged the receipt of the report 10/19/26 - ZDI asked for updates 11/04/26 - ZDI asked for updates 11/04/26 - the vendor communicated that the reported behavior was not a vulnerability 11/19/26 - ZDI provided additional technical evidence 11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Stable Baselines3"
+    ],
+    "affected_vendors": [
+      "DLR-RM"
+    ],
+    "credit": "Bongeun Koo (@kiddo_pwn)",
+    "cve": null,
+    "cve_url": null,
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-06-18 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1215 ZDI-CAN-30129 (0Day) DLR-RM Stable Baselines3 json_to_data Deserialization of Untrusted Data Remote Code Execution Vulnerability 2026-12-08 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['DLR-RM'] ['Stable Baselines3'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the json_to_data function. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user. 06/18/26 - ZDI submitted the report to the vendor 06/19/26 - the vendor acknowledged the receipt of the report 10/19/26 - ZDI asked for updates 11/04/26 - ZDI asked for updates 11/04/26 - the vendor communicated that the reported behavior was not a vulnerability 11/19/26 - ZDI provided additional technical evidence 11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2026-06-18 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] Bongeun Koo (@kiddo_pwn) https://www.zerodayinitiative.com/advisories/ZDI-26-1215/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1215/",
+    "title": "(0Day) DLR-RM Stable Baselines3 json_to_data Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the json_to_data function. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.",
+    "zdi_can": "ZDI-CAN-30129",
+    "zdi_id": "ZDI-26-1215"
+  },
+  "ZDI-26-1216": {
+    "additional_details": "06/18/26 - ZDI submitted the report to the vendor 06/19/26 - the vendor acknowledged the receipt of the report 10/19/26 - ZDI asked for updates 11/04/26 - ZDI asked for updates 11/04/26 - the vendor communicated that the reported behavior was not a vulnerability 11/19/26 - ZDI provided additional technical evidence 11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Stable Baselines3"
+    ],
+    "affected_vendors": [
+      "DLR-RM"
+    ],
+    "credit": "Bongeun Koo (@kiddo_pwn)",
+    "cve": null,
+    "cve_url": null,
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-06-18 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1216 ZDI-CAN-30130 (0Day) DLR-RM Stable Baselines3 VecNormalize Deserialization of Untrusted Data Remote Code Execution Vulnerability 2026-12-08 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['DLR-RM'] ['Stable Baselines3'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the VecNormalize.load method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user. 06/18/26 - ZDI submitted the report to the vendor 06/19/26 - the vendor acknowledged the receipt of the report 10/19/26 - ZDI asked for updates 11/04/26 - ZDI asked for updates 11/04/26 - the vendor communicated that the reported behavior was not a vulnerability 11/19/26 - ZDI provided additional technical evidence 11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2026-06-18 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] Bongeun Koo (@kiddo_pwn) https://www.zerodayinitiative.com/advisories/ZDI-26-1216/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1216/",
+    "title": "(0Day) DLR-RM Stable Baselines3 VecNormalize Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the VecNormalize.load method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.",
+    "zdi_can": "ZDI-CAN-30130",
+    "zdi_id": "ZDI-26-1216"
+  },
+  "ZDI-26-1217": {
+    "additional_details": "06/18/26 - ZDI submitted the report to the vendor 06/19/26 - the vendor acknowledged the receipt of the report 10/19/26 - ZDI asked for updates 11/04/26 - ZDI asked for updates 11/04/26 - the vendor communicated that the reported behavior was not a vulnerability 11/19/26 - ZDI provided additional technical evidence 11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Stable Baselines3"
+    ],
+    "affected_vendors": [
+      "DLR-RM"
+    ],
+    "credit": "Bongeun Koo (@kiddo_pwn)",
+    "cve": null,
+    "cve_url": null,
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-06-18 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1217 ZDI-CAN-30132 (0Day) DLR-RM Stable Baselines3 load_from_pkl Deserialization of Untrusted Data Remote Code Execution Vulnerability 2026-12-08 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['DLR-RM'] ['Stable Baselines3'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the load_from_pkl function. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user. 06/18/26 - ZDI submitted the report to the vendor 06/19/26 - the vendor acknowledged the receipt of the report 10/19/26 - ZDI asked for updates 11/04/26 - ZDI asked for updates 11/04/26 - the vendor communicated that the reported behavior was not a vulnerability 11/19/26 - ZDI provided additional technical evidence 11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2026-06-18 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] Bongeun Koo (@kiddo_pwn) https://www.zerodayinitiative.com/advisories/ZDI-26-1217/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1217/",
+    "title": "(0Day) DLR-RM Stable Baselines3 load_from_pkl Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the load_from_pkl function. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.",
+    "zdi_can": "ZDI-CAN-30132",
+    "zdi_id": "ZDI-26-1217"
+  },
+  "ZDI-26-1218": {
+    "additional_details": "06/18/26 - ZDI submitted the report to the vendor 06/19/26 - the vendor acknowledged the receipt of the report 10/19/26 - ZDI asked for updates 11/04/26 - ZDI asked for updates 11/04/26 - the vendor communicated that the reported behavior was not a vulnerability 11/19/26 - ZDI provided additional technical evidence 11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Stable Baselines3"
+    ],
+    "affected_vendors": [
+      "DLR-RM"
+    ],
+    "credit": "Bongeun Koo (@kiddo_pwn)",
+    "cve": null,
+    "cve_url": null,
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-06-18 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1218 ZDI-CAN-30133 (0Day) DLR-RM Stable Baselines3 BaseModel Deserialization of Untrusted Data Remote Code Execution Vulnerability 2026-12-08 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['DLR-RM'] ['Stable Baselines3'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the BaseModel.load method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user. 06/18/26 - ZDI submitted the report to the vendor 06/19/26 - the vendor acknowledged the receipt of the report 10/19/26 - ZDI asked for updates 11/04/26 - ZDI asked for updates 11/04/26 - the vendor communicated that the reported behavior was not a vulnerability 11/19/26 - ZDI provided additional technical evidence 11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2026-06-18 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] Bongeun Koo (@kiddo_pwn) https://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
+    "title": "(0Day) DLR-RM Stable Baselines3 BaseModel Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the BaseModel.load method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.",
+    "zdi_can": "ZDI-CAN-30133",
+    "zdi_id": "ZDI-26-1218"
+  },
+  "ZDI-26-1219": {
+    "additional_details": "Academy Software Foundation has issued an update to correct this vulnerability. More details can be found at: https://github.com/AcademySoftwareFoundation/MaterialX/pull/2946/changes/84ed6997420cf1ac1bea3cb7a6b69911803173ad",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "MaterialX"
+    ],
+    "affected_vendors": [
+      "Academy Software Foundation"
+    ],
+    "credit": "David Bors (@davidxbors), Catalin Iovita (@cataliniovita)",
+    "cve": "CVE-2026-57479",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-57479",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-04-08 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1219 ZDI-CAN-29259 Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability 2026-12-08 CVE-2026-57479 https://www.cve.org/CVERecord?id=CVE-2026-57479 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H ['Academy Software Foundation'] ['MaterialX'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of GLTF data. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process. Academy Software Foundation has issued an update to correct this vulnerability. More details can be found at: https://github.com/AcademySoftwareFoundation/MaterialX/pull/2946/changes/84ed6997420cf1ac1bea3cb7a6b69911803173ad ['2026-04-08 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] David Bors (@davidxbors), Catalin Iovita (@cataliniovita) https://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
+    "title": "Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of GLTF data. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-29259",
+    "zdi_id": "ZDI-26-1219"
+  },
   "ZDI-26-122": {
     "additional_details": "Fixed in version 10.7.3.401 https://www.pdf-xchange.com/product/pdf-xchange-editor/history#10.7.3.401",
     "advisory_date": "2026-02-19",
@@ -9294,6 +9602,90 @@
     "vulnerability_details": "This vulnerability allows local attackers to escalate privileges on affected installations of PDF-XChange Editor. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the TrackerUpdate process. The product loads a library from an unsecured location. An attacker can leverage this vulnerability to escalate privileges and execute code in the context of a target user.",
     "zdi_can": "ZDI-CAN-27788",
     "zdi_id": "ZDI-26-122"
+  },
+  "ZDI-26-1220": {
+    "additional_details": "Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Windows"
+    ],
+    "affected_vendors": [
+      "Microsoft"
+    ],
+    "credit": "Alex Williams from Pellera Technologies",
+    "cve": "CVE-2026-121680",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-121680",
+    "cvss": 3.3,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-08-04 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1220 ZDI-CAN-32265 Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability 2026-12-08 CVE-2026-121680 https://www.cve.org/CVERecord?id=CVE-2026-121680 3.3 AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N ['Microsoft'] ['Windows'] This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of EMF image data. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user. Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680 ['2026-08-04 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] Alex Williams from Pellera Technologies https://www.zerodayinitiative.com/advisories/ZDI-26-1220/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1220/",
+    "title": "Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of EMF image data. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.",
+    "zdi_can": "ZDI-CAN-32265",
+    "zdi_id": "ZDI-26-1220"
+  },
+  "ZDI-26-1221": {
+    "additional_details": "Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Windows"
+    ],
+    "affected_vendors": [
+      "Microsoft"
+    ],
+    "credit": "Alex Williams from Pellera Technologies",
+    "cve": "CVE-2026-121680",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-121680",
+    "cvss": 3.3,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-08-04 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1221 ZDI-CAN-30928 Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability 2026-12-08 CVE-2026-121680 https://www.cve.org/CVERecord?id=CVE-2026-121680 3.3 AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N ['Microsoft'] ['Windows'] This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of EMF image data. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user. Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680 ['2026-08-04 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] Alex Williams from Pellera Technologies https://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
+    "title": "Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of EMF image data. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.",
+    "zdi_can": "ZDI-CAN-30928",
+    "zdi_id": "ZDI-26-1221"
+  },
+  "ZDI-26-1222": {
+    "additional_details": "Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135317",
+    "advisory_date": "2026-12-08",
+    "affected_products": [
+      "Windows"
+    ],
+    "affected_vendors": [
+      "Microsoft"
+    ],
+    "credit": "Kyeongmin Kim (@hareh4ru) of KAIST Hacking Lab",
+    "cve": "CVE-2026-135317",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-135317",
+    "cvss": 3.1,
+    "cvss_vector": "AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-09-04 - Vulnerability reported to vendor",
+      "2026-12-08 - Coordinated public release of advisory",
+      "2026-12-08 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1222 ZDI-CAN-30923 Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability 2026-12-08 CVE-2026-135317 https://www.cve.org/CVERecord?id=CVE-2026-135317 3.1 AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N ['Microsoft'] ['Windows'] This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must connect to a malicious server. The specific flaw exists within the Remote Desktop Connection client. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process. Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135317 ['2026-09-04 - Vulnerability reported to vendor', '2026-12-08 - Coordinated public release of advisory', '2026-12-08 - Advisory Updated'] Kyeongmin Kim (@hareh4ru) of KAIST Hacking Lab https://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
+    "title": "Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
+    "updated_date": "2026-12-08",
+    "vulnerability_details": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must connect to a malicious server. The specific flaw exists within the Remote Desktop Connection client. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-30923",
+    "zdi_id": "ZDI-26-1222"
   },
   "ZDI-26-123": {
     "additional_details": "https://github.com/docker/mcp-gateway/pull/247 According to the vendor, the issue impacts a beta version and a CVE will not be assigned.",
