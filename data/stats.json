@@ -1,13 +1,13 @@
 {
   "by_cvss_band": {
-    "critical": 2422,
-    "high": 9818,
-    "low": 1525,
-    "medium": 4173,
+    "critical": 2424,
+    "high": 9841,
+    "low": 1529,
+    "medium": 4178,
     "unknown": 337
   },
   "by_vendor": {
-    "Adobe": 2071,
+    "Adobe": 2073,
     "Advantech": 734,
     "Apple": 824,
     "Autodesk": 531,
@@ -22,10 +22,10 @@
     "Hewlett-Packard": 242,
     "IrfanView": 180,
     "Ivanti": 179,
-    "Linux": 188,
+    "Linux": 193,
     "Microsoft": 1989,
     "Novell": 130,
-    "Oracle": 544,
+    "Oracle": 545,
     "PDF-XChange": 283,
     "SAP": 226,
     "Schneider Electric": 163,
@@ -55,15 +55,15 @@
     "2023": 1908,
     "2024": 1748,
     "2025": 1203,
-    "2026": 1223
+    "2026": 1252
   },
-  "cve_coverage": 15901,
-  "high_cvss": 12240,
-  "total_published": 17630,
-  "total_upcoming": 645,
+  "cve_coverage": 15931,
+  "high_cvss": 12265,
+  "total_published": 17659,
+  "total_upcoming": 650,
   "upcoming_deadline_state": {
-    "due_soon": 64,
-    "future": 414,
-    "past_due": 167
+    "due_soon": 66,
+    "future": 418,
+    "past_due": 166
   }
 }
