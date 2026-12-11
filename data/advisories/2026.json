@@ -8773,20 +8773,20 @@
       "Netdata"
     ],
     "credit": "welpsigh",
-    "cve": null,
-    "cve_url": null,
+    "cve": "CVE-2026-83603",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-83603",
     "cvss": 7.8,
     "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "disclosure_timeline": [
       "2026-01-22 - Vulnerability reported to vendor",
       "2026-12-07 - Coordinated public release of advisory",
-      "2026-12-07 - Advisory Updated"
+      "2026-12-10 - Advisory Updated"
     ],
     "kind": "published",
-    "search_text": "published ZDI-26-1193 ZDI-CAN-28834 Netdata Agent ndsudo Command Directory Traversal Local Privilege Escalation Vulnerability 2026-12-07 7.8 AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H ['Netdata'] ['Agent'] This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the handling of socket file paths. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root. Netdata has issued an update to correct this vulnerability. More details can be found at: https://github.com/netdata/netdata/pull/22745 ['2026-01-22 - Vulnerability reported to vendor', '2026-12-07 - Coordinated public release of advisory', '2026-12-07 - Advisory Updated'] welpsigh https://www.zerodayinitiative.com/advisories/ZDI-26-1193/",
+    "search_text": "published ZDI-26-1193 ZDI-CAN-28834 Netdata Agent ndsudo Command Directory Traversal Local Privilege Escalation Vulnerability 2026-12-07 CVE-2026-83603 https://www.cve.org/CVERecord?id=CVE-2026-83603 7.8 AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H ['Netdata'] ['Agent'] This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the handling of socket file paths. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root. Netdata has issued an update to correct this vulnerability. More details can be found at: https://github.com/netdata/netdata/pull/22745 ['2026-01-22 - Vulnerability reported to vendor', '2026-12-07 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] welpsigh https://www.zerodayinitiative.com/advisories/ZDI-26-1193/",
     "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1193/",
     "title": "Netdata Agent ndsudo Command Directory Traversal Local Privilege Escalation Vulnerability",
-    "updated_date": "2026-12-07",
+    "updated_date": "2026-12-10",
     "vulnerability_details": "This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The specific flaw exists within the handling of socket file paths. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.",
     "zdi_can": "ZDI-CAN-28834",
     "zdi_id": "ZDI-26-1193"
@@ -10583,6 +10583,230 @@
     "zdi_can": "ZDI-CAN-32565",
     "zdi_id": "ZDI-26-1251"
   },
+  "ZDI-26-1252": {
+    "additional_details": "Fixed in version 6.6.1978753000 https://www.philips-hue.com/en-us/support/release-notes/bridge",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD",
+    "cve": "CVE-2026-149719",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149719",
+    "cvss": 3.1,
+    "cvss_vector": "AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-07-28 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1252 ZDI-CAN-28432 (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability 2026-12-10 CVE-2026-149719 https://www.cve.org/CVERecord?id=CVE-2026-149719 3.1 AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N ['Philips'] ['Hue Bridge'] This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The specific flaw exists within the HomeKit Accessory Protocol service, which listens on TCP port 8080 by default. When parsing HTTP requests, the process does not properly validate user-supplied data, which can result in an integer overflow before allocating a buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the device. Fixed in version 6.6.1978753000 https://www.philips-hue.com/en-us/support/release-notes/bridge ['2026-07-28 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD https://www.zerodayinitiative.com/advisories/ZDI-26-1252/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1252/",
+    "title": "(Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The specific flaw exists within the HomeKit Accessory Protocol service, which listens on TCP port 8080 by default. When parsing HTTP requests, the process does not properly validate user-supplied data, which can result in an integer overflow before allocating a buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the device.",
+    "zdi_can": "ZDI-CAN-28432",
+    "zdi_id": "ZDI-26-1252"
+  },
+  "ZDI-26-1253": {
+    "additional_details": "Fixed in version 6.6.1978753000 https://www.philips-hue.com/en-us/support/release-notes/bridge",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD",
+    "cve": "CVE-2026-149720",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149720",
+    "cvss": 4.3,
+    "cvss_vector": "AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "disclosure_timeline": [
+      "2026-07-28 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1253 ZDI-CAN-28433 (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability 2026-12-10 CVE-2026-149720 https://www.cve.org/CVERecord?id=CVE-2026-149720 4.3 AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N ['Philips'] ['Hue Bridge'] This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The specific flaw exists within the HomeKit Accessory Protocol service, which listens on TCP port 8080 by default. When parsing HTTP requests, the process does not properly validate user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the device. Fixed in version 6.6.1978753000 https://www.philips-hue.com/en-us/support/release-notes/bridge ['2026-07-28 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD https://www.zerodayinitiative.com/advisories/ZDI-26-1253/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1253/",
+    "title": "(Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The specific flaw exists within the HomeKit Accessory Protocol service, which listens on TCP port 8080 by default. When parsing HTTP requests, the process does not properly validate user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the device.",
+    "zdi_can": "ZDI-CAN-28433",
+    "zdi_id": "ZDI-26-1253"
+  },
+  "ZDI-26-1254": {
+    "additional_details": "Fixed in version 6.6.1978753000 https://www.philips-hue.com/en-us/support/release-notes/bridge",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "Yannik Marchand",
+    "cve": "CVE-2026-149721",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149721",
+    "cvss": 8.1,
+    "cvss_vector": "AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "disclosure_timeline": [
+      "2026-07-28 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1254 ZDI-CAN-28472 (Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability 2026-12-10 CVE-2026-149721 https://www.cve.org/CVERecord?id=CVE-2026-149721 8.1 AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N ['Philips'] ['Hue Bridge'] This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The specific flaw exists within the HomeKit Authentication service, which listens on TCP port 8080 by default. When handling pairing requests, the service does not properly enforce the expected order of authentication messages. An attacker can leverage this vulnerability to bypass authentication on the system. Fixed in version 6.6.1978753000 https://www.philips-hue.com/en-us/support/release-notes/bridge ['2026-07-28 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] Yannik Marchand https://www.zerodayinitiative.com/advisories/ZDI-26-1254/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1254/",
+    "title": "(Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The specific flaw exists within the HomeKit Authentication service, which listens on TCP port 8080 by default. When handling pairing requests, the service does not properly enforce the expected order of authentication messages. An attacker can leverage this vulnerability to bypass authentication on the system.",
+    "zdi_can": "ZDI-CAN-28472",
+    "zdi_id": "ZDI-26-1254"
+  },
+  "ZDI-26-1255": {
+    "additional_details": "Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "Connor Ford @ByteInsight of TrendAI Zero Day Initiative",
+    "cve": "CVE-2026-149722",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149722",
+    "cvss": 6.5,
+    "cvss_vector": "AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "disclosure_timeline": [
+      "2026-08-25 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1255 ZDI-CAN-33087 Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability 2026-12-10 CVE-2026-149722 https://www.cve.org/CVERecord?id=CVE-2026-149722 6.5 AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H ['Philips'] ['Hue Bridge Pro'] This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The specific flaw exists within the HTTP service, which listens on TCP port 443 by default. The issue results from dereferencing a null pointer. An attacker can leverage this vulnerability to create a denial-of-service condition on the system. Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-08-25 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] Connor Ford @ByteInsight of TrendAI Zero Day Initiative https://www.zerodayinitiative.com/advisories/ZDI-26-1255/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1255/",
+    "title": "Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The specific flaw exists within the HTTP service, which listens on TCP port 443 by default. The issue results from dereferencing a null pointer. An attacker can leverage this vulnerability to create a denial-of-service condition on the system.",
+    "zdi_can": "ZDI-CAN-33087",
+    "zdi_id": "ZDI-26-1255"
+  },
+  "ZDI-26-1256": {
+    "additional_details": "Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "Connor Ford @ByteInsight of TrendAI Zero Day Initiative",
+    "cve": "CVE-2026-149724",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149724",
+    "cvss": 8.0,
+    "cvss_vector": "AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-08-12 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1256 ZDI-CAN-33092 Philips Hue Bridge Pro Stack-based Buffer Overflow Remote Code Execution Vulnerability 2026-12-10 CVE-2026-149724 https://www.cve.org/CVERecord?id=CVE-2026-149724 8.0 AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H ['Philips'] ['Hue Bridge Pro'] This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the HTTP service, which listens on TCP port 443 by default. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of root. Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-08-12 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] Connor Ford @ByteInsight of TrendAI Zero Day Initiative https://www.zerodayinitiative.com/advisories/ZDI-26-1256/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1256/",
+    "title": "Philips Hue Bridge Pro Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the HTTP service, which listens on TCP port 443 by default. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of root.",
+    "zdi_can": "ZDI-CAN-33092",
+    "zdi_id": "ZDI-26-1256"
+  },
+  "ZDI-26-1257": {
+    "additional_details": "Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC",
+    "cve": "CVE-2026-149725",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149725",
+    "cvss": 4.3,
+    "cvss_vector": "AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+    "disclosure_timeline": [
+      "2026-11-06 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1257 ZDI-CAN-35768 (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability 2026-12-10 CVE-2026-149725 https://www.cve.org/CVERecord?id=CVE-2026-149725 4.3 AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N ['Philips'] ['Hue Bridge Pro'] This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of firmware uploads. The issue results from using an attacker controlled value for a security decision. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system. Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-11-06 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC https://www.zerodayinitiative.com/advisories/ZDI-26-1257/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1257/",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of firmware uploads. The issue results from using an attacker controlled value for a security decision. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.",
+    "zdi_can": "ZDI-CAN-35768",
+    "zdi_id": "ZDI-26-1257"
+  },
+  "ZDI-26-1258": {
+    "additional_details": "Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "Joohyun Park (@cdor1) of Xint (@xint_official)",
+    "cve": "CVE-2026-149726",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149726",
+    "cvss": 7.5,
+    "cvss_vector": "AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-11-06 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1258 ZDI-CAN-35769 (Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability 2026-12-10 CVE-2026-149726 https://www.cve.org/CVERecord?id=CVE-2026-149726 7.5 AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H ['Philips'] ['Hue Bridge Pro'] This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of root. Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-11-06 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] Joohyun Park (@cdor1) of Xint (@xint_official) https://www.zerodayinitiative.com/advisories/ZDI-26-1258/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1258/",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of root.",
+    "zdi_can": "ZDI-CAN-35769",
+    "zdi_id": "ZDI-26-1258"
+  },
+  "ZDI-26-1259": {
+    "additional_details": "Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC",
+    "cve": "CVE-2026-149727",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149727",
+    "cvss": 7.5,
+    "cvss_vector": "AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-11-06 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1259 ZDI-CAN-35868 (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability 2026-12-10 CVE-2026-149727 https://www.cve.org/CVERecord?id=CVE-2026-149727 7.5 AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H ['Philips'] ['Hue Bridge Pro'] This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system. Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-11-06 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC https://www.zerodayinitiative.com/advisories/ZDI-26-1259/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1259/",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.",
+    "zdi_can": "ZDI-CAN-35868",
+    "zdi_id": "ZDI-26-1259"
+  },
   "ZDI-26-126": {
     "additional_details": "Ubiquiti Networks has issued an update to correct this vulnerability. More details can be found at: https://community.ui.com/releases/Security-Advisory-Bulletin-058-058/6922ff20-8cd7-4724-8d8c-676458a2d0f9",
     "advisory_date": "2026-02-25",
@@ -10610,6 +10834,202 @@
     "vulnerability_details": "This vulnerability allows network-adjacent attackers to downgrade the communication protocol on affected installations of Ubiquiti Networks AI Pro. Authentication is not required to exploit this vulnerability. The specific flaw exists within the discovery protocol. The issue results from the lack of encryption in the communications channel. An attacker can leverage this vulnerability to downgrade the communication protocol used by the system.",
     "zdi_can": "ZDI-CAN-28274",
     "zdi_id": "ZDI-26-126"
+  },
+  "ZDI-26-1260": {
+    "additional_details": "Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC",
+    "cve": "CVE-2026-149728",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149728",
+    "cvss": 3.9,
+    "cvss_vector": "AV:A/AC:H/PR:H/UI:N/S:U/C:L/I:L/A:L",
+    "disclosure_timeline": [
+      "2026-11-06 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1260 ZDI-CAN-35875 (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability 2026-12-10 CVE-2026-149728 https://www.cve.org/CVERecord?id=CVE-2026-149728 3.9 AV:A/AC:H/PR:H/UI:N/S:U/C:L/I:L/A:L ['Philips'] ['Hue Bridge Pro'] This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the handling of firmware uploads. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of root within the application container. Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-11-06 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC https://www.zerodayinitiative.com/advisories/ZDI-26-1260/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1260/",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the handling of firmware uploads. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of root within the application container.",
+    "zdi_can": "ZDI-CAN-35875",
+    "zdi_id": "ZDI-26-1260"
+  },
+  "ZDI-26-1261": {
+    "additional_details": "Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC",
+    "cve": "CVE-2026-149729",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149729",
+    "cvss": 3.9,
+    "cvss_vector": "AV:A/AC:H/PR:H/UI:N/S:U/C:L/I:L/A:L",
+    "disclosure_timeline": [
+      "2026-11-06 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1261 ZDI-CAN-35876 (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability 2026-12-10 CVE-2026-149729 https://www.cve.org/CVERecord?id=CVE-2026-149729 3.9 AV:A/AC:H/PR:H/UI:N/S:U/C:L/I:L/A:L ['Philips'] ['Hue Bridge Pro'] This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the 050_load_container_image boot script. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of root within the application container. Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-11-06 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC https://www.zerodayinitiative.com/advisories/ZDI-26-1261/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1261/",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the 050_load_container_image boot script. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of root within the application container.",
+    "zdi_can": "ZDI-CAN-35876",
+    "zdi_id": "ZDI-26-1261"
+  },
+  "ZDI-26-1262": {
+    "additional_details": "Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC",
+    "cve": "CVE-2026-149730",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149730",
+    "cvss": 6.3,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:L",
+    "disclosure_timeline": [
+      "2026-11-06 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1262 ZDI-CAN-35877 (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability 2026-12-10 CVE-2026-149730 https://www.cve.org/CVERecord?id=CVE-2026-149730 6.3 AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:L ['Philips'] ['Hue Bridge Pro'] This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The specific flaw exists within the Zigbee Firmware Fetcher. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of root. Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-11-06 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC https://www.zerodayinitiative.com/advisories/ZDI-26-1262/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1262/",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The specific flaw exists within the Zigbee Firmware Fetcher. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of root.",
+    "zdi_can": "ZDI-CAN-35877",
+    "zdi_id": "ZDI-26-1262"
+  },
+  "ZDI-26-1263": {
+    "additional_details": "Fixed in version 6.7.2071656000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC",
+    "cve": "CVE-2026-149731",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149731",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-11-06 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1263 ZDI-CAN-35878 (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability 2026-12-10 CVE-2026-149731 https://www.cve.org/CVERecord?id=CVE-2026-149731 7.8 AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H ['Philips'] ['Hue Bridge Pro'] This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The specific flaw exists within the Zigbee Firmware Fetcher. By creating a symbolic link, an attacker can abuse the service to overwrite arbitrary files. An attacker can leverage this in conjunction with other vulnerabilities to escalate privileges and execute arbitrary code in the context of root on the device. Fixed in version 6.7.2071656000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-11-06 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] V\u0169 Ch\u00ed Th\u00e0nh (@vcth4nh) and Hu\u1ef3nh \u0110\u1ee9c Tin (@ductinm) of VinSOC https://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The specific flaw exists within the Zigbee Firmware Fetcher. By creating a symbolic link, an attacker can abuse the service to overwrite arbitrary files. An attacker can leverage this in conjunction with other vulnerabilities to escalate privileges and execute arbitrary code in the context of root on the device.",
+    "zdi_can": "ZDI-CAN-35878",
+    "zdi_id": "ZDI-26-1263"
+  },
+  "ZDI-26-1264": {
+    "additional_details": "Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "ByungYoung Yi (@yibarrack), and KeunHo Kim (@gn0sis__) of Out of Bounds (@oobs_io)",
+    "cve": "CVE-2026-149733",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149733",
+    "cvss": 3.5,
+    "cvss_vector": "AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+    "disclosure_timeline": [
+      "2026-11-06 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1264 ZDI-CAN-35898 (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability 2026-12-10 CVE-2026-149733 https://www.cve.org/CVERecord?id=CVE-2026-149733 3.5 AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L ['Philips'] ['Hue Bridge Pro'] This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to create a denial-of-service condition on the system. Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-11-06 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] ByungYoung Yi (@yibarrack), and KeunHo Kim (@gn0sis__) of Out of Bounds (@oobs_io) https://www.zerodayinitiative.com/advisories/ZDI-26-1264/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1264/",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to create a denial-of-service condition on the system.",
+    "zdi_can": "ZDI-CAN-35898",
+    "zdi_id": "ZDI-26-1264"
+  },
+  "ZDI-26-1265": {
+    "additional_details": "Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "Hue Bridge Pro"
+    ],
+    "affected_vendors": [
+      "Philips"
+    ],
+    "credit": "Hank Chen (@Hank0438) of InnoEdge Labs",
+    "cve": "CVE-2026-149734",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149734",
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-11-06 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1265 ZDI-CAN-36188 (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability 2026-12-10 CVE-2026-149734 https://www.cve.org/CVERecord?id=CVE-2026-149734 7.8 AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H ['Philips'] ['Hue Bridge Pro'] This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability. The specific flaw exists within the AMLTEE kernel module. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root on the device. Fixed in version 6.6.2071632000 https://www.philips-hue.com/en-us/support/release-notes/bridge-pro ['2026-11-06 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] Hank Chen (@Hank0438) of InnoEdge Labs https://www.zerodayinitiative.com/advisories/ZDI-26-1265/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1265/",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability. The specific flaw exists within the AMLTEE kernel module. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root on the device.",
+    "zdi_can": "ZDI-CAN-36188",
+    "zdi_id": "ZDI-26-1265"
+  },
+  "ZDI-26-1266": {
+    "additional_details": "MariaDB has issued an update to correct this vulnerability. More details can be found at: https://github.com/MariaDB/server/commit/0c8cfc362063b8cff16001e6e77b5ed06c16f4dd",
+    "advisory_date": "2026-12-10",
+    "affected_products": [
+      "MariaDB"
+    ],
+    "affected_vendors": [
+      "MariaDB"
+    ],
+    "credit": "Anonymous",
+    "cve": "CVE-2026-149741",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149741",
+    "cvss": 7.5,
+    "cvss_vector": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-07-16 - Vulnerability reported to vendor",
+      "2026-12-10 - Coordinated public release of advisory",
+      "2026-12-10 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1266 ZDI-CAN-30672 MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability 2026-12-10 CVE-2026-149741 https://www.cve.org/CVERecord?id=CVE-2026-149741 7.5 AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H ['MariaDB'] ['MariaDB'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability. The specific flaw exists within the processing of SQL queries. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of the service account. MariaDB has issued an update to correct this vulnerability. More details can be found at: https://github.com/MariaDB/server/commit/0c8cfc362063b8cff16001e6e77b5ed06c16f4dd ['2026-07-16 - Vulnerability reported to vendor', '2026-12-10 - Coordinated public release of advisory', '2026-12-10 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1266/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1266/",
+    "title": "MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-10",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability. The specific flaw exists within the processing of SQL queries. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of the service account.",
+    "zdi_can": "ZDI-CAN-30672",
+    "zdi_id": "ZDI-26-1266"
   },
   "ZDI-26-127": {
     "additional_details": "Ubiquiti Networks has issued an update to correct this vulnerability. More details can be found at: https://community.ui.com/releases/Security-Advisory-Bulletin-058-058/6922ff20-8cd7-4724-8d8c-676458a2d0f9",
