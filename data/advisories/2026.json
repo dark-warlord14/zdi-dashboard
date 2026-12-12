@@ -11031,6 +11031,34 @@
     "zdi_can": "ZDI-CAN-30672",
     "zdi_id": "ZDI-26-1266"
   },
+  "ZDI-26-1267": {
+    "additional_details": "Fixed in 7-Zip 26.06 https://github.com/ip7z/7zip/commit/d3296e39e1f1f92c7b41c0c3848e65640428d42d",
+    "advisory_date": "2026-12-11",
+    "affected_products": [
+      "7-Zip"
+    ],
+    "affected_vendors": [
+      "7-Zip"
+    ],
+    "credit": "Anonymous",
+    "cve": "CVE-2026-149744",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-149744",
+    "cvss": 7.0,
+    "cvss_vector": "AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-10-29 - Vulnerability reported to vendor",
+      "2026-12-11 - Coordinated public release of advisory",
+      "2026-12-11 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1267 ZDI-CAN-35236 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability 2026-12-11 CVE-2026-149744 https://www.cve.org/CVERecord?id=CVE-2026-149744 7.0 AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H ['7-Zip'] ['7-Zip'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of CAB files. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this vulnerability to execute code in the context of the current process. Fixed in 7-Zip 26.06 https://github.com/ip7z/7zip/commit/d3296e39e1f1f92c7b41c0c3848e65640428d42d ['2026-10-29 - Vulnerability reported to vendor', '2026-12-11 - Coordinated public release of advisory', '2026-12-11 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1267/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1267/",
+    "title": "7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-11",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of CAB files. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "zdi_can": "ZDI-CAN-35236",
+    "zdi_id": "ZDI-26-1267"
+  },
   "ZDI-26-127": {
     "additional_details": "Ubiquiti Networks has issued an update to correct this vulnerability. More details can be found at: https://community.ui.com/releases/Security-Advisory-Bulletin-058-058/6922ff20-8cd7-4724-8d8c-676458a2d0f9",
     "advisory_date": "2026-02-25",

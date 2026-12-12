@@ -1,5 +1,137 @@
 [
   {
+    "cvss": 7.6,
+    "cvss_vector": "AV:P/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Ankur Saini (@kernelm0de)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "VMware",
+    "vendor_url": "https://www.vmware.com",
+    "zdi_can": "ZDI-CAN-36928"
+  },
+  {
+    "cvss": 7.6,
+    "cvss_vector": "AV:P/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Ankur Saini (@kernelm0de)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "VMware",
+    "vendor_url": "https://www.vmware.com",
+    "zdi_can": "ZDI-CAN-36919"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "NVIDIA",
+    "vendor_url": "https://www.nvidia.com/en-us/",
+    "zdi_can": "ZDI-CAN-37830"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "NVIDIA",
+    "vendor_url": "https://www.nvidia.com/en-us/",
+    "zdi_can": "ZDI-CAN-37839"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "NVIDIA",
+    "vendor_url": "https://www.nvidia.com/en-us/",
+    "zdi_can": "ZDI-CAN-37847"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "NVIDIA",
+    "vendor_url": "https://www.nvidia.com/en-us/",
+    "zdi_can": "ZDI-CAN-37838"
+  },
+  {
+    "cvss": 7.6,
+    "cvss_vector": "AV:P/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Ankur Saini (@kernelm0de)",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "VMware",
+    "vendor_url": "https://www.vmware.com",
+    "zdi_can": "ZDI-CAN-36926"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "NVIDIA",
+    "vendor_url": "https://www.nvidia.com/en-us/",
+    "zdi_can": "ZDI-CAN-37836"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "NVIDIA",
+    "vendor_url": "https://www.nvidia.com/en-us/",
+    "zdi_can": "ZDI-CAN-37837"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "NVIDIA",
+    "vendor_url": "https://www.nvidia.com/en-us/",
+    "zdi_can": "ZDI-CAN-37840"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-10",
+    "discoverer": "Mat Powell of TrendAI Zero Day Initiative",
+    "kind": "upcoming",
+    "reported_date": "2026-12-11",
+    "status": "upcoming",
+    "vendor": "NVIDIA",
+    "vendor_url": "https://www.nvidia.com/en-us/",
+    "zdi_can": "ZDI-CAN-37841"
+  },
+  {
     "cvss": 7.8,
     "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "deadline": "2027-04-09",
@@ -10,18 +142,6 @@
     "vendor": "LibreOffice",
     "vendor_url": "https://www.libreoffice.org/about-us/security/",
     "zdi_can": "ZDI-CAN-32879"
-  },
-  {
-    "cvss": 8.8,
-    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "deadline": "2027-04-09",
-    "discoverer": "ursobad, kidz0",
-    "kind": "upcoming",
-    "reported_date": "2026-12-10",
-    "status": "upcoming",
-    "vendor": "Linux",
-    "vendor_url": "https://www.linux.org/",
-    "zdi_can": "ZDI-CAN-36748"
   },
   {
     "cvss": 7.8,
@@ -3840,18 +3960,6 @@
     "zdi_can": "ZDI-CAN-33463"
   },
   {
-    "cvss": 7.0,
-    "cvss_vector": "AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2027-02-26",
-    "discoverer": "Anonymous",
-    "kind": "upcoming",
-    "reported_date": "2026-10-29",
-    "status": "upcoming",
-    "vendor": "7-Zip",
-    "vendor_url": null,
-    "zdi_can": "ZDI-CAN-35236"
-  },
-  {
     "cvss": 7.8,
     "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "deadline": "2027-02-25",
@@ -5614,18 +5722,6 @@
     "vendor": "RAGFlow",
     "vendor_url": "https://ragflow.io/",
     "zdi_can": "ZDI-CAN-32416"
-  },
-  {
-    "cvss": 4.3,
-    "cvss_vector": "AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-    "deadline": "2026-12-25",
-    "discoverer": "Connor Ford @ByteInsight of TrendAI Zero Day Initiative",
-    "kind": "upcoming",
-    "reported_date": "2026-08-27",
-    "status": "upcoming",
-    "vendor": "Philips",
-    "vendor_url": "https://www.signify.com/global/product-security/coordinated-vulnerability-disclosure",
-    "zdi_can": "ZDI-CAN-33088"
   },
   {
     "cvss": 7.8,

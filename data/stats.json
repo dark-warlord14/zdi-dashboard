@@ -1,9 +1,9 @@
 {
   "by_cvss_band": {
     "critical": 2427,
-    "high": 9858,
+    "high": 9868,
     "low": 1534,
-    "medium": 4181,
+    "medium": 4180,
     "unknown": 337
   },
   "by_vendor": {
@@ -22,7 +22,7 @@
     "Hewlett-Packard": 242,
     "IrfanView": 180,
     "Ivanti": 179,
-    "Linux": 196,
+    "Linux": 195,
     "Microsoft": 1989,
     "Novell": 130,
     "Oracle": 545,
@@ -55,15 +55,15 @@
     "2023": 1908,
     "2024": 1748,
     "2025": 1203,
-    "2026": 1267
+    "2026": 1268
   },
-  "cve_coverage": 15947,
-  "high_cvss": 12285,
-  "total_published": 17674,
-  "total_upcoming": 663,
+  "cve_coverage": 15948,
+  "high_cvss": 12295,
+  "total_published": 17675,
+  "total_upcoming": 671,
   "upcoming_deadline_state": {
-    "due_soon": 54,
-    "future": 434,
+    "due_soon": 53,
+    "future": 443,
     "past_due": 175
   }
 }

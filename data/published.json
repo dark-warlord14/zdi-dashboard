@@ -1,5 +1,20 @@
 [
   {
+    "cve": "CVE-2026-149744",
+    "cvss": 7.0,
+    "cvss_vector": null,
+    "description_snippet": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exis...",
+    "kind": "published",
+    "published_date": "2026-12-11",
+    "title": "7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-11",
+    "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1267/",
+    "vendor": "7-Zip",
+    "vendor_url": null,
+    "zdi_can": "ZDI-CAN-35236",
+    "zdi_id": "ZDI-26-1267"
+  },
+  {
     "cve": "CVE-2026-149741",
     "cvss": 7.5,
     "cvss_vector": null,
