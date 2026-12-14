@@ -1,9 +1,9 @@
 {
   "by_cvss_band": {
     "critical": 2427,
-    "high": 9868,
+    "high": 9869,
     "low": 1534,
-    "medium": 4180,
+    "medium": 4179,
     "unknown": 337
   },
   "by_vendor": {
@@ -58,7 +58,7 @@
     "2026": 1268
   },
   "cve_coverage": 15948,
-  "high_cvss": 12295,
+  "high_cvss": 12296,
   "total_published": 17675,
   "total_upcoming": 671,
   "upcoming_deadline_state": {

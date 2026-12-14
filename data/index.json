@@ -318150,6 +318150,19 @@
     "zdi_id": "ZDI-05-001"
   },
   {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-13",
+    "discoverer": "Anonymous",
+    "id": "ZDI-CAN-31463",
+    "kind": "upcoming",
+    "reported_date": "2026-12-14",
+    "status": "upcoming",
+    "vendor": "Redland",
+    "vendor_url": "https://librdf.org/",
+    "zdi_can": "ZDI-CAN-31463"
+  },
+  {
     "cvss": 7.6,
     "cvss_vector": "AV:P/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "deadline": "2027-04-10",
@@ -323959,19 +323972,6 @@
     "vendor": "Google DeepMind",
     "vendor_url": "https://deepmind.google/",
     "zdi_can": "ZDI-CAN-32162"
-  },
-  {
-    "cvss": 6.7,
-    "cvss_vector": "AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
-    "deadline": "2027-01-08",
-    "discoverer": "Anonymous",
-    "id": "ZDI-CAN-31246",
-    "kind": "upcoming",
-    "reported_date": "2026-09-10",
-    "status": "upcoming",
-    "vendor": "Google",
-    "vendor_url": "https://www.google.com/",
-    "zdi_can": "ZDI-CAN-31246"
   },
   {
     "cvss": 7.8,
