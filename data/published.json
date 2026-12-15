@@ -1,5 +1,20 @@
 [
   {
+    "cve": "CVE-2026-127507",
+    "cvss": 9.8,
+    "cvss_vector": null,
+    "description_snippet": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The specific flaw exists within the parsing of XML DB Authorization headers. The i...",
+    "kind": "published",
+    "published_date": "2026-12-15",
+    "title": "Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-15",
+    "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+    "vendor": "Oracle",
+    "vendor_url": null,
+    "zdi_can": "ZDI-CAN-36322",
+    "zdi_id": "ZDI-26-1268"
+  },
+  {
     "cve": "CVE-2026-149744",
     "cvss": 7.0,
     "cvss_vector": null,
@@ -3020,9 +3035,9 @@
     "cvss_vector": null,
     "description_snippet": "This vulnerability allows local attackers to escalate privileges on affected installations of Python Packaging Authority pip. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability....",
     "kind": "published",
-    "published_date": "2026-11-24",
+    "published_date": "2026-12-15",
     "title": "(0Day) Python Packaging Authority pip Configuration File Incorrect Permission Assignment Local Privilege Escalation Vulnerability",
-    "updated_date": "2026-11-24",
+    "updated_date": "2026-12-15",
     "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1066/",
     "vendor": "Python Packaging Authority",
     "vendor_url": null,

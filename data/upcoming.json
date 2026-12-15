@@ -2,6 +2,66 @@
   {
     "cvss": 7.8,
     "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-14",
+    "discoverer": "MapleAutumn",
+    "kind": "upcoming",
+    "reported_date": "2026-12-15",
+    "status": "upcoming",
+    "vendor": "LibreOffice",
+    "vendor_url": "https://www.libreoffice.org/about-us/security/",
+    "zdi_can": "ZDI-CAN-36581"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-04-14",
+    "discoverer": "Florian K",
+    "kind": "upcoming",
+    "reported_date": "2026-12-15",
+    "status": "upcoming",
+    "vendor": "Linux",
+    "vendor_url": "https://www.linux.org/",
+    "zdi_can": "ZDI-CAN-36809"
+  },
+  {
+    "cvss": 8.8,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-14",
+    "discoverer": "Anonymous",
+    "kind": "upcoming",
+    "reported_date": "2026-12-15",
+    "status": "upcoming",
+    "vendor": "Oracle",
+    "vendor_url": "https://www.oracle.com",
+    "zdi_can": "ZDI-CAN-38060"
+  },
+  {
+    "cvss": 8.8,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-14",
+    "discoverer": "Anonymous",
+    "kind": "upcoming",
+    "reported_date": "2026-12-15",
+    "status": "upcoming",
+    "vendor": "Oracle",
+    "vendor_url": "https://www.oracle.com",
+    "zdi_can": "ZDI-CAN-38059"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-14",
+    "discoverer": "Anonymous",
+    "kind": "upcoming",
+    "reported_date": "2026-12-15",
+    "status": "upcoming",
+    "vendor": "X.Org",
+    "vendor_url": "https://www.x.org/",
+    "zdi_can": "ZDI-CAN-36734"
+  },
+  {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "deadline": "2027-04-13",
     "discoverer": "Anonymous",
     "kind": "upcoming",
@@ -4260,18 +4320,6 @@
     "zdi_can": "ZDI-CAN-31154"
   },
   {
-    "cvss": 9.8,
-    "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2027-02-25",
-    "discoverer": "Taisic Yun (@taisic_) of Theori, with Xint",
-    "kind": "upcoming",
-    "reported_date": "2026-10-28",
-    "status": "upcoming",
-    "vendor": "Oracle",
-    "vendor_url": "https://www.oracle.com",
-    "zdi_can": "ZDI-CAN-36322"
-  },
-  {
     "cvss": 3.3,
     "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
     "deadline": "2027-02-25",
@@ -5410,18 +5458,6 @@
     "vendor": "Apple",
     "vendor_url": "https://www.apple.com",
     "zdi_can": "ZDI-CAN-32028"
-  },
-  {
-    "cvss": 9.8,
-    "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "deadline": "2027-01-08",
-    "discoverer": "Charbel (dwbruijn)",
-    "kind": "upcoming",
-    "reported_date": "2026-09-10",
-    "status": "upcoming",
-    "vendor": "Cesanta",
-    "vendor_url": "https://cesanta.com/",
-    "zdi_can": "ZDI-CAN-29386"
   },
   {
     "cvss": 7.8,

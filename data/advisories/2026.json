@@ -4845,7 +4845,7 @@
   },
   "ZDI-26-1066": {
     "additional_details": "11/14/24 - ZDI reported the vulnerability to the vendor 05/02/25 - ZDI asked for updates 05/03/25 - the vendor rejected the report, stating it did not consider the issue a vulnerability 12/16/25 - ZDI informed the vendor that it would proceed with disclosing the report as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
-    "advisory_date": "2026-11-24",
+    "advisory_date": "2026-12-15",
     "affected_products": [
       "pip"
     ],
@@ -4859,14 +4859,14 @@
     "cvss_vector": "AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
     "disclosure_timeline": [
       "2024-11-14 - Vulnerability reported to vendor",
-      "2026-11-24 - Coordinated public release of advisory",
-      "2026-11-24 - Advisory Updated"
+      "2026-12-15 - Coordinated public release of advisory",
+      "2026-12-15 - Advisory Updated"
     ],
     "kind": "published",
-    "search_text": "published ZDI-26-1066 ZDI-CAN-25377 (0Day) Python Packaging Authority pip Configuration File Incorrect Permission Assignment Local Privilege Escalation Vulnerability 2026-11-24 CVE-2026-136440 https://www.cve.org/CVERecord?id=CVE-2026-136440 7.3 AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H ['Python Packaging Authority'] ['pip'] This vulnerability allows local attackers to escalate privileges on affected installations of Python Packaging Authority pip. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. User interaction on the part of a target user is also required. The specific flaw exists within the way configuration files are stored. The issue results from incorrect permissions on files. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of a target user. 11/14/24 - ZDI reported the vulnerability to the vendor 05/02/25 - ZDI asked for updates 05/03/25 - the vendor rejected the report, stating it did not consider the issue a vulnerability 12/16/25 - ZDI informed the vendor that it would proceed with disclosing the report as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2024-11-14 - Vulnerability reported to vendor', '2026-11-24 - Coordinated public release of advisory', '2026-11-24 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1066/",
+    "search_text": "published ZDI-26-1066 ZDI-CAN-25377 (0Day) Python Packaging Authority pip Configuration File Incorrect Permission Assignment Local Privilege Escalation Vulnerability 2026-12-15 CVE-2026-136440 https://www.cve.org/CVERecord?id=CVE-2026-136440 7.3 AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H ['Python Packaging Authority'] ['pip'] This vulnerability allows local attackers to escalate privileges on affected installations of Python Packaging Authority pip. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. User interaction on the part of a target user is also required. The specific flaw exists within the way configuration files are stored. The issue results from incorrect permissions on files. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of a target user. 11/14/24 - ZDI reported the vulnerability to the vendor 05/02/25 - ZDI asked for updates 05/03/25 - the vendor rejected the report, stating it did not consider the issue a vulnerability 12/16/25 - ZDI informed the vendor that it would proceed with disclosing the report as a 0-day advisory -- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product ['2024-11-14 - Vulnerability reported to vendor', '2026-12-15 - Coordinated public release of advisory', '2026-12-15 - Advisory Updated'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-26-1066/",
     "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1066/",
     "title": "(0Day) Python Packaging Authority pip Configuration File Incorrect Permission Assignment Local Privilege Escalation Vulnerability",
-    "updated_date": "2026-11-24",
+    "updated_date": "2026-12-15",
     "vulnerability_details": "This vulnerability allows local attackers to escalate privileges on affected installations of Python Packaging Authority pip. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. User interaction on the part of a target user is also required. The specific flaw exists within the way configuration files are stored. The issue results from incorrect permissions on files. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of a target user.",
     "zdi_can": "ZDI-CAN-25377",
     "zdi_id": "ZDI-26-1066"
@@ -11058,6 +11058,34 @@
     "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of CAB files. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this vulnerability to execute code in the context of the current process.",
     "zdi_can": "ZDI-CAN-35236",
     "zdi_id": "ZDI-26-1267"
+  },
+  "ZDI-26-1268": {
+    "additional_details": "Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspudec2026.html",
+    "advisory_date": "2026-12-15",
+    "affected_products": [
+      "Database"
+    ],
+    "affected_vendors": [
+      "Oracle"
+    ],
+    "credit": "Taisic Yun (@taisic_) of Theori, with Xint",
+    "cve": "CVE-2026-127507",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-127507",
+    "cvss": 9.8,
+    "cvss_vector": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-10-28 - Vulnerability reported to vendor",
+      "2026-12-15 - Coordinated public release of advisory",
+      "2026-12-15 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1268 ZDI-CAN-36322 Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability 2026-12-15 CVE-2026-127507 https://www.cve.org/CVERecord?id=CVE-2026-127507 9.8 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H ['Oracle'] ['Database'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The specific flaw exists within the parsing of XML DB Authorization headers. The issue results from the lack of proper validation of user-supplied data, which can result in an integer underflow before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the service account. Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspudec2026.html ['2026-10-28 - Vulnerability reported to vendor', '2026-12-15 - Coordinated public release of advisory', '2026-12-15 - Advisory Updated'] Taisic Yun (@taisic_) of Theori, with Xint https://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+    "title": "Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-15",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The specific flaw exists within the parsing of XML DB Authorization headers. The issue results from the lack of proper validation of user-supplied data, which can result in an integer underflow before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the service account.",
+    "zdi_can": "ZDI-CAN-36322",
+    "zdi_id": "ZDI-26-1268"
   },
   "ZDI-26-127": {
     "additional_details": "Ubiquiti Networks has issued an update to correct this vulnerability. More details can be found at: https://community.ui.com/releases/Security-Advisory-Bulletin-058-058/6922ff20-8cd7-4724-8d8c-676458a2d0f9",
