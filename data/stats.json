@@ -1,13 +1,13 @@
 {
   "by_cvss_band": {
     "critical": 2426,
-    "high": 9874,
+    "high": 9883,
     "low": 1534,
     "medium": 4179,
     "unknown": 337
   },
   "by_vendor": {
-    "Adobe": 2073,
+    "Adobe": 2076,
     "Advantech": 734,
     "Apple": 824,
     "Autodesk": 531,
@@ -58,12 +58,12 @@
     "2026": 1269
   },
   "cve_coverage": 15949,
-  "high_cvss": 12300,
+  "high_cvss": 12309,
   "total_published": 17676,
-  "total_upcoming": 674,
+  "total_upcoming": 683,
   "upcoming_deadline_state": {
     "due_soon": 52,
-    "future": 447,
+    "future": 456,
     "past_due": 175
   }
 }
