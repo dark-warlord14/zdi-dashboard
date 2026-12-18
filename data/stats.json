@@ -2,7 +2,7 @@
   "by_cvss_band": {
     "critical": 2426,
     "high": 9889,
-    "low": 1534,
+    "low": 1535,
     "medium": 4182,
     "unknown": 337
   },
@@ -55,15 +55,15 @@
     "2023": 1908,
     "2024": 1748,
     "2025": 1203,
-    "2026": 1269
+    "2026": 1285
   },
-  "cve_coverage": 15949,
+  "cve_coverage": 15963,
   "high_cvss": 12315,
-  "total_published": 17676,
-  "total_upcoming": 692,
+  "total_published": 17692,
+  "total_upcoming": 677,
   "upcoming_deadline_state": {
-    "due_soon": 62,
-    "future": 455,
-    "past_due": 175
+    "due_soon": 55,
+    "future": 450,
+    "past_due": 172
   }
 }
