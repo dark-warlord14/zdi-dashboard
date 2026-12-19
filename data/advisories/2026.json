@@ -11591,6 +11591,34 @@
     "zdi_can": "ZDI-CAN-34163",
     "zdi_id": "ZDI-26-1284"
   },
+  "ZDI-26-1285": {
+    "additional_details": "Apache has issued an update to correct this vulnerability. More details can be found at: https://lists.apache.org/thread/d9mz03wlh1by1hkx490wm7q0r1foggho",
+    "advisory_date": "2026-12-18",
+    "affected_products": [
+      "Pinot"
+    ],
+    "affected_vendors": [
+      "Apache"
+    ],
+    "credit": "Rocco Calvi (@TecR0c) with TecSecurity",
+    "cve": "CVE-2026-138348",
+    "cve_url": "https://www.cve.org/CVERecord?id=CVE-2026-138348",
+    "cvss": 8.8,
+    "cvss_vector": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "disclosure_timeline": [
+      "2026-11-19 - Vulnerability reported to vendor",
+      "2026-12-18 - Coordinated public release of advisory",
+      "2026-12-18 - Advisory Updated"
+    ],
+    "kind": "published",
+    "search_text": "published ZDI-26-1285 ZDI-CAN-29572 Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability 2026-12-18 CVE-2026-138348 https://www.cve.org/CVERecord?id=CVE-2026-138348 8.8 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H ['Apache'] ['Pinot'] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The specific flaw exists within the implementation of the create method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the service account. Apache has issued an update to correct this vulnerability. More details can be found at: https://lists.apache.org/thread/d9mz03wlh1by1hkx490wm7q0r1foggho ['2026-11-19 - Vulnerability reported to vendor', '2026-12-18 - Coordinated public release of advisory', '2026-12-18 - Advisory Updated'] Rocco Calvi (@TecR0c) with TecSecurity https://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
+    "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
+    "title": "Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-18",
+    "vulnerability_details": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The specific flaw exists within the implementation of the create method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the service account.",
+    "zdi_can": "ZDI-CAN-29572",
+    "zdi_id": "ZDI-26-1285"
+  },
   "ZDI-26-129": {
     "additional_details": "Socomec has issued an update to correct this vulnerability. More details can be found at: https://emea.socomec.com/en/resource-center/resource-type/cyber-vulnerabilities-601",
     "advisory_date": "2026-02-25",

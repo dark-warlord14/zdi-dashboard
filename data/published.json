@@ -1,5 +1,20 @@
 [
   {
+    "cve": "CVE-2026-138348",
+    "cvss": 8.8,
+    "cvss_vector": null,
+    "description_snippet": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The specific flaw exists within the implementation of the create method. The issue result...",
+    "kind": "published",
+    "published_date": "2026-12-18",
+    "title": "Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+    "updated_date": "2026-12-18",
+    "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
+    "vendor": "Apache",
+    "vendor_url": null,
+    "zdi_can": "ZDI-CAN-29572",
+    "zdi_id": "ZDI-26-1285"
+  },
+  {
     "cve": "CVE-2026-149561",
     "cvss": 7.8,
     "cvss_vector": null,
