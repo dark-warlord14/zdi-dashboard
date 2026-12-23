@@ -1,8 +1,8 @@
 {
   "by_cvss_band": {
-    "critical": 2426,
-    "high": 9910,
-    "low": 1537,
+    "critical": 2427,
+    "high": 9931,
+    "low": 1539,
     "medium": 4190,
     "unknown": 337
   },
@@ -16,16 +16,16 @@
     "D-Link": 261,
     "Delta Electronics": 293,
     "Delta Industrial Automation": 220,
-    "Foxit": 944,
+    "Foxit": 948,
     "Fuji Electric": 197,
     "Hewlett Packard Enterprise": 304,
     "Hewlett-Packard": 242,
     "IrfanView": 180,
     "Ivanti": 179,
     "Linux": 197,
-    "Microsoft": 1989,
+    "Microsoft": 1990,
     "Oracle": 547,
-    "PDF-XChange": 283,
+    "PDF-XChange": 296,
     "SAP": 226,
     "Schneider Electric": 163,
     "Siemens": 398,
@@ -58,12 +58,12 @@
     "2026": 1286
   },
   "cve_coverage": 15964,
-  "high_cvss": 12336,
+  "high_cvss": 12358,
   "total_published": 17693,
-  "total_upcoming": 707,
+  "total_upcoming": 731,
   "upcoming_deadline_state": {
-    "due_soon": 52,
-    "future": 474,
+    "due_soon": 56,
+    "future": 494,
     "past_due": 181
   }
 }
