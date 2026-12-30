@@ -318474,6 +318474,32 @@
     "zdi_id": "ZDI-05-001"
   },
   {
+    "cvss": 7.8,
+    "cvss_vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "deadline": "2027-04-28",
+    "discoverer": "06fe5fd2bc53027c4a3b7e395af0b850e7b8a044",
+    "id": "ZDI-CAN-36614",
+    "kind": "upcoming",
+    "reported_date": "2026-12-29",
+    "status": "upcoming",
+    "vendor": "ICONICS",
+    "vendor_url": "https://iconics.com/",
+    "zdi_can": "ZDI-CAN-36614"
+  },
+  {
+    "cvss": 7.6,
+    "cvss_vector": "AV:P/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "deadline": "2027-04-28",
+    "discoverer": "Ankur Saini (@kernelm0de)",
+    "id": "ZDI-CAN-36908",
+    "kind": "upcoming",
+    "reported_date": "2026-12-29",
+    "status": "upcoming",
+    "vendor": "VMware",
+    "vendor_url": "https://www.vmware.com",
+    "zdi_can": "ZDI-CAN-36908"
+  },
+  {
     "cvss": 8.1,
     "cvss_vector": "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "deadline": "2027-04-22",

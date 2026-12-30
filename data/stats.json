@@ -1,7 +1,7 @@
 {
   "by_cvss_band": {
     "critical": 2427,
-    "high": 9945,
+    "high": 9947,
     "low": 1540,
     "medium": 4190,
     "unknown": 337
@@ -58,12 +58,12 @@
     "2026": 1286
   },
   "cve_coverage": 15964,
-  "high_cvss": 12372,
+  "high_cvss": 12374,
   "total_published": 17693,
-  "total_upcoming": 746,
+  "total_upcoming": 748,
   "upcoming_deadline_state": {
-    "due_soon": 46,
-    "future": 506,
+    "due_soon": 53,
+    "future": 501,
     "past_due": 194
   }
 }
