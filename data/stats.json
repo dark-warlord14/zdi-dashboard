@@ -1,7 +1,7 @@
 {
   "by_cvss_band": {
     "critical": 2427,
-    "high": 9947,
+    "high": 9957,
     "low": 1540,
     "medium": 4190,
     "unknown": 337
@@ -22,7 +22,7 @@
     "Hewlett-Packard": 242,
     "IrfanView": 180,
     "Ivanti": 179,
-    "Linux": 197,
+    "Linux": 198,
     "Microsoft": 1990,
     "Oracle": 550,
     "PDF-XChange": 296,
@@ -58,12 +58,12 @@
     "2026": 1286
   },
   "cve_coverage": 15964,
-  "high_cvss": 12374,
+  "high_cvss": 12384,
   "total_published": 17693,
-  "total_upcoming": 748,
+  "total_upcoming": 758,
   "upcoming_deadline_state": {
-    "due_soon": 53,
-    "future": 501,
+    "due_soon": 56,
+    "future": 508,
     "past_due": 194
   }
 }
