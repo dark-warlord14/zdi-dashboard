@@ -76,8 +76,8 @@ const App = {
             <div class="stats-bar">
                 ${Components.statCard('Published', this.published.length)}
                 ${Components.statCard('Upcoming', this.upcoming.length)}
-                ${Components.statCard('High CVSS', (this.index || []).filter(r => Number(r.cvss) >= 7).length)}
-                ${Components.statCard('Vendors', vendors.length)}
+                ${Components.statCard('CVSS 7+ (all)', (this.index || []).filter(r => Number(r.cvss) >= 7).length)}
+                ${Components.statCard(kind === 'published' ? 'Published vendor names' : 'Upcoming vendor names', vendors.length)}
             </div>
             ${this.filtersHtml(kind, vendors)}
             <div class="result-count">Showing ${page.length} of ${filtered.length} records</div>
@@ -314,7 +314,7 @@ const App = {
             <div class="stats-bar">
                 ${Components.statCard('Published', stats.total_published || this.published.length)}
                 ${Components.statCard('Upcoming', stats.total_upcoming || this.upcoming.length)}
-                ${Components.statCard('High CVSS', stats.high_cvss || 0)}
+                ${Components.statCard('CVSS 7+ (all)', stats.high_cvss || 0)}
                 ${Components.statCard('With CVE', stats.cve_coverage || 0)}
             </div>
             <div class="chart-grid">
