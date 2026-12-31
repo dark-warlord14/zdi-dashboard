@@ -15,6 +15,7 @@ from zdi.config import BASE_URL, DATA_DIR, PUBLISHED_URL, UPCOMING_URL
 from zdi.models import AdvisoryDetail, PublishedAdvisory, UpcomingAdvisory
 from zdi.parser import parse_advisory_detail, parse_published, parse_upcoming, parse_years
 from zdi.stats import build_stats
+from zdi.vendors import normalise_vendor_case
 
 HEADERS = {
     "User-Agent": "zdi-dashboard/0.1 (+https://github.com/; security research archive)",
@@ -215,6 +216,21 @@ def index_entries(
     return entries
 
 
+def backfill_cves(published: list[PublishedAdvisory], details: dict[str, AdvisoryDetail]) -> None:
+    """Add CVEs that only the list row has to the detail record.
+
+    Cached detail records are not fetched again, and some were saved with the first CVE only.
+    """
+    for record in published:
+        detail = details.get(record.zdi_id)
+        if not detail:
+            continue
+        detail.add_cves(record.cves)
+        missing = [cve for cve in detail.cves if cve not in detail.search_text]
+        if missing:
+            detail.search_text = " ".join([detail.search_text, *missing]).strip()
+
+
 def write_public_data(
     data_dir: Path,
     published: list[PublishedAdvisory],
@@ -222,6 +238,8 @@ def write_public_data(
     details: dict[str, AdvisoryDetail],
 ) -> None:
     data_dir.mkdir(parents=True, exist_ok=True)
+    normalise_vendor_case([*published, *upcoming])
+    backfill_cves(published, details)
     if details:
         grouped = group_details_by_year(details, published)
         guard_against_year_chunk_collapse(data_dir, grouped)

@@ -67,6 +67,19 @@ def test_parse_detail_page():
     assert detail.source_url == "https://www.zerodayinitiative.com/advisories/ZDI-26-040/"
 
 
+def test_parse_detail_page_keeps_every_cve():
+    for markup in (
+        '<a href="u1">CVE-2026-0776</a>, <a href="u2">CVE-2026-0777</a>',
+        '<a href="u1">CVE-2026-0776 , CVE-2026-0777</a>',
+    ):
+        html = read_fixture("detail.html").replace(
+            '<a href="https://www.cve.org/CVERecord?id=CVE-2026-0776">CVE-2026-0776</a>', markup
+        )
+        detail = parse_advisory_detail(html, source_url="https://example.com/")
+        assert detail.cve == "CVE-2026-0776"
+        assert detail.cves == ["CVE-2026-0776", "CVE-2026-0777"]
+
+
 def test_extract_vector_from_query_param():
     url = "http://nvd.nist.gov/cvss.cfm?calculator&version=3.0&vector=AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H"
     assert extract_vector(url) == "AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H"

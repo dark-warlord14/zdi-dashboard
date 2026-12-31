@@ -4,6 +4,7 @@ from collections import Counter
 from datetime import date, datetime
 
 from zdi.models import PublishedAdvisory, Stats, UpcomingAdvisory
+from zdi.vendors import preferred_spellings, vendor_names
 
 
 def cvss_band(score: float | None) -> str:
@@ -38,17 +39,16 @@ def build_stats(published: list[PublishedAdvisory], upcoming: list[UpcomingAdvis
     by_vendor: Counter[str] = Counter()
     by_cvss: Counter[str] = Counter()
     deadline_counts: Counter[str] = Counter()
+    spellings = preferred_spellings(record.vendor for record in [*published, *upcoming])
 
     for record in published:
         if record.published_date:
             by_year[record.published_date[:4]] += 1
-        if record.vendor:
-            by_vendor[record.vendor] += 1
+        by_vendor.update(vendor_names(record.vendor, spellings))
         by_cvss[cvss_band(record.cvss)] += 1
 
     for record in upcoming:
-        if record.vendor:
-            by_vendor[record.vendor] += 1
+        by_vendor.update(vendor_names(record.vendor, spellings))
         by_cvss[cvss_band(record.cvss)] += 1
         deadline_counts[deadline_state(record.deadline)] += 1
 

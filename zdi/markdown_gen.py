@@ -18,7 +18,7 @@ def render_advisory_markdown(detail: AdvisoryDetail) -> str:
         f"- **ZDI ID:** {detail.zdi_id}",
         f"- **ZDI-CAN:** {detail.zdi_can or 'N/A'}",
         f"- **Date:** {detail.advisory_date or 'N/A'}",
-        f"- **CVE:** {detail.cve or 'N/A'}",
+        f"- **CVE:** {', '.join(detail.cves) or detail.cve or 'N/A'}",
         f"- **CVSS:** {detail.cvss if detail.cvss is not None else 'N/A'}",
         f"- **CVSS Vector:** {detail.cvss_vector or 'N/A'}",
         f"- **Affected Vendors:** {', '.join(detail.affected_vendors) or 'N/A'}",

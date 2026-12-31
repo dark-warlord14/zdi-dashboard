@@ -1,6 +1,15 @@
 """Typed records for ZDI advisory data."""
 
-from pydantic import BaseModel, Field
+import re
+
+from pydantic import BaseModel, Field, model_validator
+
+CVE_ID = re.compile(r"CVE-\d{4}-\d{4,}", re.IGNORECASE)
+
+
+def cve_ids(*values: str | None) -> list[str]:
+    """Return every distinct CVE ID found in the given strings, in order."""
+    return list(dict.fromkeys(match.upper() for value in values if value for match in CVE_ID.findall(value)))
 
 
 class PublishedAdvisory(BaseModel):
@@ -10,12 +19,18 @@ class PublishedAdvisory(BaseModel):
     vendor: str | None = None
     vendor_url: str | None = None
     cve: str | None = None
+    cves: list[str] = Field(default_factory=list)
     cvss: float | None = None
     cvss_vector: str | None = None
     published_date: str | None = None
     updated_date: str | None = None
     title: str
     url: str
+
+    @model_validator(mode="after")
+    def list_cves(self):
+        self.cves = cve_ids(*self.cves, self.cve)
+        return self
 
 
 class UpcomingAdvisory(BaseModel):
@@ -39,6 +54,7 @@ class AdvisoryDetail(BaseModel):
     advisory_date: str | None = None
     updated_date: str | None = None
     cve: str | None = None
+    cves: list[str] = Field(default_factory=list)
     cve_url: str | None = None
     cvss: float | None = None
     cvss_vector: str | None = None
@@ -50,6 +66,17 @@ class AdvisoryDetail(BaseModel):
     credit: str | None = None
     source_url: str
     search_text: str = ""
+
+    @model_validator(mode="after")
+    def list_cves(self):
+        self.add_cves([])
+        return self
+
+    def add_cves(self, more: list[str]) -> None:
+        """Record every CVE in `cves`; `cve` stays a single ID, the first one."""
+        self.cves = cve_ids(*self.cves, self.cve, *more)
+        if self.cves:
+            self.cve = self.cves[0]
 
 
 class Stats(BaseModel):

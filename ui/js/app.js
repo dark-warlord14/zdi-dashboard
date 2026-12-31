@@ -12,7 +12,6 @@ const App = {
 
     async init() {
         this.md = window.markdownit({ html: false, linkify: true, breaks: true });
-        document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark';
         await this.loadData();
         window.addEventListener('hashchange', () => this.route());
         this.route();
@@ -29,12 +28,6 @@ const App = {
         this.upcoming = upcoming;
         this.index = index;
         this.stats = stats;
-    },
-
-    toggleTheme() {
-        const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-        document.documentElement.dataset.theme = next;
-        localStorage.setItem('theme', next);
     },
 
     route() {
@@ -76,8 +69,8 @@ const App = {
             <div class="stats-bar">
                 ${Components.statCard('Published', this.published.length)}
                 ${Components.statCard('Upcoming', this.upcoming.length)}
-                ${Components.statCard('High CVSS', (this.index || []).filter(r => Number(r.cvss) >= 7).length)}
-                ${Components.statCard('Vendors', vendors.length)}
+                ${Components.statCard('CVSS 7+ (all)', (this.index || []).filter(r => Number(r.cvss) >= 7).length)}
+                ${Components.statCard(kind === 'published' ? 'Published vendor names' : 'Upcoming vendor names', vendors.length)}
             </div>
             ${this.filtersHtml(kind, vendors)}
             <div class="result-count">Showing ${page.length} of ${filtered.length} records</div>
@@ -96,14 +89,14 @@ const App = {
     filtersHtml(kind, vendors) {
         return `
             <div class="filters">
-                <input class="search-box" data-filter="search" type="search" placeholder="Search IDs, title, vendor, CVE, detail text..." value="${Components.escapeHtml(this.filters.search)}" oninput="App.onFilterDebounced('search', this.value)">
+                <input class="search-box" data-filter="search" type="search" placeholder="Search IDs, title, vendor, CVE, summary..." value="${Components.escapeHtml(this.filters.search)}" oninput="App.onFilterDebounced('search', this.value)">
                 <select data-filter="vendor" onchange="App.onFilter('vendor', this.value)">
                     <option value="">All Vendors</option>
                     ${vendors.map(v => `<option value="${Components.escapeHtml(v)}" ${this.filters.vendor === v ? 'selected' : ''}>${Components.escapeHtml(v)}</option>`).join('')}
                 </select>
                 <select data-filter="cvss" onchange="App.onFilter('cvss', this.value)">
                     <option value="">All CVSS</option>
-                    ${['critical', 'high', 'medium', 'low'].map(v => `<option value="${v}" ${this.filters.cvss === v ? 'selected' : ''}>${v}</option>`).join('')}
+                    ${['critical', 'high', 'medium', 'low', 'unknown'].map(v => `<option value="${v}" ${this.filters.cvss === v ? 'selected' : ''}>${v === 'unknown' ? 'no score' : v}</option>`).join('')}
                 </select>
                 ${kind === 'published' ? `
                     <select data-filter="cve" onchange="App.onFilter('cve', this.value)">
@@ -197,11 +190,7 @@ const App = {
     sortRecords(records) {
         const { field, dir } = this.currentSort;
         return [...records].sort((a, b) => {
-            const av = a[field] ?? '';
-            const bv = b[field] ?? '';
-            const result = typeof av === 'number' && typeof bv === 'number'
-                ? av - bv
-                : String(av).localeCompare(String(bv));
+            const result = Components.compareValues(a[field] ?? '', b[field] ?? '');
             return dir === 'asc' ? result : -result;
         });
     },
@@ -262,7 +251,7 @@ const App = {
                 <aside class="panel meta-list">
                     ${this.meta('ZDI ID', detail.zdi_id)}
                     ${this.meta('ZDI-CAN', detail.zdi_can)}
-                    ${this.meta('CVE', detail.cve)}
+                    ${this.meta('CVE', this.cveText(detail))}
                     ${this.meta('CVSS', detail.cvss)}
                     ${this.meta('Vendor', (detail.affected_vendors || []).join(', '))}
                     <a class="outline" href="${detail.source_url}" target="_blank" rel="noopener">Source</a>
@@ -270,6 +259,10 @@ const App = {
                 </aside>
             </div>
         `;
+    },
+
+    cveText(detail) {
+        return (detail.cves || []).join(', ') || detail.cve;
     },
 
     detailMarkdown(detail) {
@@ -282,7 +275,7 @@ const App = {
             `- **ZDI-CAN:** ${detail.zdi_can || 'N/A'}`,
             `- **Date:** ${detail.advisory_date || 'N/A'}`,
             `- **Updated:** ${detail.updated_date || 'N/A'}`,
-            `- **CVE:** ${detail.cve || 'N/A'}`,
+            `- **CVE:** ${this.cveText(detail) || 'N/A'}`,
             `- **CVSS:** ${detail.cvss ?? 'N/A'}`,
             `- **CVSS Vector:** ${detail.cvss_vector || 'N/A'}`,
             `- **Affected Vendors:** ${(detail.affected_vendors || []).join(', ') || 'N/A'}`,
@@ -314,7 +307,7 @@ const App = {
             <div class="stats-bar">
                 ${Components.statCard('Published', stats.total_published || this.published.length)}
                 ${Components.statCard('Upcoming', stats.total_upcoming || this.upcoming.length)}
-                ${Components.statCard('High CVSS', stats.high_cvss || 0)}
+                ${Components.statCard('CVSS 7+ (all)', stats.high_cvss || 0)}
                 ${Components.statCard('With CVE', stats.cve_coverage || 0)}
             </div>
             <div class="chart-grid">
@@ -322,14 +315,13 @@ const App = {
                 <div class="panel"><canvas id="yearsChart"></canvas></div>
             </div>
         `;
-        this.renderBarChart('vendorsChart', stats.by_vendor || {}, 'Top vendors');
-        this.renderBarChart('yearsChart', stats.by_year || {}, 'Published by year');
+        this.renderBarChart('vendorsChart', Components.topEntries(stats.by_vendor, 12), 'Top vendors');
+        this.renderBarChart('yearsChart', Components.sortedEntries(stats.by_year), 'Published by year');
     },
 
-    renderBarChart(id, data, label) {
+    renderBarChart(id, entries, label) {
         const ctx = document.getElementById(id);
         if (!ctx || !window.Chart) return;
-        const entries = Object.entries(data).slice(0, 12);
         new Chart(ctx, {
             type: 'bar',
             data: { labels: entries.map(e => e[0]), datasets: [{ label, data: entries.map(e => e[1]) }] },

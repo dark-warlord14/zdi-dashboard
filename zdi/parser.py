@@ -10,7 +10,7 @@ from urllib.parse import parse_qs, urljoin, urlparse
 from bs4 import BeautifulSoup
 
 from zdi.config import BASE_URL
-from zdi.models import AdvisoryDetail, PublishedAdvisory, UpcomingAdvisory
+from zdi.models import AdvisoryDetail, PublishedAdvisory, UpcomingAdvisory, cve_ids
 
 
 def clean_text(value: str | None) -> str:
@@ -188,6 +188,7 @@ def parse_advisory_detail(html: str, source_url: str) -> AdvisoryDetail:
 
     cve_row = metadata.get("CVE ID")
     cve_link = cve_row.find("a") if cve_row else None
+    cves = cve_ids(cve_row.get_text(" ")) if cve_row else []
     cvss_row = metadata.get("CVSS SCORE")
     cvss_value_span = cvss_row.select_one("span.metadata-value") if cvss_row else None
     cvss_link = cvss_row.find("a") if cvss_row else None
@@ -203,6 +204,7 @@ def parse_advisory_detail(html: str, source_url: str) -> AdvisoryDetail:
         title=title,
         advisory_date=advisory_date,
         cve=clean_text(cve_link.get_text()) or None if cve_link else None,
+        cves=cves,
         cve_url=cve_link.get("href") if cve_link and cve_link.get("href") else None,
         cvss=parse_float(cvss_value_span.get_text()) if cvss_value_span else None,
         cvss_vector=extract_vector(cvss_link.get("href") if cvss_link else None),
