@@ -15,6 +15,7 @@ from zdi.config import BASE_URL, DATA_DIR, PUBLISHED_URL, UPCOMING_URL
 from zdi.models import AdvisoryDetail, PublishedAdvisory, UpcomingAdvisory
 from zdi.parser import parse_advisory_detail, parse_published, parse_upcoming, parse_years
 from zdi.stats import build_stats
+from zdi.vendors import normalise_vendor_case
 
 HEADERS = {
     "User-Agent": "zdi-dashboard/0.1 (+https://github.com/; security research archive)",
@@ -222,6 +223,7 @@ def write_public_data(
     details: dict[str, AdvisoryDetail],
 ) -> None:
     data_dir.mkdir(parents=True, exist_ok=True)
+    normalise_vendor_case([*published, *upcoming])
     if details:
         grouped = group_details_by_year(details, published)
         guard_against_year_chunk_collapse(data_dir, grouped)
