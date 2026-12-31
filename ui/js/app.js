@@ -258,7 +258,7 @@ const App = {
                 <aside class="panel meta-list">
                     ${this.meta('ZDI ID', detail.zdi_id)}
                     ${this.meta('ZDI-CAN', detail.zdi_can)}
-                    ${this.meta('CVE', detail.cve)}
+                    ${this.meta('CVE', this.cveText(detail))}
                     ${this.meta('CVSS', detail.cvss)}
                     ${this.meta('Vendor', (detail.affected_vendors || []).join(', '))}
                     <a class="outline" href="${detail.source_url}" target="_blank" rel="noopener">Source</a>
@@ -266,6 +266,10 @@ const App = {
                 </aside>
             </div>
         `;
+    },
+
+    cveText(detail) {
+        return (detail.cves || []).join(', ') || detail.cve;
     },
 
     detailMarkdown(detail) {
@@ -278,7 +282,7 @@ const App = {
             `- **ZDI-CAN:** ${detail.zdi_can || 'N/A'}`,
             `- **Date:** ${detail.advisory_date || 'N/A'}`,
             `- **Updated:** ${detail.updated_date || 'N/A'}`,
-            `- **CVE:** ${detail.cve || 'N/A'}`,
+            `- **CVE:** ${this.cveText(detail) || 'N/A'}`,
             `- **CVSS:** ${detail.cvss ?? 'N/A'}`,
             `- **CVSS Vector:** ${detail.cvss_vector || 'N/A'}`,
             `- **Affected Vendors:** ${(detail.affected_vendors || []).join(', ') || 'N/A'}`,
