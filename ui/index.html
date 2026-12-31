@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ZDI Advisories | SecurityJunky</title>
-    <meta name="description" content="Searchable Zero Day Initiative advisory archive maintained by Shantanu Ghumade, Security Tech Lead - Security Assurance at Deriv.">
+    <meta name="description" content="Searchable Zero Day Initiative advisory archive maintained by Shantanu Ghumade, Security Tech Lead at Deriv.">
     <link rel="canonical" href="https://zdi-dashboard.pages.dev/">
     <meta property="og:title" content="ZDI Advisories | SecurityJunky">
     <meta property="og:description" content="Searchable Zero Day Initiative advisory archive with published and upcoming advisories, stats, and agent-readable data.">
@@ -13,10 +13,30 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a0a0a'/><text x='50' y='64' font-size='40' font-weight='800' text-anchor='middle' fill='%23ededed' font-family='monospace'>ZDI</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
+    <script>(function(){var c=document.cookie,r=document.documentElement,t=c.match(/(?:^|; )sd-theme=(iris|volt|ember)/),m=c.match(/(?:^|; )sd-mode=(dark|light)/);if(t)r.setAttribute('data-theme',t[1]);if(m)r.setAttribute('data-mode',m[1]);})();</script>
+    <link rel="stylesheet" href="/design/tokens.css">
+    <link rel="stylesheet" href="/design/components.css">
     <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
+    <!-- Shared header, from github.com/dark-warlord14/site-design -->
+    <nav class="sd-nav" aria-label="Sites">
+        <a class="sd-brand" href="https://aivault.securityjunky.com/">shantanu<b>.</b>g</a>
+        <div class="sd-nav-links">
+            <a href="https://aivault.securityjunky.com/">Work</a>
+            <a href="https://securityjunky.com/">Blog</a>
+            <a href="https://vrp-reports.aivault.securityjunky.com/">Chromium VRP</a>
+            <a href="/" aria-current="page">ZDI</a>
+            <a href="https://resume.aivault.securityjunky.com/">Résumé</a>
+            <span class="sd-themes" role="group" aria-label="Color theme">
+                <button class="sd-dot" type="button" data-sd-theme="iris" style="--sd-dot:#8F7BFF" aria-label="Iris theme"></button>
+                <button class="sd-dot" type="button" data-sd-theme="volt" style="--sd-dot:#C8F03C" aria-label="Volt theme"></button>
+                <button class="sd-dot" type="button" data-sd-theme="ember" style="--sd-dot:#FF6A3D" aria-label="Ember theme"></button>
+                <button class="sd-mode" type="button" data-sd-mode-toggle>Light</button>
+            </span>
+        </div>
+    </nav>
     <header class="masthead">
         <div class="masthead-inner">
             <a href="#/published" class="brand" aria-label="ZDI Advisories home">
@@ -29,9 +49,6 @@
                 <a href="#/upcoming" class="nav-link" data-nav="upcoming">Upcoming</a>
                 <a href="#/stats" class="nav-link" data-nav="stats">Stats</a>
                 <a href="/skill.md" class="nav-link" target="_blank" rel="noopener">Agents</a>
-                <a href="https://resume.aivault.securityjunky.com/" class="nav-link" target="_blank" rel="noopener">About</a>
-                <span class="nav-sep" aria-hidden="true"></span>
-                <button class="theme-toggle" onclick="App.toggleTheme()" title="Toggle theme" aria-label="Toggle theme">◐</button>
             </nav>
         </div>
     </header>
@@ -78,5 +95,6 @@
     <script src="js/vendor/chart.umd.min.js"></script>
     <script src="js/components.js"></script>
     <script src="js/app.js"></script>
+    <script src="/design/theme.js"></script>
 </body>
 </html>

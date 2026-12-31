@@ -12,7 +12,6 @@ const App = {
 
     async init() {
         this.md = window.markdownit({ html: false, linkify: true, breaks: true });
-        document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark';
         await this.loadData();
         window.addEventListener('hashchange', () => this.route());
         this.route();
@@ -29,12 +28,6 @@ const App = {
         this.upcoming = upcoming;
         this.index = index;
         this.stats = stats;
-    },
-
-    toggleTheme() {
-        const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-        document.documentElement.dataset.theme = next;
-        localStorage.setItem('theme', next);
     },
 
     route() {
