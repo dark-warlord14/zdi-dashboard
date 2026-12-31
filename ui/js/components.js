@@ -10,12 +10,32 @@ const Components = {
     },
 
     cvssBand(score) {
+        // Number(null) and Number('') are 0, so unscored records must be caught first.
+        if (score === null || score === undefined || score === '') return 'unknown';
         const value = Number(score);
         if (Number.isNaN(value)) return 'unknown';
         if (value >= 9) return 'critical';
         if (value >= 7) return 'high';
         if (value >= 4) return 'medium';
         return 'low';
+    },
+
+    // Numeric-aware compare, so ZDI-26-999 sorts below ZDI-26-1285.
+    compareValues(a, b) {
+        if (typeof a === 'number' && typeof b === 'number') return a - b;
+        return String(a ?? '').localeCompare(String(b ?? ''), undefined, { numeric: true });
+    },
+
+    // Largest counts first. The stats file is written with sorted keys,
+    // so taking the first N entries would give the first N alphabetically.
+    topEntries(data, limit) {
+        return Object.entries(data || {})
+            .sort((x, y) => y[1] - x[1] || String(x[0]).localeCompare(String(y[0])))
+            .slice(0, limit);
+    },
+
+    sortedEntries(data) {
+        return Object.entries(data || {}).sort((x, y) => String(x[0]).localeCompare(String(y[0]), undefined, { numeric: true }));
     },
 
     cvssBadge(score) {

@@ -96,14 +96,14 @@ const App = {
     filtersHtml(kind, vendors) {
         return `
             <div class="filters">
-                <input class="search-box" data-filter="search" type="search" placeholder="Search IDs, title, vendor, CVE, detail text..." value="${Components.escapeHtml(this.filters.search)}" oninput="App.onFilterDebounced('search', this.value)">
+                <input class="search-box" data-filter="search" type="search" placeholder="Search IDs, title, vendor, CVE, summary..." value="${Components.escapeHtml(this.filters.search)}" oninput="App.onFilterDebounced('search', this.value)">
                 <select data-filter="vendor" onchange="App.onFilter('vendor', this.value)">
                     <option value="">All Vendors</option>
                     ${vendors.map(v => `<option value="${Components.escapeHtml(v)}" ${this.filters.vendor === v ? 'selected' : ''}>${Components.escapeHtml(v)}</option>`).join('')}
                 </select>
                 <select data-filter="cvss" onchange="App.onFilter('cvss', this.value)">
                     <option value="">All CVSS</option>
-                    ${['critical', 'high', 'medium', 'low'].map(v => `<option value="${v}" ${this.filters.cvss === v ? 'selected' : ''}>${v}</option>`).join('')}
+                    ${['critical', 'high', 'medium', 'low', 'unknown'].map(v => `<option value="${v}" ${this.filters.cvss === v ? 'selected' : ''}>${v === 'unknown' ? 'no score' : v}</option>`).join('')}
                 </select>
                 ${kind === 'published' ? `
                     <select data-filter="cve" onchange="App.onFilter('cve', this.value)">
@@ -197,11 +197,7 @@ const App = {
     sortRecords(records) {
         const { field, dir } = this.currentSort;
         return [...records].sort((a, b) => {
-            const av = a[field] ?? '';
-            const bv = b[field] ?? '';
-            const result = typeof av === 'number' && typeof bv === 'number'
-                ? av - bv
-                : String(av).localeCompare(String(bv));
+            const result = Components.compareValues(a[field] ?? '', b[field] ?? '');
             return dir === 'asc' ? result : -result;
         });
     },
@@ -322,14 +318,13 @@ const App = {
                 <div class="panel"><canvas id="yearsChart"></canvas></div>
             </div>
         `;
-        this.renderBarChart('vendorsChart', stats.by_vendor || {}, 'Top vendors');
-        this.renderBarChart('yearsChart', stats.by_year || {}, 'Published by year');
+        this.renderBarChart('vendorsChart', Components.topEntries(stats.by_vendor, 12), 'Top vendors');
+        this.renderBarChart('yearsChart', Components.sortedEntries(stats.by_year), 'Published by year');
     },
 
-    renderBarChart(id, data, label) {
+    renderBarChart(id, entries, label) {
         const ctx = document.getElementById(id);
         if (!ctx || !window.Chart) return;
-        const entries = Object.entries(data).slice(0, 12);
         new Chart(ctx, {
             type: 'bar',
             data: { labels: entries.map(e => e[0]), datasets: [{ label, data: entries.map(e => e[1]) }] },
