@@ -66,7 +66,7 @@ const App = {
             <div class="tabs-title">
                 <h1>${kind === 'published' ? 'Published Advisories' : 'Upcoming Advisories'}</h1>
             </div>
-            <div class="stats-bar">
+            <div class="stats-bar sd-stats">
                 ${Components.statCard('Published', this.published.length)}
                 ${Components.statCard('Upcoming', this.upcoming.length)}
                 ${Components.statCard('CVSS 7+ (all)', (this.index || []).filter(r => Number(r.cvss) >= 7).length)}
@@ -74,7 +74,7 @@ const App = {
             </div>
             ${this.filtersHtml(kind, vendors)}
             <div class="result-count">Showing ${page.length} of ${filtered.length} records</div>
-            <div class="table-wrapper">${kind === 'published' ? this.publishedTable(page) : this.upcomingTable(page)}</div>
+            <div class="table-wrapper sd-table-wrap">${kind === 'published' ? this.publishedTable(page) : this.upcomingTable(page)}</div>
             <div id="pagination"></div>
         `;
         if (totalPages > 1) {
@@ -89,28 +89,28 @@ const App = {
     filtersHtml(kind, vendors) {
         return `
             <div class="filters">
-                <input class="search-box" data-filter="search" type="search" placeholder="Search IDs, title, vendor, CVE, summary..." value="${Components.escapeHtml(this.filters.search)}" oninput="App.onFilterDebounced('search', this.value)">
-                <select data-filter="vendor" onchange="App.onFilter('vendor', this.value)">
+                <input class="search-box sd-field" data-filter="search" type="search" placeholder="Search IDs, title, vendor, CVE, summary..." value="${Components.escapeHtml(this.filters.search)}" oninput="App.onFilterDebounced('search', this.value)">
+                <select class="sd-field" data-filter="vendor" onchange="App.onFilter('vendor', this.value)">
                     <option value="">All Vendors</option>
                     ${vendors.map(v => `<option value="${Components.escapeHtml(v)}" ${this.filters.vendor === v ? 'selected' : ''}>${Components.escapeHtml(v)}</option>`).join('')}
                 </select>
-                <select data-filter="cvss" onchange="App.onFilter('cvss', this.value)">
+                <select class="sd-field" data-filter="cvss" onchange="App.onFilter('cvss', this.value)">
                     <option value="">All CVSS</option>
                     ${['critical', 'high', 'medium', 'low', 'unknown'].map(v => `<option value="${v}" ${this.filters.cvss === v ? 'selected' : ''}>${v === 'unknown' ? 'no score' : v}</option>`).join('')}
                 </select>
                 ${kind === 'published' ? `
-                    <select data-filter="cve" onchange="App.onFilter('cve', this.value)">
+                    <select class="sd-field" data-filter="cve" onchange="App.onFilter('cve', this.value)">
                         <option value="">All CVE States</option>
                         <option value="present" ${this.filters.cve === 'present' ? 'selected' : ''}>CVE present</option>
                         <option value="missing" ${this.filters.cve === 'missing' ? 'selected' : ''}>CVE missing</option>
                     </select>` : `
-                    <select data-filter="deadline" onchange="App.onFilter('deadline', this.value)">
+                    <select class="sd-field" data-filter="deadline" onchange="App.onFilter('deadline', this.value)">
                         <option value="">All Deadlines</option>
                         <option value="past_due" ${this.filters.deadline === 'past_due' ? 'selected' : ''}>Past due</option>
                         <option value="due_soon" ${this.filters.deadline === 'due_soon' ? 'selected' : ''}>Due soon</option>
                         <option value="future" ${this.filters.deadline === 'future' ? 'selected' : ''}>Future</option>
                     </select>`}
-                <button class="outline" onclick="App.clearFilters()">Clear</button>
+                <button class="outline sd-btn-quiet" onclick="App.clearFilters()">Clear</button>
             </div>
         `;
     },
@@ -136,17 +136,17 @@ const App = {
     },
 
     publishedTable(records) {
-        return `<table><thead><tr>
+        return `<table class="sd-table"><thead><tr>
             ${this.th('zdi_id', 'ZDI ID')} ${this.th('vendor', 'Vendor')} ${this.th('cve', 'CVE')} ${this.th('cvss', 'CVSS')}
             ${this.th('published_date', 'Published')} ${this.th('updated_date', 'Updated')} ${this.th('title', 'Title')}
         </tr></thead><tbody>${records.map(r => `
             <tr onclick="location.hash='#/advisory/${r.zdi_id}'">
-                <td class="id-cell">${Components.escapeHtml(r.zdi_id)}</td>
+                <td class="id-cell sd-num">${Components.escapeHtml(r.zdi_id)}</td>
                 <td>${Components.escapeHtml(r.vendor || 'N/A')}</td>
-                <td>${Components.escapeHtml(r.cve || 'N/A')}</td>
+                <td class="sd-num">${Components.escapeHtml(r.cve || 'N/A')}</td>
                 <td>${Components.cvssBadge(r.cvss)}</td>
-                <td>${Components.formatDate(r.published_date)}</td>
-                <td>${Components.formatDate(r.updated_date)}</td>
+                <td class="sd-num">${Components.formatDate(r.published_date)}</td>
+                <td class="sd-num">${Components.formatDate(r.updated_date)}</td>
                 <td class="title-cell">
                     <div>${Components.escapeHtml(r.title)}</div>
                     ${r.description_snippet ? `<p class="description-snippet">${Components.escapeHtml(r.description_snippet)}</p>` : ''}
@@ -155,16 +155,16 @@ const App = {
     },
 
     upcomingTable(records) {
-        return `<table><thead><tr>
+        return `<table class="sd-table"><thead><tr>
             ${this.th('zdi_can', 'ZDI-CAN')} ${this.th('vendor', 'Vendor')} ${this.th('cvss', 'CVSS')}
             ${this.th('reported_date', 'Reported')} ${this.th('deadline', 'Deadline')} ${this.th('discoverer', 'Discoverer')}
         </tr></thead><tbody>${records.map(r => `
             <tr>
-                <td class="id-cell">${Components.escapeHtml(r.zdi_can)}</td>
+                <td class="id-cell sd-num">${Components.escapeHtml(r.zdi_can)}</td>
                 <td>${Components.escapeHtml(r.vendor || 'N/A')}</td>
                 <td>${Components.cvssBadge(r.cvss)}</td>
-                <td>${Components.formatDate(r.reported_date)}</td>
-                <td>${Components.formatDate(r.deadline)}</td>
+                <td class="sd-num">${Components.formatDate(r.reported_date)}</td>
+                <td class="sd-num">${Components.formatDate(r.deadline)}</td>
                 <td class="title-cell">${Components.escapeHtml(r.discoverer || 'N/A')}</td>
             </tr>`).join('')}</tbody></table>`;
     },
@@ -254,8 +254,8 @@ const App = {
                     ${this.meta('CVE', this.cveText(detail))}
                     ${this.meta('CVSS', detail.cvss)}
                     ${this.meta('Vendor', (detail.affected_vendors || []).join(', '))}
-                    <a class="outline" href="${detail.source_url}" target="_blank" rel="noopener">Source</a>
-                    <a class="outline" href="/data/advisories/${year}.json">JSON</a>
+                    <a class="outline sd-btn-quiet" href="${detail.source_url}" target="_blank" rel="noopener">Source</a>
+                    <a class="outline sd-btn-quiet" href="/data/advisories/${year}.json">JSON</a>
                 </aside>
             </div>
         `;
@@ -304,7 +304,7 @@ const App = {
         const stats = this.stats || {};
         document.getElementById('app').innerHTML = `
             <div class="tabs-title"><h1>Stats</h1></div>
-            <div class="stats-bar">
+            <div class="stats-bar sd-stats">
                 ${Components.statCard('Published', stats.total_published || this.published.length)}
                 ${Components.statCard('Upcoming', stats.total_upcoming || this.upcoming.length)}
                 ${Components.statCard('CVSS 7+ (all)', stats.high_cvss || 0)}

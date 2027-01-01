@@ -3,8 +3,9 @@
     --mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
     --radius-sm: 6px;
     --radius: 8px;
-    --maxw: 1240px;
-    --gutter: clamp(1rem, 3vw, 2rem);
+    /* page width and side padding come from the shared design */
+    --maxw: var(--sd-maxw);
+    --gutter: var(--sd-gutter);
     --header-h: 56px;
     --red: #e5484d;
     --amber: #f1a10d;
@@ -120,22 +121,13 @@ code { font-family: var(--mono); }
     max-width: var(--maxw);
     margin: 0 auto;
     padding: 2rem var(--gutter) 4rem;
+    /* keeps the footer below the screen while the data loads, so it does not jump */
+    min-height: 100vh;
 }
 .loading-initial { text-align: center; color: var(--fg-subtle); font-family: var(--mono); padding: 5rem 0; }
 
-.stats-bar {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--bg-subtle);
-    overflow: hidden;
-    margin-bottom: 1.5rem;
-}
-.stat-card { padding: 1.1rem 1.25rem; border-right: 1px solid var(--border); }
-.stat-card:last-child { border-right: 0; }
-.stat-label { color: var(--fg-subtle); font-size: 12px; }
-.stat-value { display: block; font-size: 26px; font-weight: 650; line-height: 1.1; margin-top: .3rem; font-variant-numeric: tabular-nums; }
+/* Look: .sd-stats in the shared design. */
+.stats-bar { margin-bottom: 1.5rem; }
 
 .filters {
     display: flex;
@@ -143,22 +135,9 @@ code { font-family: var(--mono); }
     gap: .5rem;
     margin-bottom: 1rem;
 }
-.search-box, select {
-    height: 36px;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
-    background: var(--bg-elevated);
-    padding: 0 .75rem;
-}
-.search-box { min-width: min(420px, 100%); flex: 1; }
-.outline {
-    height: 36px;
-    border: 1px solid var(--border-strong);
-    border-radius: var(--radius-sm);
-    padding: 0 .75rem;
-    background: var(--bg-elevated);
-}
-.outline:hover { background: var(--bg-hover); }
+/* Look of the fields and buttons: .sd-field and .sd-btn-quiet in the shared design. */
+.search-box { min-width: min(420px, 100%); flex: 2; }
+.filters select { flex: 1; min-width: 130px; cursor: pointer; }
 
 .tabs-title {
     display: flex;
@@ -167,30 +146,16 @@ code { font-family: var(--mono); }
     gap: 1rem;
     margin-bottom: 1.25rem;
 }
-.tabs-title h1 { margin: 0; font-size: 28px; letter-spacing: 0; }
-.result-count { color: var(--fg-subtle); font-family: var(--mono); font-size: 12px; margin-bottom: .6rem; }
+.tabs-title h1 { margin: 0; font-size: 28px; font-weight: 600; }
+.result-count { color: var(--fg-subtle); font-size: 13px; margin: 0 0 .75rem; }
 
-.table-wrapper {
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    overflow: auto;
-    background: var(--bg-subtle);
-}
-table { width: 100%; border-collapse: collapse; min-width: 860px; }
-th, td { padding: .72rem .85rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
-th {
-    color: var(--fg-subtle);
-    font-family: var(--mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    background: var(--bg-elevated);
-    white-space: nowrap;
-}
+/* Look of the table: .sd-table in the shared design. */
+table { min-width: 860px; }
 th.sortable { cursor: pointer; }
-tbody tr:hover { background: var(--bg-hover); }
+tbody tr[onclick] { cursor: pointer; }
 td { color: var(--fg-muted); }
 .title-cell { color: var(--fg); min-width: 300px; }
-.id-cell { font-family: var(--mono); color: var(--fg); white-space: nowrap; }
+.id-cell { color: var(--fg); }
 .description-snippet {
     margin: .35rem 0 0;
     color: var(--fg-muted);
@@ -199,20 +164,7 @@ td { color: var(--fg-muted); }
     max-width: 620px;
 }
 
-.badge {
-    display: inline-flex;
-    align-items: center;
-    border: 1px solid var(--border-strong);
-    border-radius: 999px;
-    padding: 2px 8px;
-    font-family: var(--mono);
-    font-size: 11px;
-    white-space: nowrap;
-}
-.badge.critical { color: var(--red); border-color: color-mix(in srgb, var(--red) 45%, var(--border)); }
-.badge.high { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 45%, var(--border)); }
-.badge.medium { color: var(--blue); border-color: color-mix(in srgb, var(--blue) 45%, var(--border)); }
-.badge.low { color: var(--green); border-color: color-mix(in srgb, var(--green) 45%, var(--border)); }
+/* CVSS badges: .sd-badge in the shared design. */
 
 .pagination { display: flex; justify-content: center; gap: .35rem; margin-top: 1rem; }
 .pagination button { min-width: 34px; height: 34px; border: 1px solid var(--border); border-radius: var(--radius-sm); }
@@ -246,6 +198,10 @@ td { color: var(--fg-muted); }
 .colophon-col a:hover { color: var(--fg); }
 .network-col { flex: 1 1 320px; }
 
+@media (max-width: 640px) {
+    .filters { flex-direction: column; }
+    .filters .search-box, .filters select, .filters button { flex: 0 0 auto; width: 100%; min-width: 0; }
+}
 @media (max-width: 760px) {
     .brand-badge { display: none; }
     .masthead-inner { align-items: stretch; flex-direction: column; height: auto; padding-top: .7rem; padding-bottom: .7rem; }
