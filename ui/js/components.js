@@ -6,7 +6,7 @@ const Components = {
     },
 
     statCard(label, value) {
-        return `<div class="stat-card"><span class="stat-label">${this.escapeHtml(label)}</span><span class="stat-value">${this.escapeHtml(value)}</span></div>`;
+        return `<div class="stat-card sd-stat"><span class="stat-value sd-stat-value">${this.escapeHtml(value)}</span><span class="stat-label sd-stat-label">${this.escapeHtml(label)}</span></div>`;
     },
 
     cvssBand(score) {
@@ -39,9 +39,9 @@ const Components = {
     },
 
     cvssBadge(score) {
-        if (score === null || score === undefined || score === '') return '<span class="badge">N/A</span>';
+        if (score === null || score === undefined || score === '') return '<span class="sd-badge" data-tone="plain">N/A</span>';
         const band = this.cvssBand(score);
-        return `<span class="badge ${band}">${this.escapeHtml(score)} ${band}</span>`;
+        return `<span class="sd-badge" data-tone="${band}">${this.escapeHtml(score)} ${band.charAt(0).toUpperCase() + band.slice(1)}</span>`;
     },
 
     formatDate(value) {
