@@ -11,6 +11,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2011-4169",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4169",
+    "cves": [
+      "CVE-2011-4169"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -38,6 +41,9 @@
     "credit": "Aniway (Aniway.Anyway@gmail.com)",
     "cve": "CVE-2011-3167",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3167",
+    "cves": [
+      "CVE-2011-3167"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -65,6 +71,9 @@
     "credit": "Aniway (Aniway.Anyway@gmail.com)",
     "cve": "CVE-2011-3166",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3166",
+    "cves": [
+      "CVE-2011-3166"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -92,6 +101,9 @@
     "credit": "Luigi Auriemma Anonymous",
     "cve": "CVE-2011-3250",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3250",
+    "cves": [
+      "CVE-2011-3250"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -119,6 +131,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2011-3248",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3248",
+    "cves": [
+      "CVE-2011-3248"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -146,6 +161,7 @@
     "credit": "Francis Provencher From Protek Research Lab's",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -173,6 +189,7 @@
     "credit": "Francis Provencher From Protek Research Lab's",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -200,6 +217,7 @@
     "credit": "AbdulAziz Hariri of ThirdEyeTesters",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -227,6 +245,7 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -254,6 +273,7 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -281,6 +301,7 @@
     "credit": "Francis Provencher for Protek Research Lab's",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -308,6 +329,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -335,6 +357,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2011-4786",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4786",
+    "cves": [
+      "CVE-2011-4786"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -362,6 +387,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2011-4787",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4787",
+    "cves": [
+      "CVE-2011-4787"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -389,6 +417,9 @@
     "credit": "Carlos Perez at Tenable Network Security",
     "cve": "CVE-2011-4788",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4788",
+    "cves": [
+      "CVE-2011-4788"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -416,6 +447,9 @@
     "credit": "AbdulAziz Hariri",
     "cve": "CVE-2011-4789",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4789",
+    "cves": [
+      "CVE-2011-4789"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -443,6 +477,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.7,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -470,6 +505,9 @@
     "credit": "Tal zeltzer",
     "cve": "CVE-2011-3478",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3478",
+    "cves": [
+      "CVE-2011-3478"
+    ],
     "cvss": 9.7,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -497,6 +535,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-0188",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0188",
+    "cves": [
+      "CVE-2012-0188"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -524,6 +565,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-0189",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0189",
+    "cves": [
+      "CVE-2012-0189"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -551,6 +595,9 @@
     "credit": "Alin Rad Pop",
     "cve": "CVE-2011-4373",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4373",
+    "cves": [
+      "CVE-2011-4373"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -578,6 +625,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -605,6 +653,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -632,6 +681,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -659,6 +709,9 @@
     "credit": "Tal zeltzer",
     "cve": "CVE-2012-0395",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0395",
+    "cves": [
+      "CVE-2012-0395"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -686,6 +739,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-0190",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0190",
+    "cves": [
+      "CVE-2012-0190"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -713,6 +769,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-0189",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0189",
+    "cves": [
+      "CVE-2012-0189"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -740,6 +799,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2011-1392",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-1392",
+    "cves": [
+      "CVE-2011-1392"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -767,6 +829,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2011-1391",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-1391",
+    "cves": [
+      "CVE-2011-1391"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -794,6 +859,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2011-1388",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-1388",
+    "cves": [
+      "CVE-2011-1388"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -821,6 +889,9 @@
     "credit": "G. Geshev",
     "cve": "CVE-2011-4194",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4194",
+    "cves": [
+      "CVE-2011-4194"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -848,6 +919,7 @@
     "credit": "Alin Rad Pop (binaryproof)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -875,6 +947,7 @@
     "credit": "Luigi Auriemma",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -902,6 +975,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-0150",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0150",
+    "cves": [
+      "CVE-2012-0150"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -929,6 +1005,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2012-0011",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0011",
+    "cves": [
+      "CVE-2012-0011"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -956,6 +1035,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2012-0155",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0155",
+    "cves": [
+      "CVE-2012-0155"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -983,6 +1065,7 @@
     "credit": "Chris Ries",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1010,6 +1093,7 @@
     "credit": "Chris Ries",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1037,6 +1121,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1064,6 +1149,10 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-0198",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0198",
+    "cves": [
+      "CVE-2012-0198",
+      "CVE-2012-0199"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1071,7 +1160,7 @@
       "2012-03-01 - Coordinated public release of advisory"
     ],
     "kind": "published",
-    "search_text": "published ZDI-12-040 ZDI-CAN-1328 IBM Tivoli Provisioning Manager Express for Software Distribution 4.1.1 Multiple Remote Code Execution Vulnerabilities 2012-03-01 CVE-2012-0198 https://www.cve.org/CVERecord?id=CVE-2012-0198 10.0 ['IBM'] ['Tivoli Provisioning Manager Express for Software Distribution'] IBM Tivoli Provisioning Manager soapServlet SOAP Message Printer.getPrinterAgentKey SQL Injection Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express for Software Distribution. Authentication is not required to exploit this vulnerability. The specific flaw exists due to improperly escaped user input for an SQL query in the SoapServlet servlet. The resulting SQL injection allows a remote attacker to read data from the database including the SHA1 160 bits encrypted admin password. With the admin account it is possible to upload file to the webserver and execute code under the SYSTEM account. IBM Tivoli Provisioning Manager Isig.isigCtl.1 ActiveX Control Remote Code Execution Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express 4.1.1 Isig.isigCtl.1 ActiveX Control. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the way the ActiveX Control parses data supplied to the RunAndUploadFile function. The ActiveX control is used to create an Asset Information file for the local system to be uploaded to the IBM Tivoli Provisioning Manager Express Server. Due to an unsafe call to strcat it is possible to cause a stack buffer overflow allowing for remote code execution under the context of the current user. IBM Tivoli Provisioning Manager User.updateUserValue() SQL Injection Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express for Software Distribution. Authentication is not required to exploit this vulnerability. The specific flaw exists due to improperly escaped user input for an SQL query in the register.do servlet. The resulting SQL injection allows a remote attacker to update their account rights to an admin level. With the admin account it is possible to upload file to the webserver and execute code under the SYSTEM account. IBM Tivoli Provisioning Manager User.isExistingUser() SQL Injection Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express for Software Distribution. Authentication is not required to exploit this vulnerability. The specific flaw exists due to improperly escaped user input for an SQL query in the logon.do servlet. The resulting SQL injection allows a remote attacker to read data from the database including the SHA1 160 bits encrypted admin password. With the admin account it is possible to upload file to the webserver and execute code under the SYSTEM account. IBM Tivoli Provisioning Manager Asset.getHWKey() SQL Injection Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express for Software Distribution. Authentication is not required to exploit this vulnerability. The specific flaw exists due to improperly escaped user input for an SQL query in the CallHomeExec servlet. The resulting SQL injection allows a remote attacker to read data from the database including the SHA1 160 bits encrypted admin password. With the admin account it is possible to upload file to the webserver and execute code under the SYSTEM account. IBM Tivoli Provisioning Manager Asset.getMimeType() SQL Injection Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express for Software Distribution. Authentication is not required to exploit this vulnerability. The specific flaw exists due to improperly escaped user input for an SQL query in the getAttachment servlet. The resulting SQL injection allows a remote attacker to read data from the database including the SHA1 160 bits encrypted admin password. With the admin account it is possible to upload file to the webserver and execute code under the SYSTEM account. IBM has issued an update to correct this vulnerability. More details can be found at: http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?subtype=ca&infotype=an&appname=iSource&supplier=897&letternum=ENUS911-055 ['2011-08-24 - Vulnerability reported to vendor', '2012-03-01 - Coordinated public release of advisory'] Andrea Micalizzi aka rgod https://www.zerodayinitiative.com/advisories/ZDI-12-040/",
+    "search_text": "published ZDI-12-040 ZDI-CAN-1328 IBM Tivoli Provisioning Manager Express for Software Distribution 4.1.1 Multiple Remote Code Execution Vulnerabilities 2012-03-01 CVE-2012-0198 https://www.cve.org/CVERecord?id=CVE-2012-0198 10.0 ['IBM'] ['Tivoli Provisioning Manager Express for Software Distribution'] IBM Tivoli Provisioning Manager soapServlet SOAP Message Printer.getPrinterAgentKey SQL Injection Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express for Software Distribution. Authentication is not required to exploit this vulnerability. The specific flaw exists due to improperly escaped user input for an SQL query in the SoapServlet servlet. The resulting SQL injection allows a remote attacker to read data from the database including the SHA1 160 bits encrypted admin password. With the admin account it is possible to upload file to the webserver and execute code under the SYSTEM account. IBM Tivoli Provisioning Manager Isig.isigCtl.1 ActiveX Control Remote Code Execution Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express 4.1.1 Isig.isigCtl.1 ActiveX Control. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the way the ActiveX Control parses data supplied to the RunAndUploadFile function. The ActiveX control is used to create an Asset Information file for the local system to be uploaded to the IBM Tivoli Provisioning Manager Express Server. Due to an unsafe call to strcat it is possible to cause a stack buffer overflow allowing for remote code execution under the context of the current user. IBM Tivoli Provisioning Manager User.updateUserValue() SQL Injection Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express for Software Distribution. Authentication is not required to exploit this vulnerability. The specific flaw exists due to improperly escaped user input for an SQL query in the register.do servlet. The resulting SQL injection allows a remote attacker to update their account rights to an admin level. With the admin account it is possible to upload file to the webserver and execute code under the SYSTEM account. IBM Tivoli Provisioning Manager User.isExistingUser() SQL Injection Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express for Software Distribution. Authentication is not required to exploit this vulnerability. The specific flaw exists due to improperly escaped user input for an SQL query in the logon.do servlet. The resulting SQL injection allows a remote attacker to read data from the database including the SHA1 160 bits encrypted admin password. With the admin account it is possible to upload file to the webserver and execute code under the SYSTEM account. IBM Tivoli Provisioning Manager Asset.getHWKey() SQL Injection Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express for Software Distribution. Authentication is not required to exploit this vulnerability. The specific flaw exists due to improperly escaped user input for an SQL query in the CallHomeExec servlet. The resulting SQL injection allows a remote attacker to read data from the database including the SHA1 160 bits encrypted admin password. With the admin account it is possible to upload file to the webserver and execute code under the SYSTEM account. IBM Tivoli Provisioning Manager Asset.getMimeType() SQL Injection Vulnerability This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of IBM Tivoli Provisioning Manager Express for Software Distribution. Authentication is not required to exploit this vulnerability. The specific flaw exists due to improperly escaped user input for an SQL query in the getAttachment servlet. The resulting SQL injection allows a remote attacker to read data from the database including the SHA1 160 bits encrypted admin password. With the admin account it is possible to upload file to the webserver and execute code under the SYSTEM account. IBM has issued an update to correct this vulnerability. More details can be found at: http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?subtype=ca&infotype=an&appname=iSource&supplier=897&letternum=ENUS911-055 ['2011-08-24 - Vulnerability reported to vendor', '2012-03-01 - Coordinated public release of advisory'] Andrea Micalizzi aka rgod https://www.zerodayinitiative.com/advisories/ZDI-12-040/ CVE-2012-0199",
     "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-12-040/",
     "title": "IBM Tivoli Provisioning Manager Express for Software Distribution 4.1.1 Multiple Remote Code Execution Vulnerabilities",
     "updated_date": null,
@@ -1091,6 +1180,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2011-2113",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-2113",
+    "cves": [
+      "CVE-2011-2113"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1118,6 +1210,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-1173",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1173",
+    "cves": [
+      "CVE-2012-1173"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1145,6 +1240,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-0002",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0002",
+    "cves": [
+      "CVE-2012-0002"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1172,6 +1270,7 @@
     "credit": "Chris Ries",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1199,6 +1298,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2011-4257",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4257",
+    "cves": [
+      "CVE-2011-4257"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1226,6 +1328,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-0754",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0754",
+    "cves": [
+      "CVE-2012-0754"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1253,6 +1358,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-0924",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0924",
+    "cves": [
+      "CVE-2012-0924"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1280,6 +1388,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-0927",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0927",
+    "cves": [
+      "CVE-2012-0927"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1307,6 +1418,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2011-4262",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4262",
+    "cves": [
+      "CVE-2011-4262"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1334,6 +1448,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2011-4254",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4254",
+    "cves": [
+      "CVE-2011-4254"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1361,6 +1478,7 @@
     "credit": "Luigi Auriemma Alexander Gavrun",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1388,6 +1506,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2011-4249",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4249",
+    "cves": [
+      "CVE-2011-4249"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1415,6 +1536,9 @@
     "credit": "wushi of team509 miaubiz",
     "cve": "CVE-2011-2825",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-2825",
+    "cves": [
+      "CVE-2011-2825"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1442,6 +1566,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2011-3928",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3928",
+    "cves": [
+      "CVE-2011-3928"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1469,6 +1596,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2011-3658",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3658",
+    "cves": [
+      "CVE-2011-3658"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1496,6 +1626,7 @@
     "credit": "VUPEN Vulnerability Research Team http://www.vupen.com",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1523,6 +1654,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2011-3460",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3460",
+    "cves": [
+      "CVE-2011-3460"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1550,6 +1684,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2012-0444",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0444",
+    "cves": [
+      "CVE-2012-0444"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1577,6 +1714,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-0498",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0498",
+    "cves": [
+      "CVE-2012-0498"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1604,6 +1744,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1182",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1182",
+    "cves": [
+      "CVE-2012-1182"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1631,6 +1774,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1182",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1182",
+    "cves": [
+      "CVE-2012-1182"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1658,6 +1804,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1182",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1182",
+    "cves": [
+      "CVE-2012-1182"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1685,6 +1834,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1182",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1182",
+    "cves": [
+      "CVE-2012-1182"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1712,6 +1864,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1739,6 +1892,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1766,6 +1920,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-0592",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0592",
+    "cves": [
+      "CVE-2012-0592"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1793,6 +1950,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1182",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1182",
+    "cves": [
+      "CVE-2012-1182"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1820,6 +1980,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1182",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1182",
+    "cves": [
+      "CVE-2012-1182"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1847,6 +2010,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1182",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1182",
+    "cves": [
+      "CVE-2012-1182"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1874,6 +2040,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1182",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1182",
+    "cves": [
+      "CVE-2012-1182"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1901,6 +2070,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1182",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1182",
+    "cves": [
+      "CVE-2012-1182"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1928,6 +2100,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1955,6 +2128,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1982,6 +2156,9 @@
     "credit": "Luigi Auriemma Anonymous",
     "cve": "CVE-2012-0668",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0668",
+    "cves": [
+      "CVE-2012-0668"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2009,6 +2186,9 @@
     "credit": "Anonymous pa_kt / twitter.com/pa_kt / e1c14ba6",
     "cve": "CVE-2012-0659",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0659",
+    "cves": [
+      "CVE-2012-0659"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2036,6 +2216,9 @@
     "credit": "Alin Rad Pop",
     "cve": "CVE-2012-0667",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0667",
+    "cves": [
+      "CVE-2012-0667"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2063,6 +2246,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2012-0669",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0669",
+    "cves": [
+      "CVE-2012-0669"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2090,6 +2276,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-0665",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0665",
+    "cves": [
+      "CVE-2012-0665"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2117,6 +2306,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-0754",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0754",
+    "cves": [
+      "CVE-2012-0754"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2144,6 +2336,7 @@
     "credit": "Chris Ries",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2171,6 +2364,7 @@
     "credit": "Chris Ries",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2198,6 +2392,7 @@
     "credit": "Chris Ries",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2225,6 +2420,9 @@
     "credit": "Dan Rosenberg of Virtual Security Research Luigi Auriemma",
     "cve": "CVE-2012-0926",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0926",
+    "cves": [
+      "CVE-2012-0926"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2252,6 +2450,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2011-4261",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4261",
+    "cves": [
+      "CVE-2011-4261"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2279,6 +2480,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-0922",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0922",
+    "cves": [
+      "CVE-2012-0922"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2306,6 +2510,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2011-4260",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4260",
+    "cves": [
+      "CVE-2011-4260"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2333,6 +2540,9 @@
     "credit": "AbdulAziz Hariri",
     "cve": "CVE-2011-4163",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4163",
+    "cves": [
+      "CVE-2011-4163"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2360,6 +2570,9 @@
     "credit": "AbdulAziz Hariri",
     "cve": "CVE-2011-4164",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4164",
+    "cves": [
+      "CVE-2011-4164"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2387,6 +2600,9 @@
     "credit": "Tenable Network Security",
     "cve": "CVE-2012-0297",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0297",
+    "cves": [
+      "CVE-2012-0297"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2414,6 +2630,9 @@
     "credit": "Tenable Network Security",
     "cve": "CVE-2012-0299",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0299",
+    "cves": [
+      "CVE-2012-0299"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2441,6 +2660,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2011-4247",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4247",
+    "cves": [
+      "CVE-2011-4247"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2468,6 +2690,9 @@
     "credit": "VUPEN Vulnerability Research Team http://www.vupen.com",
     "cve": "CVE-2012-1876",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1876",
+    "cves": [
+      "CVE-2012-1876"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2495,6 +2720,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-0942",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0942",
+    "cves": [
+      "CVE-2012-0942"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2522,6 +2750,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-0663",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0663",
+    "cves": [
+      "CVE-2012-0663"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2549,6 +2780,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2012-0122",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0122",
+    "cves": [
+      "CVE-2012-0122"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2576,6 +2810,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2012-0121",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0121",
+    "cves": [
+      "CVE-2012-0121"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2603,6 +2840,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2630,6 +2868,9 @@
     "credit": "AbdulAziz Hariri",
     "cve": "CVE-2011-4165",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4165",
+    "cves": [
+      "CVE-2011-4165"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2657,6 +2898,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-0127",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0127",
+    "cves": [
+      "CVE-2012-0127"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2684,6 +2928,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-0202",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0202",
+    "cves": [
+      "CVE-2012-0202"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2711,6 +2958,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2011-4187",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4187",
+    "cves": [
+      "CVE-2011-4187"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2738,6 +2988,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2011-3459",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3459",
+    "cves": [
+      "CVE-2011-3459"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2765,6 +3018,7 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2792,6 +3046,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-0664",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0664",
+    "cves": [
+      "CVE-2012-0664"
+    ],
     "cvss": 7.5,
     "cvss_vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
     "disclosure_timeline": [
@@ -2820,6 +3077,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-3811",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-3811",
+    "cves": [
+      "CVE-2012-3811"
+    ],
     "cvss": 9.7,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2847,6 +3107,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-0663",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0663",
+    "cves": [
+      "CVE-2012-0663"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2874,6 +3137,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-0663",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0663",
+    "cves": [
+      "CVE-2012-0663"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2901,6 +3167,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-0663",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0663",
+    "cves": [
+      "CVE-2012-0663"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2928,6 +3197,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2011-3659",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3659",
+    "cves": [
+      "CVE-2011-3659"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2955,6 +3227,7 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2982,6 +3255,7 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3009,6 +3283,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-0708",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0708",
+    "cves": [
+      "CVE-2012-0708"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3036,6 +3313,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-2019",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2019",
+    "cves": [
+      "CVE-2012-2019"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3063,6 +3343,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-2020",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2020",
+    "cves": [
+      "CVE-2012-2020"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3090,6 +3373,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3117,6 +3403,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3144,6 +3433,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3171,6 +3463,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3198,6 +3493,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3225,6 +3523,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3252,6 +3553,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3279,6 +3583,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3306,6 +3613,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3333,6 +3643,9 @@
     "credit": "CHkr_D591",
     "cve": "CVE-2012-0666",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0666",
+    "cves": [
+      "CVE-2012-0666"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3360,6 +3673,7 @@
     "credit": "AbdulAziz Hariri",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3387,6 +3701,7 @@
     "credit": "AbdulAziz Hariri",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3414,6 +3729,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2011-3671",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3671",
+    "cves": [
+      "CVE-2011-3671"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3441,6 +3759,9 @@
     "credit": "Alin Rad Pop (binaryproof)",
     "cve": "CVE-2012-0159",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0159",
+    "cves": [
+      "CVE-2012-0159"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3468,6 +3789,9 @@
     "credit": "Luigi Auriemma pa_kt / twitter.com/pa_kt / e1c14ba6",
     "cve": "CVE-2011-3458",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3458",
+    "cves": [
+      "CVE-2011-3458"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3495,6 +3819,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2012-0162",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0162",
+    "cves": [
+      "CVE-2012-0162"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3522,6 +3849,9 @@
     "credit": "Gaurav Baruah of eSecForte Technologies Pvt. Ltd",
     "cve": "CVE-2012-2175",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2175",
+    "cves": [
+      "CVE-2012-2175"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3549,6 +3879,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-0229",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0229",
+    "cves": [
+      "CVE-2012-0229"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3576,6 +3909,9 @@
     "credit": "Gaurav Baruah of eSecForte Technologies Pvt. Ltd",
     "cve": "CVE-2012-2176",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2176",
+    "cves": [
+      "CVE-2012-2176"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3603,6 +3939,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2012-0661",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0661",
+    "cves": [
+      "CVE-2012-0661"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3630,6 +3969,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2011-3220",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3220",
+    "cves": [
+      "CVE-2011-3220"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3657,6 +3999,9 @@
     "credit": "aazubel",
     "cve": "CVE-2012-0662",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0662",
+    "cves": [
+      "CVE-2012-0662"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3684,6 +4029,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3711,6 +4057,7 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3738,6 +4085,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3765,6 +4113,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2012-1855",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1855",
+    "cves": [
+      "CVE-2012-1855"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3792,6 +4143,9 @@
     "credit": "Chris Ries",
     "cve": "CVE-2012-1713",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1713",
+    "cves": [
+      "CVE-2012-1713"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3819,6 +4173,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-1888",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1888",
+    "cves": [
+      "CVE-2012-1888"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3846,6 +4203,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3873,6 +4233,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-0289",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0289",
+    "cves": [
+      "CVE-2012-0289"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3900,6 +4263,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3927,6 +4291,9 @@
     "credit": "pa_kt / twitter.com/pa_kt",
     "cve": "CVE-2011-3897",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3897",
+    "cves": [
+      "CVE-2011-3897"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3954,6 +4321,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-0232",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0232",
+    "cves": [
+      "CVE-2012-0232"
+    ],
     "cvss": 9.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3981,6 +4351,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-2494",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2494",
+    "cves": [
+      "CVE-2012-2494"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4008,6 +4381,7 @@
     "credit": "gwslabs.com",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4035,6 +4409,7 @@
     "credit": "gwlabs.com",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4062,6 +4437,7 @@
     "credit": "gwslabs.com",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4089,6 +4465,9 @@
     "credit": "Tom Gallagher (Microsoft) & Paul Bates (Microsoft)",
     "cve": "CVE-2012-0670",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0670",
+    "cves": [
+      "CVE-2012-0670"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4116,6 +4495,9 @@
     "credit": "Moritz Jodeit",
     "cve": "CVE-2012-2174",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2174",
+    "cves": [
+      "CVE-2012-2174"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4143,6 +4525,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2011-0340",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-0340",
+    "cves": [
+      "CVE-2011-0340"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4170,6 +4555,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-2493",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2493",
+    "cves": [
+      "CVE-2012-2493"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4197,6 +4585,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1847",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1847",
+    "cves": [
+      "CVE-2012-1847"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4224,6 +4615,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1891",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1891",
+    "cves": [
+      "CVE-2012-1891"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4251,6 +4645,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4278,6 +4675,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4305,6 +4705,9 @@
     "credit": "gwslabs.com",
     "cve": "CVE-2012-0409",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0409",
+    "cves": [
+      "CVE-2012-0409"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4332,6 +4735,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4359,6 +4763,7 @@
     "credit": "Anonymous Luigi Auriemma",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4386,6 +4791,7 @@
     "credit": "gwslabs.com",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4413,6 +4819,7 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4440,6 +4847,7 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4467,6 +4875,7 @@
     "credit": "Tenable Network Security",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4494,6 +4903,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2011-0340",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-0340",
+    "cves": [
+      "CVE-2011-0340"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4521,6 +4933,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-2516",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2516",
+    "cves": [
+      "CVE-2012-2516"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4548,6 +4963,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4575,6 +4991,7 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4602,6 +5019,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4629,6 +5047,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4656,6 +5075,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4683,6 +5103,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4710,6 +5131,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4737,6 +5159,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4764,6 +5187,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4791,6 +5215,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-2289",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2289",
+    "cves": [
+      "CVE-2012-2289"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4818,6 +5245,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4845,6 +5273,9 @@
     "credit": "Ivan Rodriguez Almuina",
     "cve": "CVE-2011-4186",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-4186",
+    "cves": [
+      "CVE-2011-4186"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4872,6 +5303,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-2289",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2289",
+    "cves": [
+      "CVE-2012-2289"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4899,6 +5333,9 @@
     "credit": "Dan Rosenberg of Virtual Security Research Damian Put",
     "cve": "CVE-2012-0925",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0925",
+    "cves": [
+      "CVE-2012-0925"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4926,6 +5363,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-2543",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2543",
+    "cves": [
+      "CVE-2012-2543"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4953,6 +5393,9 @@
     "credit": "aazubel",
     "cve": "CVE-2012-0650",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0650",
+    "cves": [
+      "CVE-2012-0650"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4980,6 +5423,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-0183",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0183",
+    "cves": [
+      "CVE-2012-0183"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5007,6 +5453,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2012-0923",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0923",
+    "cves": [
+      "CVE-2012-0923"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5034,6 +5483,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1881",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1881",
+    "cves": [
+      "CVE-2012-1881"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5061,6 +5513,9 @@
     "credit": "Chris Ries",
     "cve": "CVE-2012-1721",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1721",
+    "cves": [
+      "CVE-2012-1721"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5088,6 +5543,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1877",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1877",
+    "cves": [
+      "CVE-2012-1877"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5115,6 +5573,9 @@
     "credit": "pa_kt / twitter.com/pa_kt",
     "cve": "CVE-2011-3071",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2011-3071",
+    "cves": [
+      "CVE-2011-3071"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5142,6 +5603,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1880",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1880",
+    "cves": [
+      "CVE-2012-1880"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5169,6 +5633,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1879",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1879",
+    "cves": [
+      "CVE-2012-1879"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5196,6 +5663,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-1878",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1878",
+    "cves": [
+      "CVE-2012-1878"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5223,6 +5693,9 @@
     "credit": "Andrzej Dyjak",
     "cve": "CVE-2012-0928",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0928",
+    "cves": [
+      "CVE-2012-0928"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5250,6 +5723,9 @@
     "credit": "Francis Provencher From Protek Research Lab's",
     "cve": "CVE-2012-0417",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0417",
+    "cves": [
+      "CVE-2012-0417"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5277,6 +5753,9 @@
     "credit": "James Forshaw (tyranid)",
     "cve": "CVE-2012-1682",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1682",
+    "cves": [
+      "CVE-2012-1682"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5304,6 +5783,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-2557",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2557",
+    "cves": [
+      "CVE-2012-2557"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5331,6 +5813,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-4969",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-4969",
+    "cves": [
+      "CVE-2012-4969"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5358,6 +5843,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2012-2548",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2548",
+    "cves": [
+      "CVE-2012-2548"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5385,6 +5873,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-0182",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0182",
+    "cves": [
+      "CVE-2012-0182"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5412,6 +5903,7 @@
     "credit": "gwslabs.com",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5439,6 +5931,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-2054",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2054",
+    "cves": [
+      "CVE-2012-2054"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [

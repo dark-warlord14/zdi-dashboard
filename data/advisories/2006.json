@@ -11,6 +11,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-0162",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-0162",
+    "cves": [
+      "CVE-2006-0162"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -38,6 +41,9 @@
     "credit": "Peter Vreugdenhil",
     "cve": "CVE-2005-3525",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2005-3525",
+    "cves": [
+      "CVE-2005-3525"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -65,6 +71,9 @@
     "credit": "Manuel Santamarina Suarez",
     "cve": "CVE-2005-3526",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2005-3526",
+    "cves": [
+      "CVE-2005-3526"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -93,6 +102,9 @@
     "credit": "Arnaud Dovi aka 'class101', http://heapoverflow.com",
     "cve": "CVE-2006-0028",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-0028",
+    "cves": [
+      "CVE-2006-0028"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -120,6 +132,9 @@
     "credit": "Sebastian Apelt",
     "cve": "CVE-2006-0989",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-0989",
+    "cves": [
+      "CVE-2006-0989"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -147,6 +162,9 @@
     "credit": "Sebastian Apelt",
     "cve": "CVE-2006-0990",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-0990",
+    "cves": [
+      "CVE-2006-0990"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -174,6 +192,9 @@
     "credit": "Stuart Pearson - Computer Terrorism (UK)",
     "cve": "CVE-2006-0014",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-0014",
+    "cves": [
+      "CVE-2006-0014"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -201,6 +222,9 @@
     "credit": "CIRT.DK",
     "cve": "CVE-2006-0992",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-0992",
+    "cves": [
+      "CVE-2006-0992"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -228,6 +252,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-0749",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-0749",
+    "cves": [
+      "CVE-2006-0749"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -255,6 +282,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-1730",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-1730",
+    "cves": [
+      "CVE-2006-1730"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -282,6 +312,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-0748",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-0748",
+    "cves": [
+      "CVE-2006-0748"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -309,6 +342,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-0994",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-0994",
+    "cves": [
+      "CVE-2006-0994"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -336,6 +372,9 @@
     "credit": "Micheal Cottingham",
     "cve": "CVE-2006-0993",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-0993",
+    "cves": [
+      "CVE-2006-0993"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -363,6 +402,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-2273",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-2273",
+    "cves": [
+      "CVE-2006-2273"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -390,6 +432,9 @@
     "credit": "ATmaCA",
     "cve": "CVE-2006-1463",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-1463",
+    "cves": [
+      "CVE-2006-1463"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -417,6 +462,9 @@
     "credit": "CIRT.DK",
     "cve": "CVE-2006-2496",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-2496",
+    "cves": [
+      "CVE-2006-2496"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -444,6 +492,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-2382",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-2382",
+    "cves": [
+      "CVE-2006-2382"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -471,6 +522,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-2383",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-2383",
+    "cves": [
+      "CVE-2006-2383"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -498,6 +552,9 @@
     "credit": "Peter Vreugdenhil",
     "cve": "CVE-2006-3134",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-3134",
+    "cves": [
+      "CVE-2006-3134"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -525,6 +582,9 @@
     "credit": "ATmaCA",
     "cve": "CVE-2006-1467",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-1467",
+    "cves": [
+      "CVE-2006-1467"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -552,6 +612,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-3423",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-3423",
+    "cves": [
+      "CVE-2006-3423"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -579,6 +642,9 @@
     "credit": "Arnaud Dovi 'class101' http://heapoverflow.com",
     "cve": "CVE-2006-2388",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-2388",
+    "cves": [
+      "CVE-2006-2388"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -606,6 +672,9 @@
     "credit": "Titon, JxT, KF and the rest of Bastard Labs",
     "cve": "CVE-2006-3838",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-3838",
+    "cves": [
+      "CVE-2006-3838"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -633,6 +702,9 @@
     "credit": "Titon, JxT, KF and the rest of Bastard Labs",
     "cve": "CVE-2006-3838",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-3838",
+    "cves": [
+      "CVE-2006-3838"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -660,6 +732,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-3677",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-3677",
+    "cves": [
+      "CVE-2006-3677"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -687,6 +762,9 @@
     "credit": "Sam Thomas",
     "cve": "CVE-2006-3451",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-3451",
+    "cves": [
+      "CVE-2006-3451"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -714,6 +792,9 @@
     "credit": "Sam Thomas",
     "cve": "CVE-2006-3450",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-3450",
+    "cves": [
+      "CVE-2006-3450"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -741,6 +822,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-4379",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-4379",
+    "cves": [
+      "CVE-2006-4379"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -768,6 +852,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-5000",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5000",
+    "cves": [
+      "CVE-2006-5000"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -795,6 +882,9 @@
     "credit": "livesploit.com",
     "cve": "CVE-2006-5143",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5143",
+    "cves": [
+      "CVE-2006-5143"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -822,6 +912,9 @@
     "credit": "livesploit.com",
     "cve": "CVE-2006-5143",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5143",
+    "cves": [
+      "CVE-2006-5143"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -849,6 +942,9 @@
     "credit": "Arnaud Dovi aka 'class101', http://heapoverflow.com",
     "cve": "CVE-2006-3435",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-3435",
+    "cves": [
+      "CVE-2006-3435"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -876,6 +972,9 @@
     "credit": "Manuel Santamarina Suarez",
     "cve": "CVE-2006-2387",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-2387",
+    "cves": [
+      "CVE-2006-2387"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -903,6 +1002,9 @@
     "credit": "Arnaud Dovi 'class101' http://heapoverflow.com",
     "cve": "CVE-2006-3650",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-3650",
+    "cves": [
+      "CVE-2006-3650"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -930,6 +1032,9 @@
     "credit": "Manuel Santamarina Suarez",
     "cve": "CVE-2006-5478",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5478",
+    "cves": [
+      "CVE-2006-5478"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -957,6 +1062,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-5478",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5478",
+    "cves": [
+      "CVE-2006-5478"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -984,6 +1092,9 @@
     "credit": "Peter Vreugdenhil",
     "cve": "CVE-2006-5650",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5650",
+    "cves": [
+      "CVE-2006-5650"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1011,6 +1122,9 @@
     "credit": "Eric Detoisien and an anonymous researcher",
     "cve": "CVE-2006-5821",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5821",
+    "cves": [
+      "CVE-2006-5821"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1038,6 +1152,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-5487",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5487",
+    "cves": [
+      "CVE-2006-5487"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1065,6 +1182,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-5198",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5198",
+    "cves": [
+      "CVE-2006-5198"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1092,6 +1212,9 @@
     "credit": "Sam Thomas",
     "cve": "CVE-2006-4687",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-4687",
+    "cves": [
+      "CVE-2006-4687"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1119,6 +1242,9 @@
     "credit": "sullo / CIRT.net",
     "cve": "CVE-2006-5819",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5819",
+    "cves": [
+      "CVE-2006-5819"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1146,6 +1272,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-5854",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5854",
+    "cves": [
+      "CVE-2006-5854"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1173,6 +1302,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-5856",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5856",
+    "cves": [
+      "CVE-2006-5856"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1200,6 +1332,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-6335",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-6335",
+    "cves": [
+      "CVE-2006-6335"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1227,6 +1362,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-6335",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-6335",
+    "cves": [
+      "CVE-2006-6335"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1254,6 +1392,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-4704",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-4704",
+    "cves": [
+      "CVE-2006-4704"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1281,6 +1422,9 @@
     "credit": "Sam Thomas",
     "cve": "CVE-2006-5581",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5581",
+    "cves": [
+      "CVE-2006-5581"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1308,6 +1452,9 @@
     "credit": "Sebastian Apelt",
     "cve": "CVE-2006-6222",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-6222",
+    "cves": [
+      "CVE-2006-6222"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1335,6 +1482,9 @@
     "credit": "Sebastian Apelt",
     "cve": "CVE-2006-5822",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-5822",
+    "cves": [
+      "CVE-2006-5822"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1362,6 +1512,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-6504",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-6504",
+    "cves": [
+      "CVE-2006-6504"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1389,6 +1542,9 @@
     "credit": "Dennis Rand - CIRT.DK",
     "cve": "CVE-2006-6424",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-6424",
+    "cves": [
+      "CVE-2006-6424"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1416,6 +1572,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-6424",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-6424",
+    "cves": [
+      "CVE-2006-6424"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1443,6 +1602,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2006-6425",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2006-6425",
+    "cves": [
+      "CVE-2006-6425"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [

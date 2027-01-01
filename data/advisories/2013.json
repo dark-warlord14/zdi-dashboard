@@ -11,6 +11,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-0418",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0418",
+    "cves": [
+      "CVE-2013-0418"
+    ],
     "cvss": 5.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -38,6 +41,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2012-3174",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-3174",
+    "cves": [
+      "CVE-2012-3174"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -65,6 +71,9 @@
     "credit": "pa_kt / twitter.com/pa_kt",
     "cve": "CVE-2013-0750",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0750",
+    "cves": [
+      "CVE-2013-0750"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -92,6 +101,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-0003",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0003",
+    "cves": [
+      "CVE-2013-0003"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -119,6 +131,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-0002",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0002",
+    "cves": [
+      "CVE-2013-0002"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -146,6 +161,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2013-0753",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0753",
+    "cves": [
+      "CVE-2013-0753"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -173,6 +191,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2012-2548",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-2548",
+    "cves": [
+      "CVE-2012-2548"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -200,6 +221,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-0439",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0439",
+    "cves": [
+      "CVE-2012-0439"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -227,6 +251,9 @@
     "credit": "Joost Pol and Daan Keuper of Certified Secure",
     "cve": "CVE-2012-3748",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-3748",
+    "cves": [
+      "CVE-2012-3748"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -254,6 +281,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-1481",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1481",
+    "cves": [
+      "CVE-2013-1481"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -281,6 +311,9 @@
     "credit": "James Forshaw (tyranid)",
     "cve": "CVE-2012-3213",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-3213",
+    "cves": [
+      "CVE-2012-3213"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -308,6 +341,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2012-1543",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1543",
+    "cves": [
+      "CVE-2012-1543"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -335,6 +371,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2012-1543",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-1543",
+    "cves": [
+      "CVE-2012-1543"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -362,6 +401,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2012-3285",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-3285",
+    "cves": [
+      "CVE-2012-3285"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -389,6 +431,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2012-3284",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-3284",
+    "cves": [
+      "CVE-2012-3284"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -416,6 +461,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2012-3283",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-3283",
+    "cves": [
+      "CVE-2012-3283"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -443,6 +491,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2012-3282",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-3282",
+    "cves": [
+      "CVE-2012-3282"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -470,6 +521,7 @@
     "credit": "AbdulAziz Hariri of ThirdEyeTesters",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -497,6 +549,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2012-4607",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-4607",
+    "cves": [
+      "CVE-2012-4607"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -524,6 +579,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2012-4607",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-4607",
+    "cves": [
+      "CVE-2012-4607"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -551,6 +609,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2012-5677",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5677",
+    "cves": [
+      "CVE-2012-5677"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -578,6 +639,9 @@
     "credit": "Chris Ries",
     "cve": "CVE-2013-1480",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1480",
+    "cves": [
+      "CVE-2013-1480"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -605,6 +669,9 @@
     "credit": "Chris Ries",
     "cve": "CVE-2013-1479",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1479",
+    "cves": [
+      "CVE-2013-1479"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -632,6 +699,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-1313",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1313",
+    "cves": [
+      "CVE-2013-1313"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -659,6 +729,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2013-0019",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0019",
+    "cves": [
+      "CVE-2013-0019"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -686,6 +759,9 @@
     "credit": "Arthur Gerkis",
     "cve": "CVE-2013-0023",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0023",
+    "cves": [
+      "CVE-2013-0023"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -713,6 +789,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-0024",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0024",
+    "cves": [
+      "CVE-2013-0024"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -740,6 +819,9 @@
     "credit": "Omair (www.krash.in)",
     "cve": "CVE-2013-0018",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0018",
+    "cves": [
+      "CVE-2013-0018"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -767,6 +849,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2013-0020",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0020",
+    "cves": [
+      "CVE-2013-0020"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -794,6 +879,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2013-0029",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0029",
+    "cves": [
+      "CVE-2013-0029"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -821,6 +909,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-0029",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0029",
+    "cves": [
+      "CVE-2013-0029"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -848,6 +939,9 @@
     "credit": "Jose A. Vazquez of Yenteasy - Security Research -",
     "cve": "CVE-2013-0028",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0028",
+    "cves": [
+      "CVE-2013-0028"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -875,6 +969,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-0928",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0928",
+    "cves": [
+      "CVE-2013-0928"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -902,6 +999,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-0929",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0929",
+    "cves": [
+      "CVE-2013-0929"
+    ],
     "cvss": 7.6,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -929,6 +1029,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-0930",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0930",
+    "cves": [
+      "CVE-2013-0930"
+    ],
     "cvss": 7.6,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -956,6 +1059,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2013-1085",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1085",
+    "cves": [
+      "CVE-2013-1085"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -983,6 +1089,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2013-0756",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0756",
+    "cves": [
+      "CVE-2013-0756"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1010,6 +1119,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2013-0755",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0755",
+    "cves": [
+      "CVE-2013-0755"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1037,6 +1149,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2013-0754",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0754",
+    "cves": [
+      "CVE-2013-0754"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1064,6 +1179,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-1484",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1484",
+    "cves": [
+      "CVE-2013-1484"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1091,6 +1209,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-1485",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1485",
+    "cves": [
+      "CVE-2013-1485"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1118,6 +1239,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-1484",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1484",
+    "cves": [
+      "CVE-2013-1484"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1145,6 +1269,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-0088",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0088",
+    "cves": [
+      "CVE-2013-0088"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1172,6 +1299,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-0089",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0089",
+    "cves": [
+      "CVE-2013-0089"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1199,6 +1329,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-0092",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0092",
+    "cves": [
+      "CVE-2013-0092"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1226,6 +1359,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-0093",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0093",
+    "cves": [
+      "CVE-2013-0093"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1253,6 +1389,9 @@
     "credit": "Simon Zuckerbraun",
     "cve": "CVE-2013-0094",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0094",
+    "cves": [
+      "CVE-2013-0094"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1280,6 +1419,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-1079",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1079",
+    "cves": [
+      "CVE-2013-1079"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1307,6 +1449,9 @@
     "credit": "James Burton Insomnia Security",
     "cve": "CVE-2013-1080",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1080",
+    "cves": [
+      "CVE-2013-1080"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1334,6 +1479,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5201",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5201",
+    "cves": [
+      "CVE-2012-5201"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1361,6 +1509,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5202",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5202",
+    "cves": [
+      "CVE-2012-5202"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1388,6 +1539,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5203",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5203",
+    "cves": [
+      "CVE-2012-5203"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1415,6 +1569,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5204",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5204",
+    "cves": [
+      "CVE-2012-5204"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1442,6 +1599,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5205",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5205",
+    "cves": [
+      "CVE-2012-5205"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1469,6 +1629,9 @@
     "credit": "Tobias Klein",
     "cve": "CVE-2013-0971",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0971",
+    "cves": [
+      "CVE-2013-0971"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1496,6 +1659,9 @@
     "credit": "Tenable Network Security",
     "cve": "CVE-2013-1146",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1146",
+    "cves": [
+      "CVE-2013-1146"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1523,6 +1689,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5208",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5208",
+    "cves": [
+      "CVE-2012-5208"
+    ],
     "cvss": 8.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1550,6 +1719,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5211",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5211",
+    "cves": [
+      "CVE-2012-5211"
+    ],
     "cvss": 9.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1577,6 +1749,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5210",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5210",
+    "cves": [
+      "CVE-2012-5210"
+    ],
     "cvss": 9.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1604,6 +1779,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5209",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5209",
+    "cves": [
+      "CVE-2012-5209"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1631,6 +1809,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5206",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5206",
+    "cves": [
+      "CVE-2012-5206"
+    ],
     "cvss": 9.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1658,6 +1839,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5207",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5207",
+    "cves": [
+      "CVE-2012-5207"
+    ],
     "cvss": 9.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1685,6 +1869,9 @@
     "credit": "rgod",
     "cve": "CVE-2012-5212",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5212",
+    "cves": [
+      "CVE-2012-5212"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1712,6 +1899,9 @@
     "credit": "Nils and Jon of MWR Labs",
     "cve": "CVE-2013-0912",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0912",
+    "cves": [
+      "CVE-2013-0912"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1739,6 +1929,9 @@
     "credit": "c1d2d9acc746ae45eeb477b97fa74688",
     "cve": "CVE-2013-1296",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1296",
+    "cves": [
+      "CVE-2013-1296"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1766,6 +1959,9 @@
     "credit": "Nenad Stojanovski",
     "cve": "CVE-2013-1177",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1177",
+    "cves": [
+      "CVE-2013-1177"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1793,6 +1989,9 @@
     "credit": "Nenad Stojanovski",
     "cve": "CVE-2013-1177",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1177",
+    "cves": [
+      "CVE-2013-1177"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1820,6 +2019,9 @@
     "credit": "Alin Rad Pop",
     "cve": "CVE-2013-2384",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2384",
+    "cves": [
+      "CVE-2013-2384"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1847,6 +2049,9 @@
     "credit": "Alin Rad Pop",
     "cve": "CVE-2013-1569",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1569",
+    "cves": [
+      "CVE-2013-1569"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1874,6 +2079,9 @@
     "credit": "Alin Rad Pop",
     "cve": "CVE-2013-2383",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2383",
+    "cves": [
+      "CVE-2013-2383"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1901,6 +2109,9 @@
     "credit": "Alin Rad Pop",
     "cve": "CVE-2013-2434",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2434",
+    "cves": [
+      "CVE-2013-2434"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1928,6 +2139,9 @@
     "credit": "Alin Rad Pop",
     "cve": "CVE-2013-2394",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2394",
+    "cves": [
+      "CVE-2013-2394"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1955,6 +2169,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-2420",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2420",
+    "cves": [
+      "CVE-2013-2420"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1982,6 +2199,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-2428",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2428",
+    "cves": [
+      "CVE-2013-2428"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2009,6 +2229,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-2426",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2426",
+    "cves": [
+      "CVE-2013-2426"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2036,6 +2259,9 @@
     "credit": "James Forshaw (tyranid)",
     "cve": "CVE-2013-1488",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1488",
+    "cves": [
+      "CVE-2013-1488"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2063,6 +2289,9 @@
     "credit": "VUPEN Security [ http://www.vupen.com ]",
     "cve": "CVE-2013-0402",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0402",
+    "cves": [
+      "CVE-2013-0402"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2090,6 +2319,9 @@
     "credit": "Joshua J. Drake with Accuvant Labs",
     "cve": "CVE-2013-1491",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1491",
+    "cves": [
+      "CVE-2013-1491"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2117,6 +2349,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-2436",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2436",
+    "cves": [
+      "CVE-2013-2436"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2144,6 +2379,9 @@
     "credit": "G. Geshev",
     "cve": "CVE-2103-0989",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2103-0989",
+    "cves": [
+      "CVE-2103-0989"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2171,6 +2409,7 @@
     "credit": "VUPEN Security [ http://www.vupen.com ]",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2198,6 +2437,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2013-1306",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1306",
+    "cves": [
+      "CVE-2013-1306"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2225,6 +2467,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2013-1309",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1309",
+    "cves": [
+      "CVE-2013-1309"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2252,6 +2497,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-3140",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3140",
+    "cves": [
+      "CVE-2013-3140"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2279,6 +2527,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-1308",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1308",
+    "cves": [
+      "CVE-2013-1308"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2306,6 +2557,9 @@
     "credit": "Marek Kroemeke 22733db72ab3ed94b5f8a1ffcde850251fe6f466 AKAT-1",
     "cve": "CVE-2013-1305",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1305",
+    "cves": [
+      "CVE-2013-1305"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2333,6 +2587,9 @@
     "credit": "rgod",
     "cve": "CVE-2013-1081",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1081",
+    "cves": [
+      "CVE-2013-1081"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2360,6 +2617,9 @@
     "credit": "rgod",
     "cve": "CVE-2013-1082",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1082",
+    "cves": [
+      "CVE-2013-1082"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2387,6 +2647,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-0401",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0401",
+    "cves": [
+      "CVE-2013-0401"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2414,6 +2677,9 @@
     "credit": "VUPEN Security [ http://www.vupen.com ]",
     "cve": "CVE-2013-0787",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0787",
+    "cves": [
+      "CVE-2013-0787"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2441,6 +2707,9 @@
     "credit": "Francis Provencher From Protek Research Lab's",
     "cve": "CVE-2013-1516",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1516",
+    "cves": [
+      "CVE-2013-1516"
+    ],
     "cvss": 6.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2468,6 +2737,9 @@
     "credit": "rgod",
     "cve": "CVE-2013-0593",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0593",
+    "cves": [
+      "CVE-2013-0593"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2495,6 +2767,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2012-5219",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5219",
+    "cves": [
+      "CVE-2012-5219"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2522,6 +2797,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-1559",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1559",
+    "cves": [
+      "CVE-2013-1559"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2549,6 +2827,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2576,6 +2855,9 @@
     "credit": "nullPtr Crew",
     "cve": "CVE-2013-1091",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1091",
+    "cves": [
+      "CVE-2013-1091"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2603,6 +2885,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2013-0090",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0090",
+    "cves": [
+      "CVE-2013-0090"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2630,6 +2915,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-1338",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1338",
+    "cves": [
+      "CVE-2013-1338"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2657,6 +2945,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-5945",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5945",
+    "cves": [
+      "CVE-2012-5945"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2684,6 +2975,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-5946",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5946",
+    "cves": [
+      "CVE-2012-5946"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2711,6 +3005,9 @@
     "credit": "Alexander Gavrun",
     "cve": "CVE-2012-5947",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-5947",
+    "cves": [
+      "CVE-2012-5947"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2738,6 +3035,9 @@
     "credit": "VUPEN Security [ http://www.vupen.com ]",
     "cve": "CVE-2013-2551",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2551",
+    "cves": [
+      "CVE-2013-2551"
+    ],
     "cvss": 7.5,
     "cvss_vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
     "disclosure_timeline": [
@@ -2766,6 +3066,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2013-1312",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1312",
+    "cves": [
+      "CVE-2013-1312"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2793,6 +3096,9 @@
     "credit": "Arthur Gerkis",
     "cve": "CVE-2013-3187",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3187",
+    "cves": [
+      "CVE-2013-3187"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2820,6 +3126,9 @@
     "credit": "Tobias Klein",
     "cve": "CVE-2013-2727",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2727",
+    "cves": [
+      "CVE-2013-2727"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2847,6 +3156,10 @@
     "credit": "George Hotz",
     "cve": "CVE-2013-2549",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2549",
+    "cves": [
+      "CVE-2013-2549",
+      "CVE-2013-2550"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2854,7 +3167,7 @@
       "2013-05-30 - Coordinated public release of advisory"
     ],
     "kind": "published",
-    "search_text": "published ZDI-13-106 ZDI-CAN-1840 (Pwn2Own) Adobe Reader Sandbox Bypass Remote Code Execution Vulnerability 2013-05-30 CVE-2013-2549 https://www.cve.org/CVERecord?id=CVE-2013-2549 6.8 ['Adobe'] ['Reader'] This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Adobe Flash. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of regular expressions. The issue lies in the ability to leak addresses by popping more items off of the stack than intended. An attacker can leverage this to execute code under the context of the current user. Adobe has issued an update to correct this vulnerability. More details can be found at: http://www.adobe.com/support/security/bulletins/apsb13-15.html ['2013-05-14 - Vulnerability reported to vendor', '2013-05-30 - Coordinated public release of advisory'] George Hotz https://www.zerodayinitiative.com/advisories/ZDI-13-106/",
+    "search_text": "published ZDI-13-106 ZDI-CAN-1840 (Pwn2Own) Adobe Reader Sandbox Bypass Remote Code Execution Vulnerability 2013-05-30 CVE-2013-2549 https://www.cve.org/CVERecord?id=CVE-2013-2549 6.8 ['Adobe'] ['Reader'] This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Adobe Flash. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the handling of regular expressions. The issue lies in the ability to leak addresses by popping more items off of the stack than intended. An attacker can leverage this to execute code under the context of the current user. Adobe has issued an update to correct this vulnerability. More details can be found at: http://www.adobe.com/support/security/bulletins/apsb13-15.html ['2013-05-14 - Vulnerability reported to vendor', '2013-05-30 - Coordinated public release of advisory'] George Hotz https://www.zerodayinitiative.com/advisories/ZDI-13-106/ CVE-2013-2550",
     "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-13-106/",
     "title": "(Pwn2Own) Adobe Reader Sandbox Bypass Remote Code Execution Vulnerability",
     "updated_date": null,
@@ -2874,6 +3187,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-0997",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0997",
+    "cves": [
+      "CVE-2013-0997"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2901,6 +3217,9 @@
     "credit": "pa_kt / twitter.com/pa_kt",
     "cve": "CVE-2013-0998",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0998",
+    "cves": [
+      "CVE-2013-0998"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2928,6 +3247,9 @@
     "credit": "pa_kt / twitter.com/pa_kt",
     "cve": "CVE-2013-0999",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0999",
+    "cves": [
+      "CVE-2013-0999"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2955,6 +3277,9 @@
     "credit": "Tom Gallagher (Microsoft) & Paul Bates (Microsoft)",
     "cve": "CVE-2013-1017",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1017",
+    "cves": [
+      "CVE-2013-1017"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2982,6 +3307,9 @@
     "credit": "Tom Gallagher & Paul Bates",
     "cve": "CVE-2013-0986",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0986",
+    "cves": [
+      "CVE-2013-0986"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3009,6 +3337,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-1015",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1015",
+    "cves": [
+      "CVE-2013-1015"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3036,6 +3367,9 @@
     "credit": "G. Geshev",
     "cve": "CVE-2013-1018",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1018",
+    "cves": [
+      "CVE-2013-1018"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3063,6 +3397,9 @@
     "credit": "Tom Gallagher (Microsoft) & Paul Bates (Microsoft)",
     "cve": "CVE-2013-1020",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1020",
+    "cves": [
+      "CVE-2013-1020"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3090,6 +3427,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-1022",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1022",
+    "cves": [
+      "CVE-2013-1022"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3117,6 +3457,9 @@
     "credit": "Mil3s beep",
     "cve": "CVE-2013-1021",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1021",
+    "cves": [
+      "CVE-2013-1021"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3144,6 +3487,9 @@
     "credit": "Tom Gallagher Microsoft & Paul Bates Microsoft",
     "cve": "CVE-2013-1016",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1016",
+    "cves": [
+      "CVE-2013-1016"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3171,6 +3517,9 @@
     "credit": "Tom Gallagher (Microsoft) & Paul Bates (Microsoft)",
     "cve": "CVE-2013-1019",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1019",
+    "cves": [
+      "CVE-2013-1019"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3198,6 +3547,9 @@
     "credit": "G. Geshev",
     "cve": "CVE-2013-0988",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0988",
+    "cves": [
+      "CVE-2013-0988"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3225,6 +3577,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-5021",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5021",
+    "cves": [
+      "CVE-2013-5021"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3252,6 +3607,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2324",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2324",
+    "cves": [
+      "CVE-2013-2324"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3279,6 +3637,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2325",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2325",
+    "cves": [
+      "CVE-2013-2325"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3306,6 +3667,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2326",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2326",
+    "cves": [
+      "CVE-2013-2326"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3333,6 +3697,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2327",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2327",
+    "cves": [
+      "CVE-2013-2327"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3360,6 +3727,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2328",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2328",
+    "cves": [
+      "CVE-2013-2328"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3387,6 +3757,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2329",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2329",
+    "cves": [
+      "CVE-2013-2329"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3414,6 +3787,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2330",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2330",
+    "cves": [
+      "CVE-2013-2330"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3441,6 +3817,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2331",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2331",
+    "cves": [
+      "CVE-2013-2331"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3468,6 +3847,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2332",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2332",
+    "cves": [
+      "CVE-2013-2332"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3495,6 +3877,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2333",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2333",
+    "cves": [
+      "CVE-2013-2333"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3522,6 +3907,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2334",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2334",
+    "cves": [
+      "CVE-2013-2334"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3549,6 +3937,7 @@
     "credit": "Ben Murphy",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3576,6 +3965,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2013-3111",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3111",
+    "cves": [
+      "CVE-2013-3111"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3603,6 +3995,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-3112",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3112",
+    "cves": [
+      "CVE-2013-3112"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3630,6 +4025,9 @@
     "credit": "Omair",
     "cve": "CVE-2013-3118",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3118",
+    "cves": [
+      "CVE-2013-3118"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3657,6 +4055,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2013-3119",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3119",
+    "cves": [
+      "CVE-2013-3119"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3684,6 +4085,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2013-3120",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3120",
+    "cves": [
+      "CVE-2013-3120"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3711,6 +4115,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-3121",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3121",
+    "cves": [
+      "CVE-2013-3121"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3738,6 +4145,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-3122",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3122",
+    "cves": [
+      "CVE-2013-3122"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3765,6 +4175,9 @@
     "credit": "Omair and Amol Naik",
     "cve": "CVE-2013-3124",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3124",
+    "cves": [
+      "CVE-2013-3124"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3792,6 +4205,9 @@
     "credit": "Omair and Amol Naik",
     "cve": "CVE-2013-3125",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3125",
+    "cves": [
+      "CVE-2013-3125"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3819,6 +4235,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-1493",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1493",
+    "cves": [
+      "CVE-2013-1493"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3846,6 +4265,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-3126",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3126",
+    "cves": [
+      "CVE-2013-3126"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3873,6 +4295,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-3123",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3123",
+    "cves": [
+      "CVE-2013-3123"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3900,6 +4325,9 @@
     "credit": "Toan Pham Van",
     "cve": "CVE-2013-3142",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3142",
+    "cves": [
+      "CVE-2013-3142"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3927,6 +4355,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-3141",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3141",
+    "cves": [
+      "CVE-2013-3141"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3954,6 +4385,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-3520",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3520",
+    "cves": [
+      "CVE-2013-3520"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3981,6 +4415,9 @@
     "credit": "axtaxt",
     "cve": "CVE-2013-0809",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0809",
+    "cves": [
+      "CVE-2013-0809"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4008,6 +4445,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-1493",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1493",
+    "cves": [
+      "CVE-2013-1493"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4035,6 +4475,9 @@
     "credit": "Tobias Klein",
     "cve": "CVE-2013-0975",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-0975",
+    "cves": [
+      "CVE-2013-0975"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4062,6 +4505,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-2472",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2472",
+    "cves": [
+      "CVE-2013-2472"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4089,6 +4535,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-2471",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2471",
+    "cves": [
+      "CVE-2013-2471"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4116,6 +4565,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-2465",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2465",
+    "cves": [
+      "CVE-2013-2465"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4143,6 +4595,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-2473",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2473",
+    "cves": [
+      "CVE-2013-2473"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4170,6 +4625,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-2469",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2469",
+    "cves": [
+      "CVE-2013-2469"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4197,6 +4655,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-2463",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2463",
+    "cves": [
+      "CVE-2013-2463"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4224,6 +4685,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-2464",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2464",
+    "cves": [
+      "CVE-2013-2464"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4251,6 +4715,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2013-2470",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2470",
+    "cves": [
+      "CVE-2013-2470"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4278,6 +4745,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-2455",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2455",
+    "cves": [
+      "CVE-2013-2455"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4305,6 +4775,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-2448",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2448",
+    "cves": [
+      "CVE-2013-2448"
+    ],
     "cvss": 7.6,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4332,6 +4805,9 @@
     "credit": "Brian Gorenc HP Zero Day Initiative",
     "cve": "CVE-2013-2335",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2335",
+    "cves": [
+      "CVE-2013-2335"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4359,6 +4835,9 @@
     "credit": "Bluesea",
     "cve": "CVE-2013-3148",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3148",
+    "cves": [
+      "CVE-2013-3148"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4386,6 +4865,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2013-3143",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3143",
+    "cves": [
+      "CVE-2013-3143"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4413,6 +4895,9 @@
     "credit": "Omair",
     "cve": "CVE-2013-3150",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3150",
+    "cves": [
+      "CVE-2013-3150"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4440,6 +4925,9 @@
     "credit": "Toan Pham Van aka @__suto",
     "cve": "CVE-2013-3151",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3151",
+    "cves": [
+      "CVE-2013-3151"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4467,6 +4955,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-3152",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3152",
+    "cves": [
+      "CVE-2013-3152"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4494,6 +4985,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-3153",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3153",
+    "cves": [
+      "CVE-2013-3153"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4521,6 +5015,9 @@
     "credit": "FuzzMyApp",
     "cve": "CVE-2013-3127",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3127",
+    "cves": [
+      "CVE-2013-3127"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4548,6 +5045,9 @@
     "credit": "Tenable Network Security",
     "cve": "CVE-2013-4800",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4800",
+    "cves": [
+      "CVE-2013-4800"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4575,6 +5075,9 @@
     "credit": "Nils and Jon of MWR Labs",
     "cve": "CVE-2013-1300",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1300",
+    "cves": [
+      "CVE-2013-1300"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4602,6 +5105,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-1345",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1345",
+    "cves": [
+      "CVE-2013-1345"
+    ],
     "cvss": 6.2,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4629,6 +5135,9 @@
     "credit": "Simon Zuckerbraun",
     "cve": "CVE-2013-3144",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3144",
+    "cves": [
+      "CVE-2013-3144"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4656,6 +5165,9 @@
     "credit": "Bluesea",
     "cve": "CVE-2013-3149",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3149",
+    "cves": [
+      "CVE-2013-3149"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4683,6 +5195,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-3147",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3147",
+    "cves": [
+      "CVE-2013-3147"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4710,6 +5225,9 @@
     "credit": "Toan Pham Van aka @__suto",
     "cve": "CVE-2013-3145",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3145",
+    "cves": [
+      "CVE-2013-3145"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4737,6 +5255,9 @@
     "credit": "Toan Pham Van aka @__suto",
     "cve": "CVE-2013-3146",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3146",
+    "cves": [
+      "CVE-2013-3146"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4764,6 +5285,9 @@
     "credit": "vulnazoid",
     "cve": "CVE-2013-3347",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3347",
+    "cves": [
+      "CVE-2013-3347"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4791,6 +5315,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4818,6 +5343,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2343",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2343",
+    "cves": [
+      "CVE-2013-2343"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4845,6 +5373,9 @@
     "credit": "ZombiE and amisto0x07",
     "cve": "CVE-2013-2785",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2785",
+    "cves": [
+      "CVE-2013-2785"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4872,6 +5403,9 @@
     "credit": "ZombiE and amisto0x07",
     "cve": "CVE-2013-2785",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2785",
+    "cves": [
+      "CVE-2013-2785"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4899,6 +5433,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-2370",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2370",
+    "cves": [
+      "CVE-2013-2370"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4926,6 +5463,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4953,6 +5491,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4980,6 +5519,7 @@
     "credit": "Dave Weinstein, HP Zero Day Initiative",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5007,6 +5547,7 @@
     "credit": "Dave Weinstein, HP Zero Day Initiative",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5034,6 +5575,7 @@
     "credit": "Dave Weinstein, HP Zero Day Initiative",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5061,6 +5603,7 @@
     "credit": "Dave Weinstein, HP Zero Day Initiative",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5088,6 +5631,9 @@
     "credit": "Brian Gorenc HP Zero Day Initiative",
     "cve": "CVE-2012-0411",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2012-0411",
+    "cves": [
+      "CVE-2012-0411"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5115,6 +5661,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-3763",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3763",
+    "cves": [
+      "CVE-2013-3763"
+    ],
     "cvss": 6.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5142,6 +5691,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-3764",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3764",
+    "cves": [
+      "CVE-2013-3764"
+    ],
     "cvss": 6.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5169,6 +5721,9 @@
     "credit": "VUPEN Security [ http://www.vupen.com ]",
     "cve": "CVE-2013-2556",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2556",
+    "cves": [
+      "CVE-2013-2556"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5196,6 +5751,7 @@
     "credit": "VUPEN Security [ http://www.vupen.com ]",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5223,6 +5779,9 @@
     "credit": "Peter 'corelanc0d3r' Van Eeckhoutte - Corelan - www.corelangcv.com",
     "cve": "CVE-2013-3184",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3184",
+    "cves": [
+      "CVE-2013-3184"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5250,6 +5809,9 @@
     "credit": "Peter 'corelanc0d3r' Van Eeckhoutte",
     "cve": "CVE-2013-3184",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3184",
+    "cves": [
+      "CVE-2013-3184"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5277,6 +5839,9 @@
     "credit": "Jose A. Vazquez of Yenteasy - Security Research -",
     "cve": "CVE-2013-3193",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3193",
+    "cves": [
+      "CVE-2013-3193"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5304,6 +5869,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-3199",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3199",
+    "cves": [
+      "CVE-2013-3199"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5331,6 +5899,9 @@
     "credit": "Arthur Gerkis",
     "cve": "CVE-2013-3194",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3194",
+    "cves": [
+      "CVE-2013-3194"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5358,6 +5929,9 @@
     "credit": "Nicolas Gregoire",
     "cve": "CVE-2013-3751",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3751",
+    "cves": [
+      "CVE-2013-3751"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5385,6 +5959,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-4802",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4802",
+    "cves": [
+      "CVE-2013-4802"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5412,6 +5989,9 @@
     "credit": "e6af8de8b1d4b2b6d5ba2610cbf9cd38",
     "cve": "CVE-2013-2351",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2351",
+    "cves": [
+      "CVE-2013-2351"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5439,6 +6019,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-2368",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2368",
+    "cves": [
+      "CVE-2013-2368"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5466,6 +6049,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-2369",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2369",
+    "cves": [
+      "CVE-2013-2369"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5493,6 +6079,9 @@
     "credit": "agix",
     "cve": "CVE-2013-2362",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2362",
+    "cves": [
+      "CVE-2013-2362"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5520,6 +6109,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-2367",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2367",
+    "cves": [
+      "CVE-2013-2367"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5547,6 +6139,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4797",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4797",
+    "cves": [
+      "CVE-2013-4797"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5574,6 +6169,9 @@
     "credit": "Brian Gorenc HP Zero Day Initiative",
     "cve": "CVE-2013-4798",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4798",
+    "cves": [
+      "CVE-2013-4798"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5601,6 +6199,9 @@
     "credit": "Tenable Network Security",
     "cve": "CVE-2013-4799",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4799",
+    "cves": [
+      "CVE-2013-4799"
+    ],
     "cvss": 7.6,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5628,6 +6229,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4801",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4801",
+    "cves": [
+      "CVE-2013-4801"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5655,6 +6259,9 @@
     "credit": "Maxim Shudrak",
     "cve": "CVE-2013-4854",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4854",
+    "cves": [
+      "CVE-2013-4854"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5682,6 +6289,7 @@
     "credit": "Tyrone Erasmus, MWR Labs Jacques Louw, MWR Labs Jon Butler, MWR Labs Nils, MWR Labs",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 8.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5709,6 +6317,9 @@
     "credit": "Soroush Dalili",
     "cve": "CVE-2013-3346",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3346",
+    "cves": [
+      "CVE-2013-3346"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5736,6 +6347,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-3027",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3027",
+    "cves": [
+      "CVE-2013-3027"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5763,6 +6377,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-3026",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3026",
+    "cves": [
+      "CVE-2013-3026"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5790,6 +6407,9 @@
     "credit": "G. Geshev",
     "cve": "CVE-2013-3863",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3863",
+    "cves": [
+      "CVE-2013-3863"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5817,6 +6437,9 @@
     "credit": "Jose A. Vazquez of Yenteasy - Security Research -",
     "cve": "CVE-2013-3202",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3202",
+    "cves": [
+      "CVE-2013-3202"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5844,6 +6467,9 @@
     "credit": "Peter 'corelanc0d3r' Van Eeckhoutte - Corelan - www.corelangcv.com",
     "cve": "CVE-2013-3205",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3205",
+    "cves": [
+      "CVE-2013-3205"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5871,6 +6497,9 @@
     "credit": "Arthur Gerkis",
     "cve": "CVE-2013-3206",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3206",
+    "cves": [
+      "CVE-2013-3206"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5898,6 +6527,9 @@
     "credit": "Arthur Gerkis",
     "cve": "CVE-2013-3207",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3207",
+    "cves": [
+      "CVE-2013-3207"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5925,6 +6557,9 @@
     "credit": "Arthur Gerkis",
     "cve": "CVE-2013-3208",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3208",
+    "cves": [
+      "CVE-2013-3208"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5952,6 +6587,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-3209",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3209",
+    "cves": [
+      "CVE-2013-3209"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5979,6 +6617,9 @@
     "credit": "Jose A. Vazquez of Yenteasy - Security Research -",
     "cve": "CVE-2013-3845",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3845",
+    "cves": [
+      "CVE-2013-3845"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6006,6 +6647,9 @@
     "credit": "Arthur Gerkis",
     "cve": "CVE-2013-3203",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3203",
+    "cves": [
+      "CVE-2013-3203"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6033,6 +6677,9 @@
     "credit": "Jose A. Vazquez of Yenteasy - Security Research -",
     "cve": "CVE-2013-3201",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3201",
+    "cves": [
+      "CVE-2013-3201"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6060,6 +6707,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4812",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4812",
+    "cves": [
+      "CVE-2013-4812"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6087,6 +6737,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4811",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4811",
+    "cves": [
+      "CVE-2013-4811"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6114,6 +6767,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4809",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4809",
+    "cves": [
+      "CVE-2013-4809"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6141,6 +6797,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4813",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4813",
+    "cves": [
+      "CVE-2013-4813"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6168,6 +6827,9 @@
     "credit": "rgod",
     "cve": "CVE-2013-4810",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4810",
+    "cves": [
+      "CVE-2013-4810"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6195,6 +6857,9 @@
     "credit": "vulnazoid",
     "cve": "CVE-2013-3358",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3358",
+    "cves": [
+      "CVE-2013-3358"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6222,6 +6887,9 @@
     "credit": "AMol NAik",
     "cve": "CVE-2013-3846",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3846",
+    "cves": [
+      "CVE-2013-3846"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6249,6 +6917,9 @@
     "credit": "Simon Zuckerbraun",
     "cve": "CVE-2013-3871",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3871",
+    "cves": [
+      "CVE-2013-3871"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6276,6 +6947,9 @@
     "credit": "Jose A. Vazquez of Yenteasy - Security Research -",
     "cve": "CVE-2013-3873",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3873",
+    "cves": [
+      "CVE-2013-3873"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6303,6 +6977,9 @@
     "credit": "AMol NAik & a garage4hackers member",
     "cve": "CVE-2013-3874",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3874",
+    "cves": [
+      "CVE-2013-3874"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6330,6 +7007,9 @@
     "credit": "ZombiE",
     "cve": "CVE-2013-3894",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3894",
+    "cves": [
+      "CVE-2013-3894"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6357,6 +7037,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2013-3872",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3872",
+    "cves": [
+      "CVE-2013-3872"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6384,6 +7067,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-3128",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3128",
+    "cves": [
+      "CVE-2013-3128"
+    ],
     "cvss": 7.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6411,6 +7097,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4822",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4822",
+    "cves": [
+      "CVE-2013-4822"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6438,6 +7127,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4823",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4823",
+    "cves": [
+      "CVE-2013-4823"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6465,6 +7157,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4824",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4824",
+    "cves": [
+      "CVE-2013-4824"
+    ],
     "cvss": 9.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6492,6 +7187,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4825",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4825",
+    "cves": [
+      "CVE-2013-4825"
+    ],
     "cvss": 4.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6519,6 +7217,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4826",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4826",
+    "cves": [
+      "CVE-2013-4826"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6546,6 +7247,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4827",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4827",
+    "cves": [
+      "CVE-2013-4827"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6573,6 +7277,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-5817",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5817",
+    "cves": [
+      "CVE-2013-5817"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6600,6 +7307,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-5783",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5783",
+    "cves": [
+      "CVE-2013-5783"
+    ],
     "cvss": 5.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6627,6 +7337,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-5842",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5842",
+    "cves": [
+      "CVE-2013-5842"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6654,6 +7367,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-5829",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5829",
+    "cves": [
+      "CVE-2013-5829"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6681,6 +7397,9 @@
     "credit": "Ben Murphy",
     "cve": "CVE-2013-5830",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5830",
+    "cves": [
+      "CVE-2013-5830"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6708,6 +7427,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-3828",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3828",
+    "cves": [
+      "CVE-2013-3828"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6735,6 +7457,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6762,6 +7485,9 @@
     "credit": "Luigi Auriemma",
     "cve": "CVE-2013-1492",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1492",
+    "cves": [
+      "CVE-2013-1492"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6789,6 +7515,7 @@
     "credit": "Pawel Wylecial",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6816,6 +7543,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6843,6 +7571,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-5486",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5486",
+    "cves": [
+      "CVE-2013-5486"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6870,6 +7601,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-5486",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5486",
+    "cves": [
+      "CVE-2013-5486"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6897,6 +7631,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-5487",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5487",
+    "cves": [
+      "CVE-2013-5487"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6924,6 +7661,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-2366",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2366",
+    "cves": [
+      "CVE-2013-2366"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6951,6 +7691,9 @@
     "credit": "Brett Gervasoni",
     "cve": "CVE-2013-1084",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-1084",
+    "cves": [
+      "CVE-2013-1084"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6978,6 +7721,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4837",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4837",
+    "cves": [
+      "CVE-2013-4837"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7005,6 +7751,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4838",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4838",
+    "cves": [
+      "CVE-2013-4838"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7032,6 +7781,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4839",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4839",
+    "cves": [
+      "CVE-2013-4839"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7059,6 +7811,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4836",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4836",
+    "cves": [
+      "CVE-2013-4836"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7086,6 +7841,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-4835",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-4835",
+    "cves": [
+      "CVE-2013-4835"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7113,6 +7871,9 @@
     "credit": "Peter 'corelanc0d3r' Van Eeckhoutte - Corelan - www.corelangcv.com",
     "cve": "CVE-2013-3910",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3910",
+    "cves": [
+      "CVE-2013-3910"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7140,6 +7901,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2013-3911",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3911",
+    "cves": [
+      "CVE-2013-3911"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7167,6 +7931,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2013-3912",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3912",
+    "cves": [
+      "CVE-2013-3912"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7194,6 +7961,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-3917",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-3917",
+    "cves": [
+      "CVE-2013-3917"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7221,6 +7991,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7248,6 +8019,7 @@
     "credit": "Arnaud Dovi ad@heapoverflow.com http://goo.gl/Fgry8j",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7275,6 +8047,7 @@
     "credit": "Brian Gorenc HP Zero Day Initiative",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7302,6 +8075,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-5048",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5048",
+    "cves": [
+      "CVE-2013-5048"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7329,6 +8105,9 @@
     "credit": "AbdulAziz Hariri HP Zero Day Initiative",
     "cve": "CVE-2013-5047",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5047",
+    "cves": [
+      "CVE-2013-5047"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7356,6 +8135,9 @@
     "credit": "Jose A. Vazquez of Yenteasy - Security Research -",
     "cve": "CVE-2013-5049",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5049",
+    "cves": [
+      "CVE-2013-5049"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7383,6 +8165,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-5447",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5447",
+    "cves": [
+      "CVE-2013-5447"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7410,6 +8195,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2013-5330",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5330",
+    "cves": [
+      "CVE-2013-5330"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7437,6 +8225,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-5554",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5554",
+    "cves": [
+      "CVE-2013-5554"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7464,6 +8255,7 @@
     "credit": "Alphazorx aka technically.screwed",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7491,6 +8283,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-6810",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-6810",
+    "cves": [
+      "CVE-2013-6810"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7518,6 +8313,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-6810",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-6810",
+    "cves": [
+      "CVE-2013-6810"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7545,6 +8343,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-6810",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-6810",
+    "cves": [
+      "CVE-2013-6810"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7572,6 +8373,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-6810",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-6810",
+    "cves": [
+      "CVE-2013-6810"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7599,6 +8403,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-6810",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-6810",
+    "cves": [
+      "CVE-2013-6810"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7626,6 +8433,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-6810",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-6810",
+    "cves": [
+      "CVE-2013-6810"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7653,6 +8463,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-5397",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5397",
+    "cves": [
+      "CVE-2013-5397"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7680,6 +8493,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2013-5398",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5398",
+    "cves": [
+      "CVE-2013-5398"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7707,6 +8523,9 @@
     "credit": "KEENTeam",
     "cve": "CVE-2013-5228",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-5228",
+    "cves": [
+      "CVE-2013-5228"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7734,6 +8553,9 @@
     "credit": "Mitsui Bussan Secure Directions, Inc.",
     "cve": "CVE-2013-7396",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-7396",
+    "cves": [
+      "CVE-2013-7396"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [

@@ -1,36 +1,36 @@
 {
   "by_cvss_band": {
     "critical": 2427,
-    "high": 9957,
-    "low": 1540,
+    "high": 9990,
+    "low": 1552,
     "medium": 4190,
     "unknown": 337
   },
   "by_vendor": {
     "Adobe": 2084,
     "Advantech": 734,
-    "Apple": 824,
+    "Apple": 826,
     "Autodesk": 531,
     "Bentley": 208,
-    "Cisco": 322,
+    "Cisco": 324,
     "D-Link": 261,
     "Delta Electronics": 293,
     "Delta Industrial Automation": 220,
     "Foxit": 948,
     "Fuji Electric": 197,
     "Hewlett Packard Enterprise": 304,
-    "Hewlett-Packard": 242,
+    "Hewlett-Packard": 246,
     "IrfanView": 180,
     "Ivanti": 179,
     "Linux": 198,
     "Microsoft": 1990,
-    "Oracle": 550,
-    "PDF-XChange": 296,
+    "Oracle": 563,
+    "PDF-XChange": 328,
     "SAP": 226,
     "Schneider Electric": 163,
     "Siemens": 398,
-    "SolarWinds": 137,
     "Trend Micro": 619,
+    "Wecon": 231,
     "X.Org": 138
   },
   "by_year": {
@@ -58,12 +58,12 @@
     "2026": 1286
   },
   "cve_coverage": 15964,
-  "high_cvss": 12384,
+  "high_cvss": 12417,
   "total_published": 17693,
-  "total_upcoming": 758,
+  "total_upcoming": 803,
   "upcoming_deadline_state": {
-    "due_soon": 56,
-    "future": 508,
-    "past_due": 194
+    "due_soon": 52,
+    "future": 553,
+    "past_due": 198
   }
 }

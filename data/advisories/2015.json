@@ -11,6 +11,9 @@
     "credit": "VUPEN Security [ http://www.vupen.com ]",
     "cve": "CVE-2013-2555",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2013-2555",
+    "cves": [
+      "CVE-2013-2555"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -38,6 +41,7 @@
     "credit": "Brandon Perry",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -65,6 +69,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2014-1581",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-1581",
+    "cves": [
+      "CVE-2014-1581"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -92,6 +99,7 @@
     "credit": "Tom McCredie - tom.mac@hp.com",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -119,6 +127,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-5145",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-5145",
+    "cves": [
+      "CVE-2014-5145"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -146,6 +157,9 @@
     "credit": "3S Labs",
     "cve": "CVE-2014-6374",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-6374",
+    "cves": [
+      "CVE-2014-6374"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -173,6 +187,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-8513",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-8513",
+    "cves": [
+      "CVE-2014-8513"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -200,6 +217,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-8514",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-8514",
+    "cves": [
+      "CVE-2014-8514"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -227,6 +247,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-8511",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-8511",
+    "cves": [
+      "CVE-2014-8511"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -254,6 +277,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2014-8512",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-8512",
+    "cves": [
+      "CVE-2014-8512"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -281,6 +307,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-9188",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-9188",
+    "cves": [
+      "CVE-2014-9188"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -308,6 +337,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-5005",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-5005",
+    "cves": [
+      "CVE-2014-5005"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -335,6 +367,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-0307",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0307",
+    "cves": [
+      "CVE-2015-0307"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -362,6 +397,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2014-5211",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-5211",
+    "cves": [
+      "CVE-2014-5211"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -389,6 +427,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2014-4477",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-4477",
+    "cves": [
+      "CVE-2014-4477"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -416,6 +457,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2014-8840",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-8840",
+    "cves": [
+      "CVE-2014-8840"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -443,6 +487,9 @@
     "credit": "Gaurav Baruah",
     "cve": "CVE-2014-4484",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-4484",
+    "cves": [
+      "CVE-2014-4484"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -470,6 +517,9 @@
     "credit": "Marcin Wiazowski",
     "cve": "CVE-2015-0003",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0003",
+    "cves": [
+      "CVE-2015-0003"
+    ],
     "cvss": 6.2,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -497,6 +547,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2015-0017",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0017",
+    "cves": [
+      "CVE-2015-0017"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -524,6 +577,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0025",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0025",
+    "cves": [
+      "CVE-2015-0025"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -551,6 +607,9 @@
     "credit": "Jason Kratzer",
     "cve": "CVE-2015-0027",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0027",
+    "cves": [
+      "CVE-2015-0027"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -578,6 +637,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2015-0031",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0031",
+    "cves": [
+      "CVE-2015-0031"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -605,6 +667,9 @@
     "credit": "sky",
     "cve": "CVE-2015-0035",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0035",
+    "cves": [
+      "CVE-2015-0035"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -632,6 +697,9 @@
     "credit": "AMol NAik",
     "cve": "CVE-2015-0035",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0035",
+    "cves": [
+      "CVE-2015-0035"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -659,6 +727,9 @@
     "credit": "Pawel Wylecial",
     "cve": "CVE-2015-0036",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0036",
+    "cves": [
+      "CVE-2015-0036"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -686,6 +757,9 @@
     "credit": "sweetchip@GRAYHASH",
     "cve": "CVE-2015-0037",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0037",
+    "cves": [
+      "CVE-2015-0037"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -713,6 +787,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0038",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0038",
+    "cves": [
+      "CVE-2015-0038"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -740,6 +817,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2015-0040",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0040",
+    "cves": [
+      "CVE-2015-0040"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -767,6 +847,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-0041",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0041",
+    "cves": [
+      "CVE-2015-0041"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -794,6 +877,9 @@
     "credit": "Omair",
     "cve": "CVE-2015-0042",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0042",
+    "cves": [
+      "CVE-2015-0042"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -821,6 +907,9 @@
     "credit": "Omair",
     "cve": "CVE-2015-0043",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0043",
+    "cves": [
+      "CVE-2015-0043"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -848,6 +937,9 @@
     "credit": "ca0nguyen",
     "cve": "CVE-2015-0044",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0044",
+    "cves": [
+      "CVE-2015-0044"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -875,6 +967,9 @@
     "credit": "ca0nguyen",
     "cve": "CVE-2015-0045",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0045",
+    "cves": [
+      "CVE-2015-0045"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -902,6 +997,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2015-0046",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0046",
+    "cves": [
+      "CVE-2015-0046"
+    ],
     "cvss": 2.6,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -929,6 +1027,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2015-0053",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0053",
+    "cves": [
+      "CVE-2015-0053"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -956,6 +1057,9 @@
     "credit": "n3phos",
     "cve": "CVE-2015-0058",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0058",
+    "cves": [
+      "CVE-2015-0058"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -983,6 +1087,9 @@
     "credit": "Dmitry Yudin @ret5et",
     "cve": "CVE-2015-1044",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1044",
+    "cves": [
+      "CVE-2015-1044"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1010,6 +1117,9 @@
     "credit": "Omair",
     "cve": "CVE-2014-6354",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-6354",
+    "cves": [
+      "CVE-2014-6354"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1037,6 +1147,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-1495",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1495",
+    "cves": [
+      "CVE-2015-1495"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1064,6 +1177,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-1495",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1495",
+    "cves": [
+      "CVE-2015-1495"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1091,6 +1207,9 @@
     "credit": "kernelsmith - Zero Day Initiative",
     "cve": "CVE-2015-1496",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1496",
+    "cves": [
+      "CVE-2015-1496"
+    ],
     "cvss": 7.2,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1118,6 +1237,9 @@
     "credit": "kernelsmith - Zero Day Initiative",
     "cve": "CVE-2015-1496",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1496",
+    "cves": [
+      "CVE-2015-1496"
+    ],
     "cvss": 7.2,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1145,6 +1267,9 @@
     "credit": "kernelsmith - Zero Day Initiative",
     "cve": "CVE-2015-1496",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1496",
+    "cves": [
+      "CVE-2015-1496"
+    ],
     "cvss": 7.2,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1172,6 +1297,9 @@
     "credit": "Ben Turner",
     "cve": "CVE-2015-1497",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1497",
+    "cves": [
+      "CVE-2015-1497"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1199,6 +1327,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2015-1498",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1498",
+    "cves": [
+      "CVE-2015-1498"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1226,6 +1357,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-9200",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-9200",
+    "cves": [
+      "CVE-2014-9200"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1253,6 +1387,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-1499",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1499",
+    "cves": [
+      "CVE-2015-1499"
+    ],
     "cvss": 8.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1280,6 +1417,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-1500",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1500",
+    "cves": [
+      "CVE-2015-1500"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1307,6 +1447,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-1501",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1501",
+    "cves": [
+      "CVE-2015-1501"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1334,6 +1477,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-1500",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1500",
+    "cves": [
+      "CVE-2015-1500"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1361,6 +1507,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-0314",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0314",
+    "cves": [
+      "CVE-2015-0314"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1388,6 +1537,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-9375",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-9375",
+    "cves": [
+      "CVE-2014-9375"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1415,6 +1567,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-0331",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0331",
+    "cves": [
+      "CVE-2015-0331"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1442,6 +1597,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-1605",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1605",
+    "cves": [
+      "CVE-2015-1605"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1469,6 +1627,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-1605",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1605",
+    "cves": [
+      "CVE-2015-1605"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1496,6 +1657,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2014-6369",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-6369",
+    "cves": [
+      "CVE-2014-6369"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1523,6 +1687,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-2061",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2061",
+    "cves": [
+      "CVE-2015-2061"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1550,6 +1717,7 @@
     "credit": "Alisa Esage",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1577,6 +1745,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2092",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2092",
+    "cves": [
+      "CVE-2015-2092"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1604,6 +1775,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-2093",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2093",
+    "cves": [
+      "CVE-2015-2093"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1631,6 +1805,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2099",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2099",
+    "cves": [
+      "CVE-2015-2099"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1658,6 +1835,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2099",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2099",
+    "cves": [
+      "CVE-2015-2099"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1685,6 +1865,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2100",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2100",
+    "cves": [
+      "CVE-2015-2100"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1712,6 +1895,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2098",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2098",
+    "cves": [
+      "CVE-2015-2098"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1739,6 +1925,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2097",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2097",
+    "cves": [
+      "CVE-2015-2097"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1766,6 +1955,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2098",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2098",
+    "cves": [
+      "CVE-2015-2098"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1793,6 +1985,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2098",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2098",
+    "cves": [
+      "CVE-2015-2098"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1820,6 +2015,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2097",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2097",
+    "cves": [
+      "CVE-2015-2097"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1847,6 +2045,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2099",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2099",
+    "cves": [
+      "CVE-2015-2099"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1874,6 +2075,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2098",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2098",
+    "cves": [
+      "CVE-2015-2098"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1901,6 +2105,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2098",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2098",
+    "cves": [
+      "CVE-2015-2098"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1928,6 +2135,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2098",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2098",
+    "cves": [
+      "CVE-2015-2098"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1955,6 +2165,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2100",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2100",
+    "cves": [
+      "CVE-2015-2100"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1982,6 +2195,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-2097",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2097",
+    "cves": [
+      "CVE-2015-2097"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2009,6 +2225,9 @@
     "credit": "Dave Weinstein of HP's Zero Day Initaitive",
     "cve": "CVE-2015-2096",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2096",
+    "cves": [
+      "CVE-2015-2096"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2036,6 +2255,9 @@
     "credit": "Dave Weinstein of HP's Zero Day Initaitive",
     "cve": "CVE-2015-2095",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2095",
+    "cves": [
+      "CVE-2015-2095"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2063,6 +2285,9 @@
     "credit": "Dave Weinstein of HP's Zero Day Initaitive",
     "cve": "CVE-2015-2094",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2094",
+    "cves": [
+      "CVE-2015-2094"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2090,6 +2315,9 @@
     "credit": "Dave Weinstein of HP's Zero Day Initaitive",
     "cve": "CVE-2015-2094",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2094",
+    "cves": [
+      "CVE-2015-2094"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2117,6 +2345,9 @@
     "credit": "Dave Weinstein of HP's Zero Day Initaitive",
     "cve": "CVE-2015-2094",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2094",
+    "cves": [
+      "CVE-2015-2094"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2144,6 +2375,9 @@
     "credit": "Dave Weinstein of HP's Zero Day Initaitive",
     "cve": "CVE-2015-2094",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2094",
+    "cves": [
+      "CVE-2015-2094"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2171,6 +2405,9 @@
     "credit": "ca0nguyen",
     "cve": "CVE-2015-1626",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1626",
+    "cves": [
+      "CVE-2015-1626"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2198,6 +2435,9 @@
     "credit": "Garage4Hackers",
     "cve": "CVE-2015-0081",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0081",
+    "cves": [
+      "CVE-2015-0081"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2225,6 +2465,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-0056",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0056",
+    "cves": [
+      "CVE-2015-0056"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2252,6 +2495,9 @@
     "credit": "WanderingGlitch of HP's Zero Day Initiative",
     "cve": "CVE-2015-0094",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0094",
+    "cves": [
+      "CVE-2015-0094"
+    ],
     "cvss": 2.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2279,6 +2525,9 @@
     "credit": "WanderingGlitch of HP's Zero Day Initiative",
     "cve": "CVE-2015-0077",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0077",
+    "cves": [
+      "CVE-2015-0077"
+    ],
     "cvss": 2.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2306,6 +2555,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2015-0099",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0099",
+    "cves": [
+      "CVE-2015-0099"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2333,6 +2585,9 @@
     "credit": "ca0nguyen",
     "cve": "CVE-2015-0100",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0100",
+    "cves": [
+      "CVE-2015-0100"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2360,6 +2615,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2015-1622",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1622",
+    "cves": [
+      "CVE-2015-1622"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2387,6 +2645,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-1623",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1623",
+    "cves": [
+      "CVE-2015-1623"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2414,6 +2675,9 @@
     "credit": "Arthur Gerkis",
     "cve": "CVE-2015-1624",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1624",
+    "cves": [
+      "CVE-2015-1624"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2441,6 +2705,9 @@
     "credit": "Garage4Hackers",
     "cve": "CVE-2014-6329",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-6329",
+    "cves": [
+      "CVE-2014-6329"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2468,6 +2735,9 @@
     "credit": "Michael Heerklotz",
     "cve": "CVE-2015-0096",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0096",
+    "cves": [
+      "CVE-2015-0096"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2495,6 +2765,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-0341",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0341",
+    "cves": [
+      "CVE-2015-0341"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2522,6 +2795,9 @@
     "credit": "3S Labs",
     "cve": "CVE-2015-0085",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0085",
+    "cves": [
+      "CVE-2015-0085"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2549,6 +2825,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2015-1230",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1230",
+    "cves": [
+      "CVE-2015-1230"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2576,6 +2855,9 @@
     "credit": "Ariele Caltabiano (kimiya) and Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-0982",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0982",
+    "cves": [
+      "CVE-2015-0982"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2603,6 +2885,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2014-9205",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-9205",
+    "cves": [
+      "CVE-2014-9205"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2630,6 +2915,9 @@
     "credit": "Adam Laurie Aperture Labs",
     "cve": "CVE-2014-7914",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7914",
+    "cves": [
+      "CVE-2014-7914"
+    ],
     "cvss": 4.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2657,6 +2945,9 @@
     "credit": "J\u00fcri Aedla",
     "cve": "CVE-2014-7912",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7912",
+    "cves": [
+      "CVE-2014-7912"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2684,6 +2975,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-7890",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7890",
+    "cves": [
+      "CVE-2014-7890"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2711,6 +3005,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-7891",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7891",
+    "cves": [
+      "CVE-2014-7891"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2738,6 +3035,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-7894",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7894",
+    "cves": [
+      "CVE-2014-7894"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2765,6 +3065,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-7888",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7888",
+    "cves": [
+      "CVE-2014-7888"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2792,6 +3095,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-7892",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7892",
+    "cves": [
+      "CVE-2014-7892"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2819,6 +3125,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-7893",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7893",
+    "cves": [
+      "CVE-2014-7893"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2846,6 +3155,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-7895",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7895",
+    "cves": [
+      "CVE-2014-7895"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2873,6 +3185,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2014-7889",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7889",
+    "cves": [
+      "CVE-2014-7889"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2900,6 +3215,9 @@
     "credit": "Omair",
     "cve": "CVE-2015-0043",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0043",
+    "cves": [
+      "CVE-2015-0043"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2927,6 +3245,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2015-0446",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0446",
+    "cves": [
+      "CVE-2015-0446"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2954,6 +3275,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2015-0445",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0445",
+    "cves": [
+      "CVE-2015-0445"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2981,6 +3305,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2015-0444",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0444",
+    "cves": [
+      "CVE-2015-0444"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3008,6 +3335,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2015-0443",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0443",
+    "cves": [
+      "CVE-2015-0443"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3035,6 +3365,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2015-2284",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2284",
+    "cves": [
+      "CVE-2015-2284"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3062,6 +3395,9 @@
     "credit": "Mariusz Mlynski",
     "cve": "CVE-2015-0818",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0818",
+    "cves": [
+      "CVE-2015-0818"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3089,6 +3425,9 @@
     "credit": "i1xu1a",
     "cve": "CVE-2015-0817",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0817",
+    "cves": [
+      "CVE-2015-0817"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3116,6 +3455,9 @@
     "credit": "Mariusz Mlynski",
     "cve": "CVE-2015-0816",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0816",
+    "cves": [
+      "CVE-2015-0816"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3143,6 +3485,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-0666",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0666",
+    "cves": [
+      "CVE-2015-0666"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3170,6 +3515,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3197,6 +3543,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-6036",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-6036",
+    "cves": [
+      "CVE-2014-6036"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3224,6 +3573,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3251,6 +3601,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-2846",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2846",
+    "cves": [
+      "CVE-2015-2846"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3278,6 +3631,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0134",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0134",
+    "cves": [
+      "CVE-2015-0134"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3305,6 +3661,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0117",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0117",
+    "cves": [
+      "CVE-2015-0117"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3332,6 +3691,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-0119",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0119",
+    "cves": [
+      "CVE-2015-0119"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3359,6 +3721,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-0120",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0120",
+    "cves": [
+      "CVE-2015-0120"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3386,6 +3751,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-1000",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1000",
+    "cves": [
+      "CVE-2015-1000"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3413,6 +3781,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2015-1140",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1140",
+    "cves": [
+      "CVE-2015-1140"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3440,6 +3811,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2015-1101",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1101",
+    "cves": [
+      "CVE-2015-1101"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3467,6 +3841,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2015-1069",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1069",
+    "cves": [
+      "CVE-2015-1069"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3494,6 +3871,9 @@
     "credit": "Omair",
     "cve": "CVE-2015-1668",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1668",
+    "cves": [
+      "CVE-2015-1668"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3521,6 +3901,9 @@
     "credit": "Omair",
     "cve": "CVE-2015-1668",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1668",
+    "cves": [
+      "CVE-2015-1668"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3548,6 +3931,9 @@
     "credit": "Arthur Gerkis",
     "cve": "CVE-2015-1660",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1660",
+    "cves": [
+      "CVE-2015-1660"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3575,6 +3961,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-1661",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1661",
+    "cves": [
+      "CVE-2015-1661"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3602,6 +3991,9 @@
     "credit": "AMol NAik & Garage4Hackers",
     "cve": "CVE-2015-1665",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1665",
+    "cves": [
+      "CVE-2015-1665"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3629,6 +4021,9 @@
     "credit": "b0nd@garage4hackers@",
     "cve": "CVE-2015-1666",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1666",
+    "cves": [
+      "CVE-2015-1666"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3656,6 +4051,9 @@
     "credit": "ca0nguyen",
     "cve": "CVE-2015-1667",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1667",
+    "cves": [
+      "CVE-2015-1667"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3683,6 +4081,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-1652",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1652",
+    "cves": [
+      "CVE-2015-1652"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3710,6 +4111,9 @@
     "credit": "3S Labs",
     "cve": "CVE-2015-1650",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1650",
+    "cves": [
+      "CVE-2015-1650"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3737,6 +4141,9 @@
     "credit": "s3tm3m",
     "cve": "CVE-2015-0347",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0347",
+    "cves": [
+      "CVE-2015-0347"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3764,6 +4171,9 @@
     "credit": "Nicolas Joly",
     "cve": "CVE-2015-0349",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0349",
+    "cves": [
+      "CVE-2015-0349"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3791,6 +4201,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-0135",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0135",
+    "cves": [
+      "CVE-2015-0135"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3818,6 +4231,9 @@
     "credit": "Jason Kratzer",
     "cve": "CVE-2015-1659",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1659",
+    "cves": [
+      "CVE-2015-1659"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3845,6 +4261,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2015-1234",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1234",
+    "cves": [
+      "CVE-2015-1234"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3872,6 +4291,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-5445",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-5445",
+    "cves": [
+      "CVE-2014-5445"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3899,6 +4321,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-7868",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7868",
+    "cves": [
+      "CVE-2014-7868"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3926,6 +4351,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-7868",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7868",
+    "cves": [
+      "CVE-2014-7868"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3953,6 +4381,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-7868",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7868",
+    "cves": [
+      "CVE-2014-7868"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3980,6 +4411,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-6035",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-6035",
+    "cves": [
+      "CVE-2014-6035"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4007,6 +4441,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-6034",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-6034",
+    "cves": [
+      "CVE-2014-6034"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4034,6 +4471,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-7866",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7866",
+    "cves": [
+      "CVE-2014-7866"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4061,6 +4501,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-7866",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7866",
+    "cves": [
+      "CVE-2014-7866"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4088,6 +4531,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-0495",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0495",
+    "cves": [
+      "CVE-2015-0495"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4115,6 +4561,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0780",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0780",
+    "cves": [
+      "CVE-2015-0780"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4142,6 +4591,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0782",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0782",
+    "cves": [
+      "CVE-2015-0782"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4169,6 +4621,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0784",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0784",
+    "cves": [
+      "CVE-2015-0784"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4196,6 +4651,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0783",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0783",
+    "cves": [
+      "CVE-2015-0783"
+    ],
     "cvss": 3.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4223,6 +4681,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0781",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0781",
+    "cves": [
+      "CVE-2015-0781"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4250,6 +4711,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0785",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0785",
+    "cves": [
+      "CVE-2015-0785"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4277,6 +4741,9 @@
     "credit": "sztivi",
     "cve": "CVE-2015-0786",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0786",
+    "cves": [
+      "CVE-2015-0786"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4304,6 +4771,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-2117",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2117",
+    "cves": [
+      "CVE-2015-2117"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4331,6 +4801,9 @@
     "credit": "Ricky \"HeadlessZeke\" Lawshae",
     "cve": "CVE-2014-8361",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-8361",
+    "cves": [
+      "CVE-2014-8361"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4358,6 +4831,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-3435",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3435",
+    "cves": [
+      "CVE-2015-3435"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4385,6 +4861,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-3435",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3435",
+    "cves": [
+      "CVE-2015-3435"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4412,6 +4891,7 @@
     "credit": "MWR Labs",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4439,6 +4919,7 @@
     "credit": "MWR Labs",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4466,6 +4947,7 @@
     "credit": "MWR Labs",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4493,6 +4975,9 @@
     "credit": "Spencer McIntyre",
     "cve": "CVE-2015-3446",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3446",
+    "cves": [
+      "CVE-2015-3446"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4520,6 +5005,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-7863",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-7863",
+    "cves": [
+      "CVE-2014-7863"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4547,6 +5035,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-5006",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-5006",
+    "cves": [
+      "CVE-2014-5006"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4574,6 +5065,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4601,6 +5093,9 @@
     "credit": "Vitaliy Toropov",
     "cve": "CVE-2015-1140",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1140",
+    "cves": [
+      "CVE-2015-1140"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4628,6 +5123,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4655,6 +5151,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4682,6 +5179,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4709,6 +5207,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4736,6 +5235,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4763,6 +5263,9 @@
     "credit": "Brian Gorenc of HP's Zero Day Initiative",
     "cve": "CVE-2015-0538",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0538",
+    "cves": [
+      "CVE-2015-0538"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4790,6 +5293,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-0538",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0538",
+    "cves": [
+      "CVE-2015-0538"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4817,6 +5323,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2015-0538",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0538",
+    "cves": [
+      "CVE-2015-0538"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4844,6 +5353,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2015-0538",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0538",
+    "cves": [
+      "CVE-2015-0538"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4871,6 +5383,9 @@
     "credit": "Brian Gorenc of HP's Zero Day Initiative",
     "cve": "CVE-2015-0538",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0538",
+    "cves": [
+      "CVE-2015-0538"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4898,6 +5413,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4925,6 +5441,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4952,6 +5469,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4979,6 +5497,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5006,6 +5525,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5033,6 +5553,9 @@
     "credit": "sweetchip@GRAYHASH",
     "cve": "CVE-2015-1714",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1714",
+    "cves": [
+      "CVE-2015-1714"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5060,6 +5583,9 @@
     "credit": "3S Labs",
     "cve": "CVE-2015-1682",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1682",
+    "cves": [
+      "CVE-2015-1682"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5087,6 +5613,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2015-1684",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1684",
+    "cves": [
+      "CVE-2015-1684"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5114,6 +5643,9 @@
     "credit": "Zheng Huang of Baidu Scloud XTeam",
     "cve": "CVE-2015-1706",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1706",
+    "cves": [
+      "CVE-2015-1706"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5141,6 +5673,9 @@
     "credit": "WanderingGlitch - HP Zero Day Initiative",
     "cve": "CVE-2015-1677",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1677",
+    "cves": [
+      "CVE-2015-1677"
+    ],
     "cvss": 4.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5168,6 +5703,9 @@
     "credit": "WanderingGlitch - HP Zero Day Initiative",
     "cve": "CVE-2015-1678",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1678",
+    "cves": [
+      "CVE-2015-1678"
+    ],
     "cvss": 4.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5195,6 +5733,9 @@
     "credit": "WanderingGlitch - HP Zero Day Initiative",
     "cve": "CVE-2015-1679",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1679",
+    "cves": [
+      "CVE-2015-1679"
+    ],
     "cvss": 4.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5222,6 +5763,9 @@
     "credit": "WanderingGlitch - HP Zero Day Initiative",
     "cve": "CVE-2015-1680",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1680",
+    "cves": [
+      "CVE-2015-1680"
+    ],
     "cvss": 4.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5249,6 +5793,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2015-1674",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1674",
+    "cves": [
+      "CVE-2015-1674"
+    ],
     "cvss": 4.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5276,6 +5823,9 @@
     "credit": "WanderingGlitch - HP Zero Day Initiative",
     "cve": "CVE-2015-1676",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1676",
+    "cves": [
+      "CVE-2015-1676"
+    ],
     "cvss": 4.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5303,6 +5853,9 @@
     "credit": "Michael Heerklotz",
     "cve": "CVE-2015-1681",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1681",
+    "cves": [
+      "CVE-2015-1681"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5330,6 +5883,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2015-2121",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2121",
+    "cves": [
+      "CVE-2015-2121"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5357,6 +5913,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-1902",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1902",
+    "cves": [
+      "CVE-2015-1902"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5384,6 +5943,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-1903",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1903",
+    "cves": [
+      "CVE-2015-1903"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5411,6 +5973,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3071",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3071",
+    "cves": [
+      "CVE-2015-3071"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5438,6 +6003,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3072",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3072",
+    "cves": [
+      "CVE-2015-3072"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5465,6 +6033,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3073",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3073",
+    "cves": [
+      "CVE-2015-3073"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5492,6 +6063,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2015-3074",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3074",
+    "cves": [
+      "CVE-2015-3074"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5519,6 +6093,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3065",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3065",
+    "cves": [
+      "CVE-2015-3065"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5546,6 +6123,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3066",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3066",
+    "cves": [
+      "CVE-2015-3066"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5573,6 +6153,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3067",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3067",
+    "cves": [
+      "CVE-2015-3067"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5600,6 +6183,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3068",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3068",
+    "cves": [
+      "CVE-2015-3068"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5627,6 +6213,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-3063",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3063",
+    "cves": [
+      "CVE-2015-3063"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5654,6 +6243,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-3064",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3064",
+    "cves": [
+      "CVE-2015-3064"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5681,6 +6273,9 @@
     "credit": "Dave Weinstein - HP Zero Day Initiative",
     "cve": "CVE-2015-3069",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3069",
+    "cves": [
+      "CVE-2015-3069"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5708,6 +6303,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-3061",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3061",
+    "cves": [
+      "CVE-2015-3061"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5735,6 +6333,9 @@
     "credit": "Simon Zuckerbraun - HP Zero Day Initiative",
     "cve": "CVE-2015-3062",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3062",
+    "cves": [
+      "CVE-2015-3062"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5762,6 +6363,9 @@
     "credit": "Simon Zuckerbraun - HP Zero Day Initiative",
     "cve": "CVE-2015-3060",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3060",
+    "cves": [
+      "CVE-2015-3060"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5789,6 +6393,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-3056",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3056",
+    "cves": [
+      "CVE-2015-3056"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5816,6 +6423,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3057",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3057",
+    "cves": [
+      "CVE-2015-3057"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5843,6 +6453,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3058",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3058",
+    "cves": [
+      "CVE-2015-3058"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5870,6 +6483,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-3059",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3059",
+    "cves": [
+      "CVE-2015-3059"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5897,6 +6513,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3055",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3055",
+    "cves": [
+      "CVE-2015-3055"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5924,6 +6543,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-3054",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3054",
+    "cves": [
+      "CVE-2015-3054"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5951,6 +6573,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-3053",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3053",
+    "cves": [
+      "CVE-2015-3053"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5978,6 +6603,9 @@
     "credit": "Nicolas Joly",
     "cve": "CVE-2015-3085",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3085",
+    "cves": [
+      "CVE-2015-3085"
+    ],
     "cvss": 4.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6005,6 +6633,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6032,6 +6661,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6059,6 +6689,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6086,6 +6717,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2014-6037",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-6037",
+    "cves": [
+      "CVE-2014-6037"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6113,6 +6747,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6140,6 +6775,9 @@
     "credit": "Zheng Huang of Baidu Scloud XTeam",
     "cve": "CVE-2015-1709",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1709",
+    "cves": [
+      "CVE-2015-1709"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6167,6 +6805,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-1717",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1717",
+    "cves": [
+      "CVE-2015-1717"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6194,6 +6835,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6221,6 +6863,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6248,6 +6891,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6275,6 +6919,9 @@
     "credit": "s3tm3m",
     "cve": "CVE-2015-0092",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0092",
+    "cves": [
+      "CVE-2015-0092"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6302,6 +6949,9 @@
     "credit": "Joe Vennix of Rapid7 Inc.",
     "cve": "CVE-2015-1155",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1155",
+    "cves": [
+      "CVE-2015-1155"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6329,6 +6979,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6356,6 +7007,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6383,6 +7035,9 @@
     "credit": "kernelsmith - HP Zero Day Initiative",
     "cve": "CVE-2015-3990",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3990",
+    "cves": [
+      "CVE-2015-3990"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6410,6 +7065,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6437,6 +7093,9 @@
     "credit": "Elvis Collado - HP DVLabs",
     "cve": "CVE-2015-4016",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4016",
+    "cves": [
+      "CVE-2015-4016"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6464,6 +7123,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6491,6 +7151,7 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6518,6 +7179,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2015-1251",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1251",
+    "cves": [
+      "CVE-2015-1251"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6545,6 +7209,9 @@
     "credit": "bart",
     "cve": "CVE-2015-4031",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4031",
+    "cves": [
+      "CVE-2015-4031"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6572,6 +7239,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-4032",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4032",
+    "cves": [
+      "CVE-2015-4032"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6599,6 +7269,9 @@
     "credit": "3S Labs",
     "cve": "CVE-2015-2120",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2120",
+    "cves": [
+      "CVE-2015-2120"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6626,6 +7299,9 @@
     "credit": "sztivi",
     "cve": "CVE-2015-4067",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4067",
+    "cves": [
+      "CVE-2015-4067"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6653,6 +7329,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-4068",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4068",
+    "cves": [
+      "CVE-2015-4068"
+    ],
     "cvss": 9.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6680,6 +7359,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-4068",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4068",
+    "cves": [
+      "CVE-2015-4068"
+    ],
     "cvss": 9.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6707,6 +7389,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-4069",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4069",
+    "cves": [
+      "CVE-2015-4069"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6734,6 +7419,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-4069",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4069",
+    "cves": [
+      "CVE-2015-4069"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6761,6 +7449,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-4059",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4059",
+    "cves": [
+      "CVE-2015-4059"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6788,6 +7479,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-4060",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4060",
+    "cves": [
+      "CVE-2015-4060"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6815,6 +7509,9 @@
     "credit": "Zheng Huang of Baidu Scloud XTeam",
     "cve": "CVE-2015-1735",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1735",
+    "cves": [
+      "CVE-2015-1735"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6842,6 +7539,7 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6869,6 +7567,9 @@
     "credit": "Thomas Vanhoutte",
     "cve": "CVE-2015-1739",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1739",
+    "cves": [
+      "CVE-2015-1739"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6896,6 +7597,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2015-1747",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1747",
+    "cves": [
+      "CVE-2015-1747"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6923,6 +7627,9 @@
     "credit": "lokihardt@ASRT",
     "cve": "CVE-2015-1748",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1748",
+    "cves": [
+      "CVE-2015-1748"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6950,6 +7657,9 @@
     "credit": "Yuki Chen of Qihoo 360",
     "cve": "CVE-2015-1745",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1745",
+    "cves": [
+      "CVE-2015-1745"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6977,6 +7687,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-1736",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1736",
+    "cves": [
+      "CVE-2015-1736"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7004,6 +7717,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-1755",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1755",
+    "cves": [
+      "CVE-2015-1755"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7031,6 +7747,9 @@
     "credit": "AMol NAik",
     "cve": "CVE-2015-1622",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1622",
+    "cves": [
+      "CVE-2015-1622"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7058,6 +7777,9 @@
     "credit": "Team MBSD",
     "cve": "CVE-2015-4034",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4034",
+    "cves": [
+      "CVE-2015-4034"
+    ],
     "cvss": 7.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7085,6 +7807,9 @@
     "credit": "Rob Miller and Jon Butler, MWR Labs (@mwrlabs)",
     "cve": "CVE-2015-4033",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4033",
+    "cves": [
+      "CVE-2015-4033"
+    ],
     "cvss": 3.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7112,6 +7837,7 @@
     "credit": "lokihardt@ASRT",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7139,6 +7865,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-4647",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4647",
+    "cves": [
+      "CVE-2015-4647"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7166,6 +7895,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-4647",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4647",
+    "cves": [
+      "CVE-2015-4647"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7193,6 +7925,9 @@
     "credit": "kernelsmith - HP Zero Day Initiative",
     "cve": "CVE-2015-4648",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4648",
+    "cves": [
+      "CVE-2015-4648"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7220,6 +7955,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7247,6 +7983,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-1929",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1929",
+    "cves": [
+      "CVE-2015-1929"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7274,6 +8013,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-1923",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1923",
+    "cves": [
+      "CVE-2015-1923"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7301,6 +8043,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-1930",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1930",
+    "cves": [
+      "CVE-2015-1930"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7328,6 +8073,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-1925",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1925",
+    "cves": [
+      "CVE-2015-1925"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7355,6 +8103,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-1924",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1924",
+    "cves": [
+      "CVE-2015-1924"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7382,6 +8133,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-1941",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1941",
+    "cves": [
+      "CVE-2015-1941"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7409,6 +8163,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-1942",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1942",
+    "cves": [
+      "CVE-2015-1942"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7436,6 +8193,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-1948",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1948",
+    "cves": [
+      "CVE-2015-1948"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7463,6 +8223,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-1949",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1949",
+    "cves": [
+      "CVE-2015-1949"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7490,6 +8253,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-1938",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1938",
+    "cves": [
+      "CVE-2015-1938"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7517,6 +8283,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-1953",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1953",
+    "cves": [
+      "CVE-2015-1953"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7544,6 +8313,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-1986",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1986",
+    "cves": [
+      "CVE-2015-1986"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7571,6 +8343,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-5371",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5371",
+    "cves": [
+      "CVE-2015-5371"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7598,6 +8373,9 @@
     "credit": "WanderingGlitch of HP's Zero Day Initiative",
     "cve": "CVE-2015-3665",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3665",
+    "cves": [
+      "CVE-2015-3665"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7625,6 +8403,9 @@
     "credit": "G. Geshev",
     "cve": "CVE-2015-3661",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3661",
+    "cves": [
+      "CVE-2015-3661"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7652,6 +8433,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-3664",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3664",
+    "cves": [
+      "CVE-2015-3664"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7679,6 +8463,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-3663",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3663",
+    "cves": [
+      "CVE-2015-3663"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7706,6 +8493,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-3662",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3662",
+    "cves": [
+      "CVE-2015-3662"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7733,6 +8523,9 @@
     "credit": "Peter Rutenbar",
     "cve": "CVE-2015-3727",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3727",
+    "cves": [
+      "CVE-2015-3727"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7760,6 +8553,9 @@
     "credit": "WanderingGlitch of HP's Zero Day Initiative",
     "cve": "CVE-2015-3724",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3724",
+    "cves": [
+      "CVE-2015-3724"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7787,6 +8583,9 @@
     "credit": "Peter Rutenbar",
     "cve": "CVE-2015-3690",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3690",
+    "cves": [
+      "CVE-2015-3690"
+    ],
     "cvss": 4.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7814,6 +8613,9 @@
     "credit": "Pawel Wylecial",
     "cve": "CVE-2015-3680",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3680",
+    "cves": [
+      "CVE-2015-3680"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7841,6 +8643,9 @@
     "credit": "chaithanya (SegFault)",
     "cve": "CVE-2015-3723",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3723",
+    "cves": [
+      "CVE-2015-3723"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7868,6 +8673,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-3677",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3677",
+    "cves": [
+      "CVE-2015-3677"
+    ],
     "cvss": 4.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7895,6 +8703,9 @@
     "credit": "Pawel Wylecial",
     "cve": "CVE-2015-3679",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3679",
+    "cves": [
+      "CVE-2015-3679"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7922,6 +8733,9 @@
     "credit": "Peter Rutenbar",
     "cve": "CVE-2015-3711",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3711",
+    "cves": [
+      "CVE-2015-3711"
+    ],
     "cvss": 4.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7949,6 +8763,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-3666",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3666",
+    "cves": [
+      "CVE-2015-3666"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7976,6 +8793,9 @@
     "credit": "Peter Rutenbar",
     "cve": "CVE-2015-3717",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3717",
+    "cves": [
+      "CVE-2015-3717"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8003,6 +8823,9 @@
     "credit": "Peter Rutenbar",
     "cve": "CVE-2015-3659",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3659",
+    "cves": [
+      "CVE-2015-3659"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8030,6 +8853,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-3669",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3669",
+    "cves": [
+      "CVE-2015-3669"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8057,6 +8883,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-3039",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3039",
+    "cves": [
+      "CVE-2015-3039"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8084,6 +8913,9 @@
     "credit": "David Kraftsow (dontsave)",
     "cve": "CVE-2015-3125",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3125",
+    "cves": [
+      "CVE-2015-3125"
+    ],
     "cvss": 5.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8111,6 +8943,9 @@
     "credit": "Yuki Chen of Qihoo 360",
     "cve": "CVE-2015-1743",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1743",
+    "cves": [
+      "CVE-2015-1743"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8138,6 +8973,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-5473",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5473",
+    "cves": [
+      "CVE-2015-5473"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8165,6 +9003,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-5473",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5473",
+    "cves": [
+      "CVE-2015-5473"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8192,6 +9033,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-5473",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5473",
+    "cves": [
+      "CVE-2015-5473"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8219,6 +9063,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-5473",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5473",
+    "cves": [
+      "CVE-2015-5473"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8246,6 +9093,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-5473",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5473",
+    "cves": [
+      "CVE-2015-5473"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8273,6 +9123,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-5473",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5473",
+    "cves": [
+      "CVE-2015-5473"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8300,6 +9153,9 @@
     "credit": "k33nteam",
     "cve": "CVE-2015-5108",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5108",
+    "cves": [
+      "CVE-2015-5108"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8327,6 +9183,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-5100",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5100",
+    "cves": [
+      "CVE-2015-5100"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8354,6 +9213,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-5101",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5101",
+    "cves": [
+      "CVE-2015-5101"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8381,6 +9243,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-5103",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5103",
+    "cves": [
+      "CVE-2015-5103"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8408,6 +9273,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-5104",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5104",
+    "cves": [
+      "CVE-2015-5104"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8435,6 +9303,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-5102",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5102",
+    "cves": [
+      "CVE-2015-5102"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8462,6 +9333,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-5111",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5111",
+    "cves": [
+      "CVE-2015-5111"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8489,6 +9363,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-4452",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4452",
+    "cves": [
+      "CVE-2015-4452"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8516,6 +9393,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman - HP Zero Day Initiative",
     "cve": "CVE-2015-5085",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5085",
+    "cves": [
+      "CVE-2015-5085"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8543,6 +9423,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman - HP Zero Day Initiative",
     "cve": "CVE-2015-5086",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5086",
+    "cves": [
+      "CVE-2015-5086"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8570,6 +9453,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-5115",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5115",
+    "cves": [
+      "CVE-2015-5115"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8597,6 +9483,9 @@
     "credit": "Matt Molinyawe - HP Zero Day Initiative",
     "cve": "CVE-2015-4445",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4445",
+    "cves": [
+      "CVE-2015-4445"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8624,6 +9513,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman - HP Zero Day Initiative",
     "cve": "CVE-2015-5090",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5090",
+    "cves": [
+      "CVE-2015-5090"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8651,6 +9543,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman - HP Zero Day Initiative",
     "cve": "CVE-2015-5091",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5091",
+    "cves": [
+      "CVE-2015-5091"
+    ],
     "cvss": 6.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8678,6 +9573,9 @@
     "credit": "kernelsmith - HP Zero Day Initiative",
     "cve": "CVE-2015-4435",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4435",
+    "cves": [
+      "CVE-2015-4435"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8705,6 +9603,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-4438",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4438",
+    "cves": [
+      "CVE-2015-4438"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8732,6 +9633,9 @@
     "credit": "kernelsmith - HP Zero Day Initiative",
     "cve": "CVE-2015-4441",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4441",
+    "cves": [
+      "CVE-2015-4441"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8759,6 +9663,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-4447",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4447",
+    "cves": [
+      "CVE-2015-4447"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8786,6 +9693,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-5093",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5093",
+    "cves": [
+      "CVE-2015-5093"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8813,6 +9723,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-5094",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5094",
+    "cves": [
+      "CVE-2015-5094"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8840,6 +9753,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-5095",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5095",
+    "cves": [
+      "CVE-2015-5095"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8867,6 +9783,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-5113",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5113",
+    "cves": [
+      "CVE-2015-5113"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8894,6 +9813,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-5114",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5114",
+    "cves": [
+      "CVE-2015-5114"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8921,6 +9843,9 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": "CVE-2015-2368",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2368",
+    "cves": [
+      "CVE-2015-2368"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8948,6 +9873,9 @@
     "credit": "3S Labs",
     "cve": "CVE-2015-2376",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2376",
+    "cves": [
+      "CVE-2015-2376"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8975,6 +9903,9 @@
     "credit": "3S Labs",
     "cve": "CVE-2015-2377",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2377",
+    "cves": [
+      "CVE-2015-2377"
+    ],
     "cvss": 5.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9002,6 +9933,9 @@
     "credit": "3S Labs",
     "cve": "CVE-2015-2375",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2375",
+    "cves": [
+      "CVE-2015-2375"
+    ],
     "cvss": 6.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9029,6 +9963,9 @@
     "credit": "ca0nguyen",
     "cve": "CVE-2015-2403",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2403",
+    "cves": [
+      "CVE-2015-2403"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9056,6 +9993,9 @@
     "credit": "A3F2160DCA1BDE70DA1D99ED267D5DC1EC336192",
     "cve": "CVE-2015-2397",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2397",
+    "cves": [
+      "CVE-2015-2397"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9083,6 +10023,9 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": "CVE-2015-2412",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2412",
+    "cves": [
+      "CVE-2015-2412"
+    ],
     "cvss": 4.7,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9110,6 +10053,9 @@
     "credit": "4cbad7dc77d1a1af7d66b5ded6cd92a5",
     "cve": "CVE-2015-2404",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2404",
+    "cves": [
+      "CVE-2015-2404"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9137,6 +10083,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-2406",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2406",
+    "cves": [
+      "CVE-2015-2406"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9164,6 +10113,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-1767",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1767",
+    "cves": [
+      "CVE-2015-1767"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9191,6 +10143,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-2388",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2388",
+    "cves": [
+      "CVE-2015-2388"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9218,6 +10173,9 @@
     "credit": "Zheng Huang of Baidu Scloud XTeam",
     "cve": "CVE-2015-1767",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1767",
+    "cves": [
+      "CVE-2015-1767"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9245,6 +10203,9 @@
     "credit": "AA32AF9897C15779037CD4FC1C1C13D7",
     "cve": "CVE-2015-2397",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2397",
+    "cves": [
+      "CVE-2015-2397"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9272,6 +10233,9 @@
     "credit": "Zheng Huang of Baidu Scloud XTeam",
     "cve": "CVE-2015-1767",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1767",
+    "cves": [
+      "CVE-2015-1767"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9299,6 +10263,9 @@
     "credit": "Mariusz Mlynski",
     "cve": "CVE-2015-2371",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2371",
+    "cves": [
+      "CVE-2015-2371"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9326,6 +10293,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-0795",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0795",
+    "cves": [
+      "CVE-2015-0795"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9353,6 +10323,9 @@
     "credit": "sky",
     "cve": "CVE-2015-2383",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2383",
+    "cves": [
+      "CVE-2015-2383"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9380,6 +10353,9 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": "CVE-2015-2402",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2402",
+    "cves": [
+      "CVE-2015-2402"
+    ],
     "cvss": 4.6,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9407,6 +10383,9 @@
     "credit": "Elvis Collado of HP DVLabs",
     "cve": "CVE-2015-5536",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5536",
+    "cves": [
+      "CVE-2015-5536"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9434,6 +10413,9 @@
     "credit": "Elvis Collado of HP DVLabs",
     "cve": "CVE-2015-5536",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5536",
+    "cves": [
+      "CVE-2015-5536"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9461,6 +10443,9 @@
     "credit": "Elvis Collado of HP DVLabs",
     "cve": "CVE-2015-5536",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5536",
+    "cves": [
+      "CVE-2015-5536"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9488,6 +10473,9 @@
     "credit": "Elvis Collado of HP DVLabs",
     "cve": "CVE-2015-5536",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5536",
+    "cves": [
+      "CVE-2015-5536"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9515,6 +10503,9 @@
     "credit": "Elvis Collado of HP DVLabs",
     "cve": "CVE-2015-5536",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5536",
+    "cves": [
+      "CVE-2015-5536"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9542,6 +10533,9 @@
     "credit": "Elvis Collado of HP DVLabs",
     "cve": "CVE-2015-5536",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5536",
+    "cves": [
+      "CVE-2015-5536"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9569,6 +10563,9 @@
     "credit": "Elvis Collado of HP DVLabs",
     "cve": "CVE-2015-5536",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5536",
+    "cves": [
+      "CVE-2015-5536"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9596,6 +10593,9 @@
     "credit": "Elvis Collado of HP DVLabs",
     "cve": "CVE-2015-5536",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5536",
+    "cves": [
+      "CVE-2015-5536"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9623,6 +10623,9 @@
     "credit": "Elvis Collado of HP DVLabs",
     "cve": "CVE-2015-5536",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5536",
+    "cves": [
+      "CVE-2015-5536"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9650,6 +10653,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-2606",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2606",
+    "cves": [
+      "CVE-2015-2606"
+    ],
     "cvss": 6.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9677,6 +10683,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-2605",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2605",
+    "cves": [
+      "CVE-2015-2605"
+    ],
     "cvss": 6.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9704,6 +10713,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-2604",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2604",
+    "cves": [
+      "CVE-2015-2604"
+    ],
     "cvss": 6.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9731,6 +10743,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-2602",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2602",
+    "cves": [
+      "CVE-2015-2602"
+    ],
     "cvss": 6.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9758,6 +10773,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-2603",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2603",
+    "cves": [
+      "CVE-2015-2603"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9785,6 +10803,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-4745",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4745",
+    "cves": [
+      "CVE-2015-4745"
+    ],
     "cvss": 6.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9812,6 +10833,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-5474",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5474",
+    "cves": [
+      "CVE-2015-5474"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9839,6 +10863,7 @@
     "credit": "Nicolas Joly",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9866,6 +10891,7 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9893,6 +10919,7 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9920,6 +10947,7 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9947,6 +10975,9 @@
     "credit": "Juan Vazquez, Rapid7, Inc.",
     "cve": "CVE-2015-7860",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7860",
+    "cves": [
+      "CVE-2015-7860"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -9974,6 +11005,9 @@
     "credit": "Matt Molinyawe - HP Zero Day Initiative",
     "cve": "CVE-2015-7861",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7861",
+    "cves": [
+      "CVE-2015-7861"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10001,6 +11035,9 @@
     "credit": "cpnrodzc7",
     "cve": "CVE-2015-3253",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3253",
+    "cves": [
+      "CVE-2015-3253"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10028,6 +11065,9 @@
     "credit": "Team_LPJ@BoB",
     "cve": "CVE-2015-5685",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5685",
+    "cves": [
+      "CVE-2015-5685"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10055,6 +11095,9 @@
     "credit": "Team_LPJ@BoB",
     "cve": "CVE-2015-5685",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5685",
+    "cves": [
+      "CVE-2015-5685"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10082,6 +11125,9 @@
     "credit": "Nicolas Joly",
     "cve": "CVE-2015-5110",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5110",
+    "cves": [
+      "CVE-2015-5110"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10109,6 +11155,9 @@
     "credit": "Nicolas Joly",
     "cve": "CVE-2015-5109",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5109",
+    "cves": [
+      "CVE-2015-5109"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10136,6 +11185,9 @@
     "credit": "Nicolas Joly",
     "cve": "CVE-2015-5106",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5106",
+    "cves": [
+      "CVE-2015-5106"
+    ],
     "cvss": 6.6,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10163,6 +11215,9 @@
     "credit": "Nicolas Joly",
     "cve": "CVE-2015-5107",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5107",
+    "cves": [
+      "CVE-2015-5107"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10190,6 +11245,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-4935",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4935",
+    "cves": [
+      "CVE-2015-4935"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10217,6 +11275,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-4932",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4932",
+    "cves": [
+      "CVE-2015-4932"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10244,6 +11305,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-4933",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4933",
+    "cves": [
+      "CVE-2015-4933"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10271,6 +11335,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-4931",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4931",
+    "cves": [
+      "CVE-2015-4931"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10298,6 +11365,9 @@
     "credit": "Lola Montez",
     "cve": "CVE-2015-4934",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4934",
+    "cves": [
+      "CVE-2015-4934"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10325,6 +11395,9 @@
     "credit": "Thomas Vanhoutte",
     "cve": "CVE-2015-1743",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1743",
+    "cves": [
+      "CVE-2015-1743"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10352,6 +11425,9 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": "CVE-2015-2430",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2430",
+    "cves": [
+      "CVE-2015-2430"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10379,6 +11455,9 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": "CVE-2015-2429",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2429",
+    "cves": [
+      "CVE-2015-2429"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10406,6 +11485,9 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": "CVE-2015-2429",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2429",
+    "cves": [
+      "CVE-2015-2429"
+    ],
     "cvss": 4.7,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10433,6 +11515,9 @@
     "credit": "Ucha Gobejishvili",
     "cve": "CVE-2015-2440",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2440",
+    "cves": [
+      "CVE-2015-2440"
+    ],
     "cvss": 5.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10460,6 +11545,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-2443",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2443",
+    "cves": [
+      "CVE-2015-2443"
+    ],
     "cvss": 5.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10487,6 +11575,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-2448",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2448",
+    "cves": [
+      "CVE-2015-2448"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10514,6 +11605,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-2450",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2450",
+    "cves": [
+      "CVE-2015-2450"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10541,6 +11635,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-2451",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2451",
+    "cves": [
+      "CVE-2015-2451"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10568,6 +11665,9 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": "CVE-2015-2454",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2454",
+    "cves": [
+      "CVE-2015-2454"
+    ],
     "cvss": 4.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10595,6 +11695,9 @@
     "credit": "KeenTeam's Jihui Lu and Peter Hlavaty",
     "cve": "CVE-2015-2435",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2435",
+    "cves": [
+      "CVE-2015-2435"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10622,6 +11725,9 @@
     "credit": "KeenTeam's Jihui Lu and Peter Hlavaty",
     "cve": "CVE-2015-2455",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2455",
+    "cves": [
+      "CVE-2015-2455"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10649,6 +11755,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-2452",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2452",
+    "cves": [
+      "CVE-2015-2452"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10676,6 +11785,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-3799",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-3799",
+    "cves": [
+      "CVE-2015-3799"
+    ],
     "cvss": 7.2,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10703,6 +11815,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-1000",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1000",
+    "cves": [
+      "CVE-2015-1000"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10730,6 +11845,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-0986",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-0986",
+    "cves": [
+      "CVE-2015-0986"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10757,6 +11875,7 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10784,6 +11903,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10811,6 +11931,7 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10838,6 +11959,7 @@
     "credit": "Pedro Ribeiro (pedrib@gmail.com) / Agile Information Security",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10865,6 +11987,9 @@
     "credit": "ASD - Vulnerability Research",
     "cve": "CVE-2015-5416",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5416",
+    "cves": [
+      "CVE-2015-5416"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10892,6 +12017,9 @@
     "credit": "ASD - Vulnerability Research",
     "cve": "CVE-2015-5424",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5424",
+    "cves": [
+      "CVE-2015-5424"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10919,6 +12047,9 @@
     "credit": "ASD - Vulnerability Research",
     "cve": "CVE-2015-5423",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5423",
+    "cves": [
+      "CVE-2015-5423"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10946,6 +12077,9 @@
     "credit": "ASD - Vulnerability Research",
     "cve": "CVE-2015-5421",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5421",
+    "cves": [
+      "CVE-2015-5421"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -10973,6 +12107,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-5418",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5418",
+    "cves": [
+      "CVE-2015-5418"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11000,6 +12137,9 @@
     "credit": "ASD - Vulnerability Research",
     "cve": "CVE-2015-5419",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5419",
+    "cves": [
+      "CVE-2015-5419"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11027,6 +12167,9 @@
     "credit": "ASD - Vulnerability Research",
     "cve": "CVE-2015-5422",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5422",
+    "cves": [
+      "CVE-2015-5422"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11054,6 +12197,9 @@
     "credit": "ASD - Vulnerability Research",
     "cve": "CVE-2015-5420",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5420",
+    "cves": [
+      "CVE-2015-5420"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11081,6 +12227,9 @@
     "credit": "ASD - Vulnerability Research",
     "cve": "CVE-2015-5417",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5417",
+    "cves": [
+      "CVE-2015-5417"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11108,6 +12257,9 @@
     "credit": "Ucha Gobejishvili",
     "cve": "CVE-2015-4497",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4497",
+    "cves": [
+      "CVE-2015-4497"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11135,6 +12287,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-1830",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1830",
+    "cves": [
+      "CVE-2015-1830"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11162,6 +12317,9 @@
     "credit": "Aniway.Anyway@gmail.com",
     "cve": "CVE-2015-5426",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5426",
+    "cves": [
+      "CVE-2015-5426"
+    ],
     "cvss": 4.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11189,6 +12347,9 @@
     "credit": "Elvis Collado - HP DVLabs",
     "cve": "CVE-2015-6949",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6949",
+    "cves": [
+      "CVE-2015-6949"
+    ],
     "cvss": 7.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11216,6 +12377,9 @@
     "credit": "Dave Weinstein - HP Zero Day Initiative",
     "cve": "CVE-2015-6948",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6948",
+    "cves": [
+      "CVE-2015-6948"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11243,6 +12407,7 @@
     "credit": "rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 8.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11270,6 +12435,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-6946",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6946",
+    "cves": [
+      "CVE-2015-6946"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11297,6 +12465,7 @@
     "credit": "rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11324,6 +12493,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-6946",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6946",
+    "cves": [
+      "CVE-2015-6946"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11351,6 +12523,7 @@
     "credit": "rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11378,6 +12551,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-6946",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6946",
+    "cves": [
+      "CVE-2015-6946"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11405,6 +12581,7 @@
     "credit": "rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11432,6 +12609,7 @@
     "credit": "rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 8.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11459,6 +12637,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-5689",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5689",
+    "cves": [
+      "CVE-2015-5689"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11486,6 +12667,9 @@
     "credit": "Pawel Wylecial",
     "cve": "CVE-2015-2487",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2487",
+    "cves": [
+      "CVE-2015-2487"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11513,6 +12697,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-2485",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2485",
+    "cves": [
+      "CVE-2015-2485"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11540,6 +12727,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-2486",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2486",
+    "cves": [
+      "CVE-2015-2486"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11567,6 +12757,9 @@
     "credit": "5AECDBC12A3C178E19CF1E3CB5EDAA89",
     "cve": "CVE-2015-2489",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2489",
+    "cves": [
+      "CVE-2015-2489"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11594,6 +12787,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-2498",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2498",
+    "cves": [
+      "CVE-2015-2498"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11621,6 +12817,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-2499",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2499",
+    "cves": [
+      "CVE-2015-2499"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11648,6 +12847,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-2500",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2500",
+    "cves": [
+      "CVE-2015-2500"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11675,6 +12877,9 @@
     "credit": "Sean Verity",
     "cve": "CVE-2015-2501",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2501",
+    "cves": [
+      "CVE-2015-2501"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11702,6 +12907,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-2541",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2541",
+    "cves": [
+      "CVE-2015-2541"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11729,6 +12937,9 @@
     "credit": "Carsten Eiram - Risk Based Security",
     "cve": "CVE-2015-6457",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6457",
+    "cves": [
+      "CVE-2015-6457"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11756,6 +12967,9 @@
     "credit": "Carsten Eiram - Risk Based Security",
     "cve": "CVE-2015-6457",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6457",
+    "cves": [
+      "CVE-2015-6457"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11783,6 +12997,9 @@
     "credit": "Carsten Eiram - Risk Based Security",
     "cve": "CVE-2015-6457",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6457",
+    "cves": [
+      "CVE-2015-6457"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11810,6 +13027,9 @@
     "credit": "Carsten Eiram - Risk Based Security",
     "cve": "CVE-2015-6457",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6457",
+    "cves": [
+      "CVE-2015-6457"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11837,6 +13057,9 @@
     "credit": "Carsten Eiram - Risk Based Security",
     "cve": "CVE-2015-6458",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6458",
+    "cves": [
+      "CVE-2015-6458"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11864,6 +13087,9 @@
     "credit": "Carsten Eiram - Risk Based Security",
     "cve": "CVE-2015-6457",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6457",
+    "cves": [
+      "CVE-2015-6457"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11891,6 +13117,9 @@
     "credit": "Carsten Eiram - Risk Based Security",
     "cve": "CVE-2015-6457",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6457",
+    "cves": [
+      "CVE-2015-6457"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11918,6 +13147,9 @@
     "credit": "Fritz Sands - HP Zero Day Initiative",
     "cve": "CVE-2015-6457",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6457",
+    "cves": [
+      "CVE-2015-6457"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11945,6 +13177,9 @@
     "credit": "Fritz Sands - HP Zero Day Initiative",
     "cve": "CVE-2015-6457",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6457",
+    "cves": [
+      "CVE-2015-6457"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11972,6 +13207,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2014-3789",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2014-3789",
+    "cves": [
+      "CVE-2014-3789"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -11999,6 +13237,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-6459",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6459",
+    "cves": [
+      "CVE-2015-6459"
+    ],
     "cvss": 9.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12026,6 +13267,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-6456",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6456",
+    "cves": [
+      "CVE-2015-6456"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12053,6 +13297,9 @@
     "credit": "Josep Pi Rodriguez",
     "cve": "CVE-2015-6460",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6460",
+    "cves": [
+      "CVE-2015-6460"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12080,6 +13327,9 @@
     "credit": "Josep Pi Rodriguez",
     "cve": "CVE-2015-6460",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6460",
+    "cves": [
+      "CVE-2015-6460"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12107,6 +13357,10 @@
     "credit": "Jos Wetzels - LeakFree Security",
     "cve": "CVE-2015-5691",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5691",
+    "cves": [
+      "CVE-2015-5691",
+      "CVE-2015-5692"
+    ],
     "cvss": 8.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12114,7 +13368,7 @@
       "2015-09-16 - Coordinated public release of advisory"
     ],
     "kind": "published",
-    "search_text": "published ZDI-15-443 ZDI-CAN-2917 Symantec Web Gateway Arbitrary PHP File Upload Remote Code Execution Vulnerability 2015-09-16 CVE-2015-5691 https://www.cve.org/CVERecord?id=CVE-2015-5691 8.5 ['Symantec'] ['Web Gateway'] This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Symantec Web Gateway. Authentication is required to exploit this vulnerability, however it can be bypassed via reflected cross-site scripting. The specific flaw exists within the admin_messages.php file which relies on mimetypes and file extensions to block potentially dangerous file uploads. An attacker can exploit this condition to upload arbitrary files as the apache user. Due to loose sudo restrictions, an attacker can add the setuid attribute and execute arbitrary code under the context of root. Symantec has issued an update to correct this vulnerability. More details can be found at: http://www.symantec.com/security_response/securityupdates/detail.jsp?fid=security_advisory&pvid=security_advisory&year=&suid=20150916_00 ['2015-05-06 - Vulnerability reported to vendor', '2015-09-16 - Coordinated public release of advisory'] Jos Wetzels - LeakFree Security https://www.zerodayinitiative.com/advisories/ZDI-15-443/",
+    "search_text": "published ZDI-15-443 ZDI-CAN-2917 Symantec Web Gateway Arbitrary PHP File Upload Remote Code Execution Vulnerability 2015-09-16 CVE-2015-5691 https://www.cve.org/CVERecord?id=CVE-2015-5691 8.5 ['Symantec'] ['Web Gateway'] This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Symantec Web Gateway. Authentication is required to exploit this vulnerability, however it can be bypassed via reflected cross-site scripting. The specific flaw exists within the admin_messages.php file which relies on mimetypes and file extensions to block potentially dangerous file uploads. An attacker can exploit this condition to upload arbitrary files as the apache user. Due to loose sudo restrictions, an attacker can add the setuid attribute and execute arbitrary code under the context of root. Symantec has issued an update to correct this vulnerability. More details can be found at: http://www.symantec.com/security_response/securityupdates/detail.jsp?fid=security_advisory&pvid=security_advisory&year=&suid=20150916_00 ['2015-05-06 - Vulnerability reported to vendor', '2015-09-16 - Coordinated public release of advisory'] Jos Wetzels - LeakFree Security https://www.zerodayinitiative.com/advisories/ZDI-15-443/ CVE-2015-5692",
     "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-15-443/",
     "title": "Symantec Web Gateway Arbitrary PHP File Upload Remote Code Execution Vulnerability",
     "updated_date": null,
@@ -12134,6 +13388,10 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-5690",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5690",
+    "cves": [
+      "CVE-2015-5690",
+      "CVE-2015-5693"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12141,7 +13399,7 @@
       "2015-09-16 - Coordinated public release of advisory"
     ],
     "kind": "published",
-    "search_text": "published ZDI-15-444 ZDI-CAN-3057 Symantec Web Gateway Remote Code Execution Vulnerability 2015-09-16 CVE-2015-5690 https://www.cve.org/CVERecord?id=CVE-2015-5690 9.3 ['Symantec'] ['Web Gateway'] This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Symantec Web Gateway. Authentication is not required to exploit this vulnerability. The specific flaw exists within the path processing for command URLs accessed through the management port of the gateway. A crafted URL can cause the Web Gateway to execute a command that should not be available externally. An attacker can exploit this vulnerability to execute arbitrary commands under the context of root. Symantec has issued an update to correct this vulnerability. More details can be found at: http://www.symantec.com/security_response/securityupdates/detail.jsp?fid=security_advisory&pvid=security_advisory&year=&suid=20150916_00 ['2015-08-03 - Vulnerability reported to vendor', '2015-09-16 - Coordinated public release of advisory'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-15-444/",
+    "search_text": "published ZDI-15-444 ZDI-CAN-3057 Symantec Web Gateway Remote Code Execution Vulnerability 2015-09-16 CVE-2015-5690 https://www.cve.org/CVERecord?id=CVE-2015-5690 9.3 ['Symantec'] ['Web Gateway'] This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Symantec Web Gateway. Authentication is not required to exploit this vulnerability. The specific flaw exists within the path processing for command URLs accessed through the management port of the gateway. A crafted URL can cause the Web Gateway to execute a command that should not be available externally. An attacker can exploit this vulnerability to execute arbitrary commands under the context of root. Symantec has issued an update to correct this vulnerability. More details can be found at: http://www.symantec.com/security_response/securityupdates/detail.jsp?fid=security_advisory&pvid=security_advisory&year=&suid=20150916_00 ['2015-08-03 - Vulnerability reported to vendor', '2015-09-16 - Coordinated public release of advisory'] Anonymous https://www.zerodayinitiative.com/advisories/ZDI-15-444/ CVE-2015-5693",
     "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-15-444/",
     "title": "Symantec Web Gateway Remote Code Execution Vulnerability",
     "updated_date": null,
@@ -12161,6 +13419,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-7303",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7303",
+    "cves": [
+      "CVE-2015-7303"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12188,6 +13449,9 @@
     "credit": "k33nteam",
     "cve": "CVE-2015-6678",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6678",
+    "cves": [
+      "CVE-2015-6678"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12215,6 +13479,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-5570",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5570",
+    "cves": [
+      "CVE-2015-5570"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12242,6 +13509,9 @@
     "credit": "Pedro Ribeiro (pedrib@gmail.com) / Agile Information Security",
     "cve": "CVE-2015-6922",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6922",
+    "cves": [
+      "CVE-2015-6922"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12269,6 +13539,9 @@
     "credit": "Pedro Ribeiro (pedrib@gmail.com) / Agile Information Security",
     "cve": "CVE-2015-6922",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6922",
+    "cves": [
+      "CVE-2015-6922"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12296,6 +13569,9 @@
     "credit": "Pedro Ribeiro (pedrib@gmail.com) / Agile Information Security",
     "cve": "CVE-2015-6589",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6589",
+    "cves": [
+      "CVE-2015-6589"
+    ],
     "cvss": 6.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12323,6 +13599,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-7374",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7374",
+    "cves": [
+      "CVE-2015-7374"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12350,6 +13629,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-6480",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6480",
+    "cves": [
+      "CVE-2015-6480"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12377,6 +13659,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-6481",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6481",
+    "cves": [
+      "CVE-2015-6481"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12404,6 +13689,7 @@
     "credit": "Carlo Di Dato (aka shinnai)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12431,6 +13717,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-2342",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2342",
+    "cves": [
+      "CVE-2015-2342"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12458,6 +13747,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-4479",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4479",
+    "cves": [
+      "CVE-2015-4479"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12485,6 +13777,7 @@
     "credit": "lokihardt@ASRT",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12512,6 +13805,9 @@
     "credit": "Zheng Huang of Baidu Scloud XTeam",
     "cve": "CVE-2015-2408",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2408",
+    "cves": [
+      "CVE-2015-2408"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12539,6 +13835,9 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": "CVE-2015-2429",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2429",
+    "cves": [
+      "CVE-2015-2429"
+    ],
     "cvss": 4.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12566,6 +13865,9 @@
     "credit": "Matt Molinyawe - HP Zero Day Initiative",
     "cve": "CVE-2015-7838",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7838",
+    "cves": [
+      "CVE-2015-7838"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12593,6 +13895,9 @@
     "credit": "Matt Molinyawe - HP Zero Day Initiative",
     "cve": "CVE-2015-7839",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7839",
+    "cves": [
+      "CVE-2015-7839"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12620,6 +13925,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-8039",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8039",
+    "cves": [
+      "CVE-2015-8039"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12647,6 +13955,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-8039",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8039",
+    "cves": [
+      "CVE-2015-8039"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12674,6 +13985,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-8040",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8040",
+    "cves": [
+      "CVE-2015-8040"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12701,6 +14015,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-7829",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7829",
+    "cves": [
+      "CVE-2015-7829"
+    ],
     "cvss": 1.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12728,6 +14045,9 @@
     "credit": "Brian Gorenc - HP Zero Day Initiative",
     "cve": "CVE-2015-6686",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6686",
+    "cves": [
+      "CVE-2015-6686"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12755,6 +14075,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6685",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6685",
+    "cves": [
+      "CVE-2015-6685"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12782,6 +14105,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-5583",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-5583",
+    "cves": [
+      "CVE-2015-5583"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12809,6 +14135,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6688",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6688",
+    "cves": [
+      "CVE-2015-6688"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12836,6 +14165,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6689",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6689",
+    "cves": [
+      "CVE-2015-6689"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12863,6 +14195,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6694",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6694",
+    "cves": [
+      "CVE-2015-6694"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12890,6 +14225,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6695",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6695",
+    "cves": [
+      "CVE-2015-6695"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12917,6 +14255,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6693",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6693",
+    "cves": [
+      "CVE-2015-6693"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12944,6 +14285,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6690",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6690",
+    "cves": [
+      "CVE-2015-6690"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12971,6 +14315,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6697",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6697",
+    "cves": [
+      "CVE-2015-6697"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -12998,6 +14345,9 @@
     "credit": "Jaanus Kp Clarified Security",
     "cve": "CVE-2015-6698",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6698",
+    "cves": [
+      "CVE-2015-6698"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13025,6 +14375,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6699",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6699",
+    "cves": [
+      "CVE-2015-6699"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13052,6 +14405,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6700",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6700",
+    "cves": [
+      "CVE-2015-6700"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13079,6 +14435,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6701",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6701",
+    "cves": [
+      "CVE-2015-6701"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13106,6 +14465,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6702",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6702",
+    "cves": [
+      "CVE-2015-6702"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13133,6 +14495,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6703",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6703",
+    "cves": [
+      "CVE-2015-6703"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13160,6 +14525,9 @@
     "credit": "AbdulAziz Hariri and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6704",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6704",
+    "cves": [
+      "CVE-2015-6704"
+    ],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13187,6 +14555,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6707",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6707",
+    "cves": [
+      "CVE-2015-6707"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13214,6 +14585,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6708",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6708",
+    "cves": [
+      "CVE-2015-6708"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13241,6 +14615,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6711",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6711",
+    "cves": [
+      "CVE-2015-6711"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13268,6 +14645,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6709",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6709",
+    "cves": [
+      "CVE-2015-6709"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13295,6 +14675,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6710",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6710",
+    "cves": [
+      "CVE-2015-6710"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13322,6 +14705,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-6712",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6712",
+    "cves": [
+      "CVE-2015-6712"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13349,6 +14735,9 @@
     "credit": "WanderingGlitch of HP Zero Day Initiative",
     "cve": "CVE-2015-6713",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6713",
+    "cves": [
+      "CVE-2015-6713"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13376,6 +14765,9 @@
     "credit": "WanderingGlitch of HP Zero Day Initiative",
     "cve": "CVE-2015-6714",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6714",
+    "cves": [
+      "CVE-2015-6714"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13403,6 +14795,9 @@
     "credit": "WanderingGlitch of HP Zero Day Initiative",
     "cve": "CVE-2015-6715",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6715",
+    "cves": [
+      "CVE-2015-6715"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13430,6 +14825,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-7617",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7617",
+    "cves": [
+      "CVE-2015-7617"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13457,6 +14855,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-7615",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7615",
+    "cves": [
+      "CVE-2015-7615"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13484,6 +14885,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-7616",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7616",
+    "cves": [
+      "CVE-2015-7616"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13511,6 +14915,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6724",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6724",
+    "cves": [
+      "CVE-2015-6724"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13538,6 +14945,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-7620",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7620",
+    "cves": [
+      "CVE-2015-7620"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13565,6 +14975,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman - HP Zero Day Initiative",
     "cve": "CVE-2015-6723",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6723",
+    "cves": [
+      "CVE-2015-6723"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13592,6 +15005,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-7618",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7618",
+    "cves": [
+      "CVE-2015-7618"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13619,6 +15035,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6717",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6717",
+    "cves": [
+      "CVE-2015-6717"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13646,6 +15065,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-7619",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7619",
+    "cves": [
+      "CVE-2015-7619"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13673,6 +15095,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6722",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6722",
+    "cves": [
+      "CVE-2015-6722"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13700,6 +15125,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6721",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6721",
+    "cves": [
+      "CVE-2015-6721"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13727,6 +15155,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6718",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6718",
+    "cves": [
+      "CVE-2015-6718"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13754,6 +15185,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6719",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6719",
+    "cves": [
+      "CVE-2015-6719"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13781,6 +15215,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6725",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6725",
+    "cves": [
+      "CVE-2015-6725"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13808,6 +15245,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6720",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6720",
+    "cves": [
+      "CVE-2015-6720"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13835,6 +15275,9 @@
     "credit": "Matt Molinyawe and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-6716",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6716",
+    "cves": [
+      "CVE-2015-6716"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13862,6 +15305,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-7621",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7621",
+    "cves": [
+      "CVE-2015-7621"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13889,6 +15335,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-7614",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7614",
+    "cves": [
+      "CVE-2015-7614"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13916,6 +15365,9 @@
     "credit": "Matt Molinyawe - HP Zero Day Initiative",
     "cve": "CVE-2015-7623",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7623",
+    "cves": [
+      "CVE-2015-7623"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13943,6 +15395,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7643",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7643",
+    "cves": [
+      "CVE-2015-7643"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13970,6 +15425,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-7632",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7632",
+    "cves": [
+      "CVE-2015-7632"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -13997,6 +15455,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7631",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7631",
+    "cves": [
+      "CVE-2015-7631"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14024,6 +15485,9 @@
     "credit": "instruder of alibaba security research team",
     "cve": "CVE-2015-7629",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7629",
+    "cves": [
+      "CVE-2015-7629"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14051,6 +15515,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2015-2482",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2482",
+    "cves": [
+      "CVE-2015-2482"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14078,6 +15545,9 @@
     "credit": "3S Labs",
     "cve": "CVE-2015-2558",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2558",
+    "cves": [
+      "CVE-2015-2558"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14105,6 +15575,9 @@
     "credit": "3S Labs",
     "cve": "CVE-2015-2555",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2555",
+    "cves": [
+      "CVE-2015-2555"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14132,6 +15605,9 @@
     "credit": "CK",
     "cve": "CVE-2015-6053",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6053",
+    "cves": [
+      "CVE-2015-6053"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14159,6 +15635,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-2557",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2557",
+    "cves": [
+      "CVE-2015-2557"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14186,6 +15665,9 @@
     "credit": "Garage4Hackers",
     "cve": "CVE-2015-6042",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6042",
+    "cves": [
+      "CVE-2015-6042"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14213,6 +15695,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-6055",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6055",
+    "cves": [
+      "CVE-2015-6055"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14240,6 +15725,9 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": "CVE-2015-6047",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6047",
+    "cves": [
+      "CVE-2015-6047"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14267,6 +15755,9 @@
     "credit": "Zheng Huang of Baidu Scloud XTeam",
     "cve": "CVE-2015-6045",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6045",
+    "cves": [
+      "CVE-2015-6045"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14294,6 +15785,7 @@
     "credit": "Jaanus Kp Clarified Security",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14321,6 +15813,7 @@
     "credit": "Jaanus Kp Clarified Security",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14348,6 +15841,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-8028",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8028",
+    "cves": [
+      "CVE-2015-8028"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14375,6 +15871,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-8030",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8030",
+    "cves": [
+      "CVE-2015-8030"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14402,6 +15901,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-8030",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8030",
+    "cves": [
+      "CVE-2015-8030"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14429,6 +15931,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-8030",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8030",
+    "cves": [
+      "CVE-2015-8030"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14456,6 +15961,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-8030",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8030",
+    "cves": [
+      "CVE-2015-8030"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14483,6 +15991,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-8028",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8028",
+    "cves": [
+      "CVE-2015-8028"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14510,6 +16021,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-8029",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8029",
+    "cves": [
+      "CVE-2015-8029"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14537,6 +16051,9 @@
     "credit": "Jaanus Kp Clarified Security",
     "cve": "CVE-2015-6978",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6978",
+    "cves": [
+      "CVE-2015-6978"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14564,6 +16081,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-7650",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7650",
+    "cves": [
+      "CVE-2015-7650"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14591,6 +16111,9 @@
     "credit": "kjczi",
     "cve": "CVE-2015-6867",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6867",
+    "cves": [
+      "CVE-2015-6867"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14618,6 +16141,9 @@
     "credit": "WanderingGlitch of the HPE Security Zero Day Initiative",
     "cve": "CVE-2015-2367",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-2367",
+    "cves": [
+      "CVE-2015-2367"
+    ],
     "cvss": 2.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14645,6 +16171,9 @@
     "credit": "Simon Zuckerbraun - HPE Security Zero Day Initiative",
     "cve": "CVE-2015-6055",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6055",
+    "cves": [
+      "CVE-2015-6055"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14672,6 +16201,9 @@
     "credit": "Simon Zuckerbraun - HPE Security Zero Day Initiative",
     "cve": "CVE-2015-6064",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6064",
+    "cves": [
+      "CVE-2015-6064"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14699,6 +16231,9 @@
     "credit": "SignalSEC Research",
     "cve": "CVE-2015-6093",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6093",
+    "cves": [
+      "CVE-2015-6093"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14726,6 +16261,9 @@
     "credit": "0011",
     "cve": "CVE-2015-6075",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6075",
+    "cves": [
+      "CVE-2015-6075"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14753,6 +16291,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-6076",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6076",
+    "cves": [
+      "CVE-2015-6076"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14780,6 +16321,9 @@
     "credit": "0016EECD9D7159A949DAD3BC17E0A939",
     "cve": "CVE-2015-6077",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6077",
+    "cves": [
+      "CVE-2015-6077"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14807,6 +16351,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-6038",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6038",
+    "cves": [
+      "CVE-2015-6038"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14834,6 +16381,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-6081",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6081",
+    "cves": [
+      "CVE-2015-6081"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14861,6 +16411,9 @@
     "credit": "Ashutosh Mehra (https://twitter.com/ashutoshmehra)",
     "cve": "CVE-2015-6051",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6051",
+    "cves": [
+      "CVE-2015-6051"
+    ],
     "cvss": 4.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14888,6 +16441,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-6094",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6094",
+    "cves": [
+      "CVE-2015-6094"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14915,6 +16471,9 @@
     "credit": "Ashfaq Ansari - Project Srishti - Payatu Technologies",
     "cve": "CVE-2015-6086",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6086",
+    "cves": [
+      "CVE-2015-6086"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14942,6 +16501,7 @@
     "credit": "agix",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14969,6 +16529,7 @@
     "credit": "agix",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -14996,6 +16557,7 @@
     "credit": "Steven Seeley of Source Incite & sinn3r of Rapid7",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15023,6 +16585,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-7818",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7818",
+    "cves": [
+      "CVE-2015-7818"
+    ],
     "cvss": 7.2,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15050,6 +16615,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-7819",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7819",
+    "cves": [
+      "CVE-2015-7819"
+    ],
     "cvss": 7.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15077,6 +16645,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-7817",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7817",
+    "cves": [
+      "CVE-2015-7817"
+    ],
     "cvss": 7.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15104,6 +16675,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-7820",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7820",
+    "cves": [
+      "CVE-2015-7820"
+    ],
     "cvss": 7.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15131,6 +16705,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-8220",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8220",
+    "cves": [
+      "CVE-2015-8220"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15158,6 +16735,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7651",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7651",
+    "cves": [
+      "CVE-2015-7651"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15185,6 +16765,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7652",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7652",
+    "cves": [
+      "CVE-2015-7652"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15212,6 +16795,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7656",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7656",
+    "cves": [
+      "CVE-2015-7656"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15239,6 +16825,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7655",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7655",
+    "cves": [
+      "CVE-2015-7655"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15266,6 +16855,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7654",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7654",
+    "cves": [
+      "CVE-2015-7654"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15293,6 +16885,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7653",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7653",
+    "cves": [
+      "CVE-2015-7653"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15320,6 +16915,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7658",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7658",
+    "cves": [
+      "CVE-2015-7658"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15347,6 +16945,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-8042",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8042",
+    "cves": [
+      "CVE-2015-8042"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15374,6 +16975,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-7661",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7661",
+    "cves": [
+      "CVE-2015-7661"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15401,6 +17005,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7660",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7660",
+    "cves": [
+      "CVE-2015-7660"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15428,6 +17035,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7659",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7659",
+    "cves": [
+      "CVE-2015-7659"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15455,6 +17065,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-7657",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7657",
+    "cves": [
+      "CVE-2015-7657"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15482,6 +17095,9 @@
     "credit": "Zheng Huang of Baidu Scloud XTeam",
     "cve": "CVE-2015-1767",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-1767",
+    "cves": [
+      "CVE-2015-1767"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15509,6 +17125,9 @@
     "credit": "Jaanus Kp Clarified Security",
     "cve": "CVE-2015-6696",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6696",
+    "cves": [
+      "CVE-2015-6696"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15536,6 +17155,9 @@
     "credit": "Peter Rutenbar",
     "cve": "CVE-2015-7036",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7036",
+    "cves": [
+      "CVE-2015-7036"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15563,6 +17185,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-7912",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7912",
+    "cves": [
+      "CVE-2015-7912"
+    ],
     "cvss": 9.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15590,6 +17215,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-7913",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7913",
+    "cves": [
+      "CVE-2015-7913"
+    ],
     "cvss": 7.2,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15617,6 +17245,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-6478",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6478",
+    "cves": [
+      "CVE-2015-6478"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15644,6 +17275,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-7905",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7905",
+    "cves": [
+      "CVE-2015-7905"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15671,6 +17305,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-7905",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7905",
+    "cves": [
+      "CVE-2015-7905"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15698,6 +17335,9 @@
     "credit": "Andrea Micalizzi (rgod)",
     "cve": "CVE-2015-7905",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7905",
+    "cves": [
+      "CVE-2015-7905"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15725,6 +17365,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-6478",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6478",
+    "cves": [
+      "CVE-2015-6478"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15752,6 +17395,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2015-6478",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6478",
+    "cves": [
+      "CVE-2015-6478"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15779,6 +17425,9 @@
     "credit": "Fritz Sands of the Zero Day Initiative",
     "cve": "CVE-2015-6478",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6478",
+    "cves": [
+      "CVE-2015-6478"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15806,6 +17455,9 @@
     "credit": "Fritz Sands of the Zero Day Initiative",
     "cve": "CVE-2015-6478",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6478",
+    "cves": [
+      "CVE-2015-6478"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15833,6 +17485,9 @@
     "credit": "rgod",
     "cve": "CVE-2015-6857",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6857",
+    "cves": [
+      "CVE-2015-6857"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15860,6 +17515,9 @@
     "credit": "Garage4Hackers",
     "cve": "CVE-2015-6160",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6160",
+    "cves": [
+      "CVE-2015-6160"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15887,6 +17545,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2015-6168",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6168",
+    "cves": [
+      "CVE-2015-6168"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15914,6 +17575,9 @@
     "credit": "Zheng Huang of Baidu Scloud XTeam",
     "cve": "CVE-2015-6143",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6143",
+    "cves": [
+      "CVE-2015-6143"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15941,6 +17605,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-6141",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6141",
+    "cves": [
+      "CVE-2015-6141"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15968,6 +17635,9 @@
     "credit": "Simon Zuckerbraun - HP Zero Day Initiative",
     "cve": "CVE-2015-6135",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6135",
+    "cves": [
+      "CVE-2015-6135"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -15995,6 +17665,9 @@
     "credit": "Simon Zuckerbraun - HP Zero Day Initiative",
     "cve": "CVE-2015-6142",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6142",
+    "cves": [
+      "CVE-2015-6142"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16022,6 +17695,9 @@
     "credit": "A3F2160DCA1BDE70DA1D99ED267D5DC1EC336192",
     "cve": "CVE-2015-6148",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6148",
+    "cves": [
+      "CVE-2015-6148"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16049,6 +17725,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-6149",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6149",
+    "cves": [
+      "CVE-2015-6149"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16076,6 +17755,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-6150",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6150",
+    "cves": [
+      "CVE-2015-6150"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16103,6 +17785,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-6136",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6136",
+    "cves": [
+      "CVE-2015-6136"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16130,6 +17815,9 @@
     "credit": "Simon Zuckerbraun - HP Zero Day Initiative",
     "cve": "CVE-2015-6136",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6136",
+    "cves": [
+      "CVE-2015-6136"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16157,6 +17845,9 @@
     "credit": "Simon Zuckerbraun - HP Zero Day Initiative",
     "cve": "CVE-2015-6136",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6136",
+    "cves": [
+      "CVE-2015-6136"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16184,6 +17875,9 @@
     "credit": "Simon Zuckerbraun - HP Zero Day Initiative",
     "cve": "CVE-2015-6136",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6136",
+    "cves": [
+      "CVE-2015-6136"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16211,6 +17905,9 @@
     "credit": "Simon Zuckerbraun - HP Zero Day Initiative",
     "cve": "CVE-2015-6136",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6136",
+    "cves": [
+      "CVE-2015-6136"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16238,6 +17935,9 @@
     "credit": "Simon Zuckerbraun - HP Zero Day Initiative",
     "cve": "CVE-2015-6136",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6136",
+    "cves": [
+      "CVE-2015-6136"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16265,6 +17965,9 @@
     "credit": "Simon Zuckerbraun - HP Zero Day Initiative",
     "cve": "CVE-2015-6136",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6136",
+    "cves": [
+      "CVE-2015-6136"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16292,6 +17995,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-6147",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6147",
+    "cves": [
+      "CVE-2015-6147"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16319,6 +18025,9 @@
     "credit": "Li kemeng of Baidu Security Lab",
     "cve": "CVE-2015-6151",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6151",
+    "cves": [
+      "CVE-2015-6151"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16346,6 +18055,9 @@
     "credit": "SkyLined",
     "cve": "CVE-2015-6134",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6134",
+    "cves": [
+      "CVE-2015-6134"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16373,6 +18085,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8049",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8049",
+    "cves": [
+      "CVE-2015-8049"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16400,6 +18115,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8050",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8050",
+    "cves": [
+      "CVE-2015-8050"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16427,6 +18145,9 @@
     "credit": "Furugawa Nagisa",
     "cve": "CVE-2015-8436",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8436",
+    "cves": [
+      "CVE-2015-8436"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16454,6 +18175,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8437",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8437",
+    "cves": [
+      "CVE-2015-8437"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16481,6 +18205,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8438",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8438",
+    "cves": [
+      "CVE-2015-8438"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16508,6 +18235,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-8439",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8439",
+    "cves": [
+      "CVE-2015-8439"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16535,6 +18265,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-8442",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8442",
+    "cves": [
+      "CVE-2015-8442"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16562,6 +18295,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-8445",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8445",
+    "cves": [
+      "CVE-2015-8445"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16589,6 +18325,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8446",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8446",
+    "cves": [
+      "CVE-2015-8446"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16616,6 +18355,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-8447",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8447",
+    "cves": [
+      "CVE-2015-8447"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16643,6 +18385,9 @@
     "credit": "Bilou",
     "cve": "CVE-2015-8448",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8448",
+    "cves": [
+      "CVE-2015-8448"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16670,6 +18415,9 @@
     "credit": "bilou",
     "cve": "CVE-2015-8449",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8449",
+    "cves": [
+      "CVE-2015-8449"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16697,6 +18445,9 @@
     "credit": "Bilou",
     "cve": "CVE-2015-8450",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8450",
+    "cves": [
+      "CVE-2015-8450"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16724,6 +18475,9 @@
     "credit": "VUPEN",
     "cve": "CVE-2015-8453",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8453",
+    "cves": [
+      "CVE-2015-8453"
+    ],
     "cvss": 5.1,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16751,6 +18505,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-8572",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8572",
+    "cves": [
+      "CVE-2015-8572"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16778,6 +18535,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-8572",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8572",
+    "cves": [
+      "CVE-2015-8572"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16805,6 +18565,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-8571",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8571",
+    "cves": [
+      "CVE-2015-8571"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16832,6 +18595,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-8572",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8572",
+    "cves": [
+      "CVE-2015-8572"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16859,6 +18625,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-8572",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8572",
+    "cves": [
+      "CVE-2015-8572"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16886,6 +18655,9 @@
     "credit": "kdot",
     "cve": "CVE-2015-8572",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8572",
+    "cves": [
+      "CVE-2015-8572"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16913,6 +18685,9 @@
     "credit": "Alain Homewood",
     "cve": "CVE-2015-8570",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8570",
+    "cves": [
+      "CVE-2015-8570"
+    ],
     "cvss": 7.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16940,6 +18715,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-8580",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8580",
+    "cves": [
+      "CVE-2015-8580"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16967,6 +18745,9 @@
     "credit": "AbdulAziz Hariri - HP Zero Day Initiative",
     "cve": "CVE-2015-8580",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8580",
+    "cves": [
+      "CVE-2015-8580"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -16994,6 +18775,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-7830",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7830",
+    "cves": [
+      "CVE-2015-7830"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17021,6 +18805,9 @@
     "credit": "Fritz Sands - HP Zero Day Initiative",
     "cve": "CVE-2015-7918",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7918",
+    "cves": [
+      "CVE-2015-7918"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17048,6 +18835,9 @@
     "credit": "Ariele Caltabiano",
     "cve": "CVE-2015-8561",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8561",
+    "cves": [
+      "CVE-2015-8561"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17075,6 +18865,9 @@
     "credit": "Ariele Caltabiano (Kimiya)",
     "cve": "CVE-2015-8561",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8561",
+    "cves": [
+      "CVE-2015-8561"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17102,6 +18895,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-8561",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8561",
+    "cves": [
+      "CVE-2015-8561"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17129,6 +18925,9 @@
     "credit": "Ariele Caltabiano (kimiya)",
     "cve": "CVE-2015-8561",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8561",
+    "cves": [
+      "CVE-2015-8561"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17156,6 +18955,9 @@
     "credit": "Fritz Sands - HP Zero Day Initiative",
     "cve": "CVE-2015-7918",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7918",
+    "cves": [
+      "CVE-2015-7918"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17183,6 +18985,9 @@
     "credit": "Fritz Sands - HP Zero Day Initiative",
     "cve": "CVE-2015-7918",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7918",
+    "cves": [
+      "CVE-2015-7918"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17210,6 +19015,9 @@
     "credit": "Fritz Sands - HP Zero Day Initiative",
     "cve": "CVE-2015-7918",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7918",
+    "cves": [
+      "CVE-2015-7918"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17237,6 +19045,9 @@
     "credit": "Fritz Sands - HP Zero Day Initiative",
     "cve": "CVE-2015-7918",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7918",
+    "cves": [
+      "CVE-2015-7918"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17264,6 +19075,9 @@
     "credit": "Fritz Sands - HP Zero Day Initiative",
     "cve": "CVE-2015-7918",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7918",
+    "cves": [
+      "CVE-2015-7918"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17291,6 +19105,9 @@
     "credit": "Fritz Sands - HP Zero Day Initiative",
     "cve": "CVE-2015-7918",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-7918",
+    "cves": [
+      "CVE-2015-7918"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17318,6 +19135,9 @@
     "credit": "s3tm3m",
     "cve": "CVE-2015-8457",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8457",
+    "cves": [
+      "CVE-2015-8457"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17345,6 +19165,9 @@
     "credit": "Fritz Sands - HPE Zero Day Initiative",
     "cve": "CVE-2015-8458",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8458",
+    "cves": [
+      "CVE-2015-8458"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17372,6 +19195,9 @@
     "credit": "cpnrodzc7",
     "cve": "CVE-2015-8581",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8581",
+    "cves": [
+      "CVE-2015-8581"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17399,6 +19225,9 @@
     "credit": "Steven Seeley of Source Incite",
     "cve": "CVE-2016-0035",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2016-0035",
+    "cves": [
+      "CVE-2016-0035"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17426,6 +19255,9 @@
     "credit": "AbdulAziz Hariri of HP Zero Day Initiative and Jasiel Spelman of HP Zero Day Initiative",
     "cve": "CVE-2015-8843",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8843",
+    "cves": [
+      "CVE-2015-8843"
+    ],
     "cvss": 6.9,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17453,6 +19285,7 @@
     "credit": "Jaanus Kp Clarified Security",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17480,6 +19313,7 @@
     "credit": "AbdulAziz Hariri - HPE Zero Day Initiative",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17507,6 +19341,7 @@
     "credit": "AbdulAziz Hariri - HPE Zero Day Initiative",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17534,6 +19369,7 @@
     "credit": "kdot",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17561,6 +19397,9 @@
     "credit": "Jason Kratzer",
     "cve": "CVE-2015-6159",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6159",
+    "cves": [
+      "CVE-2015-6159"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17588,6 +19427,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-4509",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-4509",
+    "cves": [
+      "CVE-2015-4509"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17615,6 +19457,9 @@
     "credit": "B6BEB4D5E828CF0CCB47BB24AAC22515",
     "cve": "CVE-2015-6083",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-6083",
+    "cves": [
+      "CVE-2015-6083"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17642,6 +19487,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8638",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8638",
+    "cves": [
+      "CVE-2015-8638"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17669,6 +19517,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8639",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8639",
+    "cves": [
+      "CVE-2015-8639"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17696,6 +19547,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8647",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8647",
+    "cves": [
+      "CVE-2015-8647"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17723,6 +19577,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8650",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8650",
+    "cves": [
+      "CVE-2015-8650"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17750,6 +19607,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8648",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8648",
+    "cves": [
+      "CVE-2015-8648"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -17777,6 +19637,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2015-8649",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2015-8649",
+    "cves": [
+      "CVE-2015-8649"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [

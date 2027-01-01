@@ -11,6 +11,9 @@
     "credit": "This vulnerability was discovered by Kevin Finisterre with exploitation assistance from JohnH.",
     "cve": "CVE-2005-2715",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2005-2715",
+    "cves": [
+      "CVE-2005-2715"
+    ],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [

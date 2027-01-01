@@ -11,6 +11,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -38,6 +39,9 @@
     "credit": "1c239c43f521145fa8385d64a9c32243",
     "cve": "CVE-2009-4486",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2009-4486",
+    "cves": [
+      "CVE-2009-4486"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -65,6 +69,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0072",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0072",
+    "cves": [
+      "CVE-2010-0072"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -92,6 +99,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -119,6 +127,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0138",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0138",
+    "cves": [
+      "CVE-2010-0138"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -146,6 +157,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2009-4241",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2009-4241",
+    "cves": [
+      "CVE-2009-4241"
+    ],
     "cvss": 10.0,
     "cvss_vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
     "disclosure_timeline": [
@@ -174,6 +188,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2009-4242",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2009-4242",
+    "cves": [
+      "CVE-2009-4242"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -201,6 +218,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2009-4257",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2009-4257",
+    "cves": [
+      "CVE-2009-4257"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -228,6 +248,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2009-4244",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2009-4244",
+    "cves": [
+      "CVE-2009-4244"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -255,6 +278,9 @@
     "credit": "John Rambo",
     "cve": "CVE-2009-0376",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2009-0376",
+    "cves": [
+      "CVE-2009-0376"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -282,6 +308,9 @@
     "credit": "Peter Vreugdenhil (security@petervreugdenhil.nl)",
     "cve": "CVE-2009-4246",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2009-4246",
+    "cves": [
+      "CVE-2009-4246"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -309,6 +338,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-0244",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0244",
+    "cves": [
+      "CVE-2010-0244"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -336,6 +368,9 @@
     "credit": "Sam Thomas of eshu.co.uk",
     "cve": "CVE-2010-0246",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0246",
+    "cves": [
+      "CVE-2010-0246"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -363,6 +398,9 @@
     "credit": "Sam Thomas of eshu.co.uk",
     "cve": "CVE-2010-0245",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0245",
+    "cves": [
+      "CVE-2010-0245"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -390,6 +428,9 @@
     "credit": "Peter Vreugdenhil ( http://www.vreugdenhilresearch.nl )",
     "cve": "CVE-2010-0248",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0248",
+    "cves": [
+      "CVE-2010-0248"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -417,6 +458,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0250",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0250",
+    "cves": [
+      "CVE-2010-0250"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -444,6 +488,9 @@
     "credit": "Brett Moore, Insomnia Security",
     "cve": "CVE-2010-0027",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0027",
+    "cves": [
+      "CVE-2010-0027"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -471,6 +518,9 @@
     "credit": "SkD Anonymous",
     "cve": "CVE-2010-0033",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0033",
+    "cves": [
+      "CVE-2010-0033"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -498,6 +548,7 @@
     "credit": "AbdulAziz Hariri of Insight Technologies",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -525,6 +576,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2009-3988",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2009-3988",
+    "cves": [
+      "CVE-2009-3988"
+    ],
     "cvss": 9.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -552,6 +606,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2010-0620",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0620",
+    "cves": [
+      "CVE-2010-0620"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -579,6 +636,7 @@
     "credit": "1c239c43f521145fa8385d64a9c32243",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -606,6 +664,9 @@
     "credit": "Sebastian Apelt (sebastian.apelt@siberas.de)",
     "cve": "CVE-2009-2753",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2009-2753",
+    "cves": [
+      "CVE-2009-2753"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -633,6 +694,9 @@
     "credit": "Sebastian Apelt (sebastian.apelt@siberas.de)",
     "cve": "CVE-2009-2754",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2009-2754",
+    "cves": [
+      "CVE-2009-2754"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -660,6 +724,9 @@
     "credit": "1c239c43f521145fa8385d64a9c32243",
     "cve": "CVE-2010-0666",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0666",
+    "cves": [
+      "CVE-2010-0666"
+    ],
     "cvss": 8.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -687,6 +754,9 @@
     "credit": "Anonymous Anonymous",
     "cve": "CVE-2010-0263",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0263",
+    "cves": [
+      "CVE-2010-0263"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -714,6 +784,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0447",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0447",
+    "cves": [
+      "CVE-2010-0447"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -741,6 +814,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 8.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -768,6 +842,7 @@
     "credit": "rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -795,6 +870,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-0047",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0047",
+    "cves": [
+      "CVE-2010-0047"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -822,6 +900,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-0053",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0053",
+    "cves": [
+      "CVE-2010-0053"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -849,6 +930,9 @@
     "credit": "wushi&Z of team509",
     "cve": "CVE-2010-0050",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0050",
+    "cves": [
+      "CVE-2010-0050"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -876,6 +960,9 @@
     "credit": "AbdulAziz Hariri of Insight Technologies",
     "cve": "CVE-2010-1185",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1185",
+    "cves": [
+      "CVE-2010-1185"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -903,6 +990,9 @@
     "credit": "Simon Zuckerbraun",
     "cve": "CVE-2010-0492",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0492",
+    "cves": [
+      "CVE-2010-0492"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -930,6 +1020,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0805",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0805",
+    "cves": [
+      "CVE-2010-0805"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -957,6 +1050,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0526",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0526",
+    "cves": [
+      "CVE-2010-0526"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -984,6 +1080,9 @@
     "credit": "Damian Put Anonymous",
     "cve": "CVE-2010-0062",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0062",
+    "cves": [
+      "CVE-2010-0062"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1011,6 +1110,9 @@
     "credit": "Damian Put Anonymous",
     "cve": "CVE-2010-0517",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0517",
+    "cves": [
+      "CVE-2010-0517"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1038,6 +1140,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0060",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0060",
+    "cves": [
+      "CVE-2010-0060"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1065,6 +1170,9 @@
     "credit": "Brian Mastenbrook",
     "cve": "CVE-2010-0497",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0497",
+    "cves": [
+      "CVE-2010-0497"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1092,6 +1200,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0516",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0516",
+    "cves": [
+      "CVE-2010-0516"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1119,6 +1230,9 @@
     "credit": "Anonymous Anonymous",
     "cve": "CVE-2010-0059",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0059",
+    "cves": [
+      "CVE-2010-0059"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1146,6 +1260,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0528",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0528",
+    "cves": [
+      "CVE-2010-0528"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1173,6 +1290,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0519",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0519",
+    "cves": [
+      "CVE-2010-0519"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1200,6 +1320,9 @@
     "credit": "Moritz Jodeit of n.runs AG Anonymous",
     "cve": "CVE-2010-0520",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0520",
+    "cves": [
+      "CVE-2010-0520"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1227,6 +1350,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0526",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0526",
+    "cves": [
+      "CVE-2010-0526"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1254,6 +1380,9 @@
     "credit": "Orlando Barrera II, SecTheory",
     "cve": "CVE-2010-0160",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0160",
+    "cves": [
+      "CVE-2010-0160"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1281,6 +1410,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-0164",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0164",
+    "cves": [
+      "CVE-2010-0164"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1308,6 +1440,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-0176",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0176",
+    "cves": [
+      "CVE-2010-0176"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1335,6 +1470,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-0177",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0177",
+    "cves": [
+      "CVE-2010-0177"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1362,6 +1500,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-0175",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0175",
+    "cves": [
+      "CVE-2010-0175"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1389,6 +1530,9 @@
     "credit": "Sami Koivu",
     "cve": "CVE-2010-0094",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0094",
+    "cves": [
+      "CVE-2010-0094"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1416,6 +1560,9 @@
     "credit": "Peter Vreugdenhil ( http://vreugdenhilresearch.nl )",
     "cve": "CVE-2010-0843",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0843",
+    "cves": [
+      "CVE-2010-0843"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1443,6 +1590,9 @@
     "credit": "Peter Vreugdenhil (http://vreugdenhilresearch.nl)",
     "cve": "CVE-2010-0844",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0844",
+    "cves": [
+      "CVE-2010-0844"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1470,6 +1620,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-0841",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0841",
+    "cves": [
+      "CVE-2010-0841"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1497,6 +1650,9 @@
     "credit": "Sami Koivu",
     "cve": "CVE-2010-0095",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0095",
+    "cves": [
+      "CVE-2010-0095"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1524,6 +1680,9 @@
     "credit": "Sami Koivu",
     "cve": "CVE-2010-0840",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0840",
+    "cves": [
+      "CVE-2010-0840"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1551,6 +1710,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-0849",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0849",
+    "cves": [
+      "CVE-2010-0849"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1578,6 +1740,9 @@
     "credit": "85319bb6e6ab398b334509c50afce5259d42756e",
     "cve": "CVE-2010-0505",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0505",
+    "cves": [
+      "CVE-2010-0505"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1605,6 +1770,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-0846",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0846",
+    "cves": [
+      "CVE-2010-0846"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1632,6 +1800,9 @@
     "credit": "Peter Vreugdenhil ( http://vreugdenhilresearch.nl )",
     "cve": "CVE-2010-0842",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0842",
+    "cves": [
+      "CVE-2010-0842"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1659,6 +1830,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2010-0838",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0838",
+    "cves": [
+      "CVE-2010-0838"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1686,6 +1860,9 @@
     "credit": "Nick DeBaggis Francis Provencher",
     "cve": "CVE-2010-0625",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0625",
+    "cves": [
+      "CVE-2010-0625"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1713,6 +1890,9 @@
     "credit": "Nils of MWR InfoSecurity (http://twitter.com/MWRlabs)",
     "cve": "CVE-2010-1121",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1121",
+    "cves": [
+      "CVE-2010-1121"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1740,6 +1920,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-1028",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1028",
+    "cves": [
+      "CVE-2010-1028"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1767,6 +1950,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-1223",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1223",
+    "cves": [
+      "CVE-2010-1223"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1794,6 +1980,9 @@
     "credit": "Andrea Micalizzi aka rgod AbdulAziz Hariri",
     "cve": "CVE-2010-1223",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1223",
+    "cves": [
+      "CVE-2010-1223"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1821,6 +2010,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2010-0529",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0529",
+    "cves": [
+      "CVE-2010-0529"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1848,6 +2040,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0062",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0062",
+    "cves": [
+      "CVE-2010-0062"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1875,6 +2070,9 @@
     "credit": "Lionel d'Hauenens (www.laboskopia.com)",
     "cve": "CVE-2010-0479",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0479",
+    "cves": [
+      "CVE-2010-0479"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1902,6 +2100,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0268",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0268",
+    "cves": [
+      "CVE-2010-0268"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1929,6 +2130,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0195",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0195",
+    "cves": [
+      "CVE-2010-0195"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1956,6 +2160,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0589",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0589",
+    "cves": [
+      "CVE-2010-0589"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -1983,6 +2190,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0897",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0897",
+    "cves": [
+      "CVE-2010-0897"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2010,6 +2220,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0897",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0897",
+    "cves": [
+      "CVE-2010-0897"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2037,6 +2250,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0897",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0897",
+    "cves": [
+      "CVE-2010-0897"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2064,6 +2280,9 @@
     "credit": "Charlie Miller",
     "cve": "CVE-2010-1120",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1120",
+    "cves": [
+      "CVE-2010-1120"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2091,6 +2310,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-1278",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1278",
+    "cves": [
+      "CVE-2010-1278"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2118,6 +2340,7 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2145,6 +2368,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1317",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1317",
+    "cves": [
+      "CVE-2010-1317"
+    ],
     "cvss": 8.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2172,6 +2398,9 @@
     "credit": "Tenable Network Security",
     "cve": "CVE-2010-1549",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1549",
+    "cves": [
+      "CVE-2010-1549"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2199,6 +2428,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1550",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1550",
+    "cves": [
+      "CVE-2010-1550"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2226,6 +2458,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1551",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1551",
+    "cves": [
+      "CVE-2010-1551"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2253,6 +2488,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1552",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1552",
+    "cves": [
+      "CVE-2010-1552"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2280,6 +2518,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1553",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1553",
+    "cves": [
+      "CVE-2010-1553"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2307,6 +2548,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1554",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1554",
+    "cves": [
+      "CVE-2010-1554"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2334,6 +2578,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1555",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1555",
+    "cves": [
+      "CVE-2010-1555"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2361,6 +2608,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1281",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1281",
+    "cves": [
+      "CVE-2010-1281"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2388,6 +2638,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1283",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1283",
+    "cves": [
+      "CVE-2010-1283"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2415,6 +2668,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1292",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1292",
+    "cves": [
+      "CVE-2010-1292"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2442,6 +2698,7 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2469,6 +2726,9 @@
     "credit": "Ralf Philipp Weinmann Vincenzo Iozzo",
     "cve": "CVE-2010-1119",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1119",
+    "cves": [
+      "CVE-2010-1119"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2496,6 +2756,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1396",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1396",
+    "cves": [
+      "CVE-2010-1396"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2523,6 +2786,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1770",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1770",
+    "cves": [
+      "CVE-2010-1770"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2550,6 +2816,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1399",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1399",
+    "cves": [
+      "CVE-2010-1399"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2577,6 +2846,9 @@
     "credit": "wushi&Z of team509",
     "cve": "CVE-2010-1397",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1397",
+    "cves": [
+      "CVE-2010-1397"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2604,6 +2876,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1404",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1404",
+    "cves": [
+      "CVE-2010-1404"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2631,6 +2906,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1398",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1398",
+    "cves": [
+      "CVE-2010-1398"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2658,6 +2936,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1401",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1401",
+    "cves": [
+      "CVE-2010-1401"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2685,6 +2966,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1403",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1403",
+    "cves": [
+      "CVE-2010-1403"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2712,6 +2996,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1402",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1402",
+    "cves": [
+      "CVE-2010-1402"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2739,6 +3026,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1749",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1749",
+    "cves": [
+      "CVE-2010-1749"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2766,6 +3056,9 @@
     "credit": "Peter Vreugdenhil (http://twitter.com/WTFuzz)",
     "cve": "CVE-2010-1262",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1262",
+    "cves": [
+      "CVE-2010-1262"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2793,6 +3086,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1253",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1253",
+    "cves": [
+      "CVE-2010-1253"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2820,6 +3116,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0821",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0821",
+    "cves": [
+      "CVE-2010-0821"
+    ],
     "cvss": 10.0,
     "cvss_vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
     "disclosure_timeline": [
@@ -2848,6 +3147,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1960",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1960",
+    "cves": [
+      "CVE-2010-1960"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2875,6 +3177,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1961",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1961",
+    "cves": [
+      "CVE-2010-1961"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2902,6 +3207,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.7,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2929,6 +3235,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1964",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1964",
+    "cves": [
+      "CVE-2010-1964"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2956,6 +3265,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2010-2162",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2162",
+    "cves": [
+      "CVE-2010-2162"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -2983,6 +3295,9 @@
     "credit": "Anonymous Tielei Wang, from ICST-ERCIS, Peking University",
     "cve": "CVE-2010-2171",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2171",
+    "cves": [
+      "CVE-2010-2171"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3010,6 +3325,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2010-2188",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2188",
+    "cves": [
+      "CVE-2010-2188"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3037,6 +3355,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2010-0284",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0284",
+    "cves": [
+      "CVE-2010-0284"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3064,6 +3385,9 @@
     "credit": "Martin Barbella",
     "cve": "CVE-2010-1199",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1199",
+    "cves": [
+      "CVE-2010-1199"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3091,6 +3415,9 @@
     "credit": "Dionysus Blazakis",
     "cve": "CVE-2010-2160",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2160",
+    "cves": [
+      "CVE-2010-2160"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3118,6 +3445,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2160",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2160",
+    "cves": [
+      "CVE-2010-2160"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3145,6 +3475,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2202",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2202",
+    "cves": [
+      "CVE-2010-2202"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3172,6 +3505,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0814",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0814",
+    "cves": [
+      "CVE-2010-0814"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3199,6 +3535,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0904",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0904",
+    "cves": [
+      "CVE-2010-0904"
+    ],
     "cvss": 9.7,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3226,6 +3565,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0899",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0899",
+    "cves": [
+      "CVE-2010-0899"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3253,6 +3595,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0906",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0906",
+    "cves": [
+      "CVE-2010-0906"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3280,6 +3625,9 @@
     "credit": "rgod",
     "cve": "CVE-2010-0906",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0906",
+    "cves": [
+      "CVE-2010-0906"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3307,6 +3655,9 @@
     "credit": "rgod",
     "cve": "CVE-2010-0906",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0906",
+    "cves": [
+      "CVE-2010-0906"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3334,6 +3685,9 @@
     "credit": "rgod",
     "cve": "CVE-2010-0904",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0904",
+    "cves": [
+      "CVE-2010-0904"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3361,6 +3715,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-0907",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0907",
+    "cves": [
+      "CVE-2010-0907"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3388,6 +3745,7 @@
     "credit": "AbdulAziz Hariri and Zein Fneish Insight Technologies",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3415,6 +3773,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3442,6 +3801,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3469,6 +3829,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3496,6 +3857,9 @@
     "credit": "{PRL} Francis Provencher",
     "cve": "CVE-2010-2777",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2777",
+    "cves": [
+      "CVE-2010-2777"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3523,6 +3887,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-1209",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1209",
+    "cves": [
+      "CVE-2010-1209"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3550,6 +3917,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-2753",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2753",
+    "cves": [
+      "CVE-2010-2753"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3577,6 +3947,9 @@
     "credit": "J23 (http://twitter.com/HansJ23)",
     "cve": "CVE-2010-1214",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1214",
+    "cves": [
+      "CVE-2010-1214"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3604,6 +3977,9 @@
     "credit": "J23 (http://twitter.com/HansJ23)",
     "cve": "CVE-2010-2752",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2752",
+    "cves": [
+      "CVE-2010-2752"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3631,6 +4007,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-1208",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1208",
+    "cves": [
+      "CVE-2010-1208"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3658,6 +4037,10 @@
     "credit": "scriptjunkie scriptjunkie1 {nospam} googlemail {nospam} com",
     "cve": "CVE-2010-2778",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2778",
+    "cves": [
+      "CVE-2010-2778",
+      "CVE-2010-2779"
+    ],
     "cvss": 4.3,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3665,7 +4048,7 @@
       "2010-07-20 - Coordinated public release of advisory"
     ],
     "kind": "published",
-    "search_text": "published ZDI-10-135 ZDI-CAN-710 Novell Groupwise WebAccess Multiple Cross-Site Scripting Vulnerabilities 2010-07-20 CVE-2010-2778 https://www.cve.org/CVERecord?id=CVE-2010-2778 4.3 ['Novell'] ['GroupWise WebAccess'] This vulnerability allows remote attackers to execute arbitrary client side script on vulnerable installations of Novell Groupwise WebAccess. Authentication is not required to exploit this vulnerability. The specific flaw exists within handling html messages sent to a Novell Groupwise WebAccess user. Messages are improperly sanitized allowing client side script to be supplied to the user's web browser resulting in the user's WebAccess credentials being compromised. http://www.novell.com/support/search.do?cmd=displayKC&docType=kc&externalId=7006375&sliceId=2&docTypeID=DT_TID_1_1&dialogID=155271273&stateId=0%200%20155267615 http://www.novell.com/support/php/search.do?cmd=displayKC&docType=kc&externalId=7006376&sliceId=2&docTypeID=DT_TID_1_1&dialogID=155271386&stateId=0%200%20155267712 ['2010-04-05 - Vulnerability reported to vendor', '2010-07-20 - Coordinated public release of advisory'] scriptjunkie scriptjunkie1 {nospam} googlemail {nospam} com https://www.zerodayinitiative.com/advisories/ZDI-10-135/",
+    "search_text": "published ZDI-10-135 ZDI-CAN-710 Novell Groupwise WebAccess Multiple Cross-Site Scripting Vulnerabilities 2010-07-20 CVE-2010-2778 https://www.cve.org/CVERecord?id=CVE-2010-2778 4.3 ['Novell'] ['GroupWise WebAccess'] This vulnerability allows remote attackers to execute arbitrary client side script on vulnerable installations of Novell Groupwise WebAccess. Authentication is not required to exploit this vulnerability. The specific flaw exists within handling html messages sent to a Novell Groupwise WebAccess user. Messages are improperly sanitized allowing client side script to be supplied to the user's web browser resulting in the user's WebAccess credentials being compromised. http://www.novell.com/support/search.do?cmd=displayKC&docType=kc&externalId=7006375&sliceId=2&docTypeID=DT_TID_1_1&dialogID=155271273&stateId=0%200%20155267615 http://www.novell.com/support/php/search.do?cmd=displayKC&docType=kc&externalId=7006376&sliceId=2&docTypeID=DT_TID_1_1&dialogID=155271386&stateId=0%200%20155267712 ['2010-04-05 - Vulnerability reported to vendor', '2010-07-20 - Coordinated public release of advisory'] scriptjunkie scriptjunkie1 {nospam} googlemail {nospam} com https://www.zerodayinitiative.com/advisories/ZDI-10-135/ CVE-2010-2779",
     "source_url": "https://www.zerodayinitiative.com/advisories/ZDI-10-135/",
     "title": "Novell Groupwise WebAccess Multiple Cross-Site Scripting Vulnerabilities",
     "updated_date": null,
@@ -3685,6 +4068,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2010-2773",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2773",
+    "cves": [
+      "CVE-2010-2773"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3712,6 +4098,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2703",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2703",
+    "cves": [
+      "CVE-2010-2703"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3739,6 +4128,9 @@
     "credit": "Francis Provencher for Protek Research Lab's",
     "cve": "CVE-2010-4320",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4320",
+    "cves": [
+      "CVE-2010-4320"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3766,6 +4158,9 @@
     "credit": "Ivan Almuina",
     "cve": "CVE-2010-4314",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4314",
+    "cves": [
+      "CVE-2010-4314"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3793,6 +4188,9 @@
     "credit": "Ivan Rodriguez Almuina",
     "cve": "CVE-2010-4315",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4315",
+    "cves": [
+      "CVE-2010-4315"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3820,6 +4218,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1786",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1786",
+    "cves": [
+      "CVE-2010-1786"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3847,6 +4248,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1785",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1785",
+    "cves": [
+      "CVE-2010-1785"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3874,6 +4278,7 @@
     "credit": "1c239c43f521145fa8385d64a9c32243",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3901,6 +4306,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1784",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1784",
+    "cves": [
+      "CVE-2010-1784"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3928,6 +4336,7 @@
     "credit": "sb",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3955,6 +4364,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-0048",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0048",
+    "cves": [
+      "CVE-2010-0048"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -3982,6 +4394,9 @@
     "credit": "Moritz Jodeit of n.runs AG",
     "cve": "CVE-2010-1882",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1882",
+    "cves": [
+      "CVE-2010-1882"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4009,6 +4424,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2553",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2553",
+    "cves": [
+      "CVE-2010-2553"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4036,6 +4454,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2010-2188",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2188",
+    "cves": [
+      "CVE-2010-2188"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4063,6 +4484,9 @@
     "credit": "L.W.Z of team509",
     "cve": "CVE-2010-1900",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1900",
+    "cves": [
+      "CVE-2010-1900"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4090,6 +4514,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1903",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1903",
+    "cves": [
+      "CVE-2010-1903"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4117,6 +4544,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-0049",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0049",
+    "cves": [
+      "CVE-2010-0049"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4144,6 +4574,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1787",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1787",
+    "cves": [
+      "CVE-2010-1787"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4171,6 +4604,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1392",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1392",
+    "cves": [
+      "CVE-2010-1392"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4198,6 +4634,7 @@
     "credit": "Gabriel Menezes Nunes",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4225,6 +4662,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4252,6 +4690,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4279,6 +4718,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4306,6 +4746,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4333,6 +4774,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2871",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2871",
+    "cves": [
+      "CVE-2010-2871"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4360,6 +4804,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2010-2872",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2872",
+    "cves": [
+      "CVE-2010-2872"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4387,6 +4834,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2010-2873",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2873",
+    "cves": [
+      "CVE-2010-2873"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4414,6 +4864,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2874",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2874",
+    "cves": [
+      "CVE-2010-2874"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4441,6 +4894,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2876",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2876",
+    "cves": [
+      "CVE-2010-2876"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4468,6 +4924,7 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4495,6 +4952,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2996",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2996",
+    "cves": [
+      "CVE-2010-2996"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4522,6 +4982,9 @@
     "credit": "Sebastian Apelt, siberas",
     "cve": "CVE-2010-3000",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3000",
+    "cves": [
+      "CVE-2010-3000"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4549,6 +5012,9 @@
     "credit": "HBelite",
     "cve": "CVE-2010-1818",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1818",
+    "cves": [
+      "CVE-2010-1818"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4576,6 +5042,7 @@
     "credit": "Francis Provencher",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4603,6 +5070,9 @@
     "credit": "wushi of team509",
     "cve": "CVE-2010-1806",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1806",
+    "cves": [
+      "CVE-2010-1806"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4630,6 +5100,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-3167",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3167",
+    "cves": [
+      "CVE-2010-3167"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4657,6 +5130,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-3168",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3168",
+    "cves": [
+      "CVE-2010-3168"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4684,6 +5160,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-2760",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2760",
+    "cves": [
+      "CVE-2010-2760"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4711,6 +5190,9 @@
     "credit": "AbdulAziz Hariri of Insight Technologies",
     "cve": "CVE-2010-3007",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3007",
+    "cves": [
+      "CVE-2010-3007"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4738,6 +5220,9 @@
     "credit": "AbdulAziz Hariri of Insight Technologies",
     "cve": "CVE-2010-3008",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3008",
+    "cves": [
+      "CVE-2010-3008"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4765,6 +5250,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-2766",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2766",
+    "cves": [
+      "CVE-2010-2766"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4792,6 +5280,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4819,6 +5308,7 @@
     "credit": "1c239c43f521145fa8385d64a9c32243",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4846,6 +5336,7 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4873,6 +5364,7 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4900,6 +5392,7 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4927,6 +5420,7 @@
     "credit": "Sebastian Apelt (www.siberas.de) Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4954,6 +5448,7 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -4981,6 +5476,7 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5008,6 +5504,7 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5035,6 +5532,7 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 5.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5062,6 +5560,7 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": null,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5089,6 +5588,7 @@
     "credit": "AbdulAziz Hariri",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5116,6 +5616,7 @@
     "credit": "1c239c43f521145fa8385d64a9c32243",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5143,6 +5644,7 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5170,6 +5672,9 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": "CVE-2010-3621",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3621",
+    "cves": [
+      "CVE-2010-3621"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5197,6 +5702,9 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": "CVE-2010-3622",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3622",
+    "cves": [
+      "CVE-2010-3622"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5224,6 +5732,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3632",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3632",
+    "cves": [
+      "CVE-2010-3632"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5251,6 +5762,7 @@
     "credit": "AbdulAziz Hariri",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5278,6 +5790,7 @@
     "credit": "AbdulAziz Hariri Andrea Micalizzi aka rgod",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5305,6 +5818,7 @@
     "credit": "AbdulAziz Hariri",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5332,6 +5846,9 @@
     "credit": "Peter Vreugdenhil ( http://vreugdenhilresearch.nl )",
     "cve": "CVE-2010-3328",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3328",
+    "cves": [
+      "CVE-2010-3328"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5359,6 +5876,9 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": "CVE-2010-1883",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1883",
+    "cves": [
+      "CVE-2010-1883"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5386,6 +5906,9 @@
     "credit": "Oleksandr Mirosh",
     "cve": "CVE-2010-3225",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3225",
+    "cves": [
+      "CVE-2010-3225"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5413,6 +5936,7 @@
     "credit": "AbdulAziz Hariri",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5440,6 +5964,9 @@
     "credit": "Sami Koivu",
     "cve": "CVE-2010-2419",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2419",
+    "cves": [
+      "CVE-2010-2419"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5467,6 +5994,9 @@
     "credit": "Matthias Kaiser (mka)",
     "cve": "CVE-2010-3563",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3563",
+    "cves": [
+      "CVE-2010-3563"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5494,6 +6024,9 @@
     "credit": "Intevydis http://intevydis.com",
     "cve": "CVE-2010-3571",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3571",
+    "cves": [
+      "CVE-2010-3571"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5521,6 +6054,9 @@
     "credit": "Intevydis http://intevydis.com",
     "cve": "CVE-2010-3566",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3566",
+    "cves": [
+      "CVE-2010-3566"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5548,6 +6084,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3565",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3565",
+    "cves": [
+      "CVE-2010-3565"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5575,6 +6114,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2010-3552",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3552",
+    "cves": [
+      "CVE-2010-3552"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5602,6 +6144,9 @@
     "credit": "Anonymous Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2010-3555",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3555",
+    "cves": [
+      "CVE-2010-3555"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5629,6 +6174,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3559",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3559",
+    "cves": [
+      "CVE-2010-3559"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5656,6 +6204,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2998",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2998",
+    "cves": [
+      "CVE-2010-2998"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5683,6 +6234,9 @@
     "credit": "CHkr_D591",
     "cve": "CVE-2010-3747",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3747",
+    "cves": [
+      "CVE-2010-3747"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5710,6 +6264,9 @@
     "credit": "Sean de Regge",
     "cve": "CVE-2010-3749",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3749",
+    "cves": [
+      "CVE-2010-3749"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5737,6 +6294,9 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": "CVE-2010-3750",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3750",
+    "cves": [
+      "CVE-2010-3750"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5764,6 +6324,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3751",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3751",
+    "cves": [
+      "CVE-2010-3751"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5791,6 +6354,7 @@
     "credit": "AbdulAziz Hariri",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5818,6 +6382,7 @@
     "credit": "Sebastian Apelt (sebastian.apelt@siberas.de)",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5845,6 +6410,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5872,6 +6438,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5899,6 +6466,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2008-2154",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2008-2154",
+    "cves": [
+      "CVE-2008-2154"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5926,6 +6496,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-3183",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3183",
+    "cves": [
+      "CVE-2010-3183"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5953,6 +6526,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-0112",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0112",
+    "cves": [
+      "CVE-2010-0112"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -5980,6 +6556,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-0112",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0112",
+    "cves": [
+      "CVE-2010-0112"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6007,6 +6586,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-0112",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0112",
+    "cves": [
+      "CVE-2010-0112"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6034,6 +6616,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-0112",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0112",
+    "cves": [
+      "CVE-2010-0112"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6061,6 +6646,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-0112",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0112",
+    "cves": [
+      "CVE-2010-0112"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6088,6 +6676,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-0112",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0112",
+    "cves": [
+      "CVE-2010-0112"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6115,6 +6706,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-0112",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0112",
+    "cves": [
+      "CVE-2010-0112"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6142,6 +6736,9 @@
     "credit": "binaryproof Aniway (Aniway.Anyway@gmail.com) Anonymous",
     "cve": "CVE-2010-3655",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3655",
+    "cves": [
+      "CVE-2010-3655"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6169,6 +6766,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-4090",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4090",
+    "cves": [
+      "CVE-2010-4090"
+    ],
     "cvss": 7.5,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6196,6 +6796,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6223,6 +6824,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6250,6 +6852,7 @@
     "credit": "Davy Douhine",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 6.4,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6277,6 +6880,9 @@
     "credit": "sb",
     "cve": "CVE-2010-3040",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3040",
+    "cves": [
+      "CVE-2010-3040"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6304,6 +6910,9 @@
     "credit": "sb",
     "cve": "CVE-2010-3040",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3040",
+    "cves": [
+      "CVE-2010-3040"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6331,6 +6940,9 @@
     "credit": "sb",
     "cve": "CVE-2010-3040",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3040",
+    "cves": [
+      "CVE-2010-3040"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6358,6 +6970,9 @@
     "credit": "sb",
     "cve": "CVE-2010-3040",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3040",
+    "cves": [
+      "CVE-2010-3040"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6385,6 +7000,7 @@
     "credit": "AbdulAziz Hariri",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6412,6 +7028,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6439,6 +7056,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6466,6 +7084,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6493,6 +7112,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6520,6 +7140,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6547,6 +7168,7 @@
     "credit": "Francis Provencher for Protek Researchh Lab's",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6574,6 +7196,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6601,6 +7224,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-0515",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0515",
+    "cves": [
+      "CVE-2010-0515"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6628,6 +7254,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2573",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2573",
+    "cves": [
+      "CVE-2010-2573"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6655,6 +7284,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3335",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3335",
+    "cves": [
+      "CVE-2010-3335"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6682,6 +7314,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6709,6 +7342,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-1843",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1843",
+    "cves": [
+      "CVE-2010-1843"
+    ],
     "cvss": 7.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6736,6 +7372,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3793",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3793",
+    "cves": [
+      "CVE-2010-3793"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6763,6 +7402,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2010-3789",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3789",
+    "cves": [
+      "CVE-2010-3789"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6790,6 +7432,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3794",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3794",
+    "cves": [
+      "CVE-2010-3794"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6817,6 +7462,9 @@
     "credit": "Damian Put Procyun",
     "cve": "CVE-2010-3788",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3788",
+    "cves": [
+      "CVE-2010-3788"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6844,6 +7492,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3795",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3795",
+    "cves": [
+      "CVE-2010-3795"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6871,6 +7522,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3791",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3791",
+    "cves": [
+      "CVE-2010-3791"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6898,6 +7552,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3792",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3792",
+    "cves": [
+      "CVE-2010-3792"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6925,6 +7582,9 @@
     "credit": "Anonymous gwslabs.com Anonymous",
     "cve": "CVE-2010-4321",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4321",
+    "cves": [
+      "CVE-2010-4321"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6952,6 +7612,9 @@
     "credit": "J23 (http://twitter.com/HansJ23)",
     "cve": "CVE-2010-3812",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3812",
+    "cves": [
+      "CVE-2010-3812"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -6979,6 +7642,9 @@
     "credit": "Moritz Jodeit of n.runs AG",
     "cve": "CVE-2010-1508",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-1508",
+    "cves": [
+      "CVE-2010-1508"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7006,6 +7672,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2010-3801",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3801",
+    "cves": [
+      "CVE-2010-3801"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7033,6 +7702,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-3802",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3802",
+    "cves": [
+      "CVE-2010-3802"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7060,6 +7732,9 @@
     "credit": "Damian Put Procyun Andrzej Dyjak",
     "cve": "CVE-2010-3800",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3800",
+    "cves": [
+      "CVE-2010-3800"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7087,6 +7762,9 @@
     "credit": "Moritz Jodeit of n.runs AG",
     "cve": "CVE-2010-3800",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3800",
+    "cves": [
+      "CVE-2010-3800"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7114,6 +7792,9 @@
     "credit": "AbdulAziz Hariri",
     "cve": "CVE-2010-3984",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3984",
+    "cves": [
+      "CVE-2010-3984"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7141,6 +7822,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-3766",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3766",
+    "cves": [
+      "CVE-2010-3766"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7168,6 +7852,9 @@
     "credit": "regenrecht",
     "cve": "CVE-2010-3767",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3767",
+    "cves": [
+      "CVE-2010-3767"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7195,6 +7882,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-4375",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4375",
+    "cves": [
+      "CVE-2010-4375"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7222,6 +7912,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2010-4395",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4395",
+    "cves": [
+      "CVE-2010-4395"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7249,6 +7942,9 @@
     "credit": "Anonymous Hossein Lotfi",
     "cve": "CVE-2010-4384",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4384",
+    "cves": [
+      "CVE-2010-4384"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7276,6 +7972,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-4397",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4397",
+    "cves": [
+      "CVE-2010-4397"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7303,6 +8002,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2997",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2997",
+    "cves": [
+      "CVE-2010-2997"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7330,6 +8032,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-4376",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4376",
+    "cves": [
+      "CVE-2010-4376"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7357,6 +8062,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-4377",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4377",
+    "cves": [
+      "CVE-2010-4377"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7384,6 +8092,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-2999",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-2999",
+    "cves": [
+      "CVE-2010-2999"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7411,6 +8122,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-4378",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4378",
+    "cves": [
+      "CVE-2010-4378"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7438,6 +8152,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-4396",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4396",
+    "cves": [
+      "CVE-2010-4396"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7465,6 +8182,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-4388",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4388",
+    "cves": [
+      "CVE-2010-4388"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7492,6 +8212,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-4388",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4388",
+    "cves": [
+      "CVE-2010-4388"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7519,6 +8242,9 @@
     "credit": "Anonymous",
     "cve": "CVE-2010-4388",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4388",
+    "cves": [
+      "CVE-2010-4388"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7546,6 +8272,9 @@
     "credit": "Damian Put",
     "cve": "CVE-2010-4389",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4389",
+    "cves": [
+      "CVE-2010-4389"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7573,6 +8302,9 @@
     "credit": "Sebastian Apelt & Andreas Schmidt (www.siberas.de)",
     "cve": "CVE-2010-4392",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4392",
+    "cves": [
+      "CVE-2010-4392"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7600,6 +8332,9 @@
     "credit": "Sebastian Apelt (www.siberas.de)",
     "cve": "CVE-2010-4391",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4391",
+    "cves": [
+      "CVE-2010-4391"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7627,6 +8362,9 @@
     "credit": "AbdulAziz Hariri",
     "cve": "CVE-2010-4394",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4394",
+    "cves": [
+      "CVE-2010-4394"
+    ],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7654,6 +8392,7 @@
     "credit": "sb",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7681,6 +8420,7 @@
     "credit": "sb",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7708,6 +8448,7 @@
     "credit": "Francis Provencher for Protek Researchh Lab's",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7735,6 +8476,9 @@
     "credit": "Oleksandr Mirosh",
     "cve": "CVE-2010-3937",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3937",
+    "cves": [
+      "CVE-2010-3937"
+    ],
     "cvss": 6.8,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7762,6 +8506,9 @@
     "credit": "Oleksandr Mirosh",
     "cve": "CVE-2010-3964",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3964",
+    "cves": [
+      "CVE-2010-3964"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7789,6 +8536,9 @@
     "credit": "Stephen Fewer of Harmony Security (www.harmonysecurity.com)",
     "cve": "CVE-2010-3345",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3345",
+    "cves": [
+      "CVE-2010-3345"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7816,6 +8566,9 @@
     "credit": "Peter Vreugdenhil ( http://vreugdenhilresearch.nl )",
     "cve": "CVE-2010-3346",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-3346",
+    "cves": [
+      "CVE-2010-3346"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7843,6 +8596,7 @@
     "credit": "Alexandr Polyakov, Alexey Sintsov from Digital Security Research Group",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7870,6 +8624,9 @@
     "credit": "Andrea Micalizzi aka rgod",
     "cve": "CVE-2010-0114",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-0114",
+    "cves": [
+      "CVE-2010-0114"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7897,6 +8654,9 @@
     "credit": "Tenable Network Security Andrea Micalizzi aka rgod SilentSignal Anonymous Anonymous Anonymous Anonymous",
     "cve": "CVE-2010-4113",
     "cve_url": "https://www.cve.org/CVERecord?id=CVE-2010-4113",
+    "cves": [
+      "CVE-2010-4113"
+    ],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7924,6 +8684,7 @@
     "credit": "AbdulAziz Hariri of ThirdEyeTesters",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7951,6 +8712,7 @@
     "credit": "Ruben Santamarta",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -7978,6 +8740,7 @@
     "credit": "Ivan Rodriguez Almuina",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8005,6 +8768,7 @@
     "credit": "Ivan Rodriguez Almuina",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8032,6 +8796,7 @@
     "credit": "Ivan Rodriguez Almuina",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8059,6 +8824,7 @@
     "credit": "Ivan Rodriguez Almuina",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8086,6 +8852,7 @@
     "credit": "Ivan Rodriguez Almuina",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8113,6 +8880,7 @@
     "credit": "Ivan Rodriguez Almuina",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 9.0,
     "cvss_vector": null,
     "disclosure_timeline": [
@@ -8140,6 +8908,7 @@
     "credit": "Anonymous",
     "cve": null,
     "cve_url": null,
+    "cves": [],
     "cvss": 10.0,
     "cvss_vector": null,
     "disclosure_timeline": [
