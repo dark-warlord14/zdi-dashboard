@@ -2,7 +2,7 @@
 
 This project is intended for Cloudflare Pages Git integration.
 
-Live site: https://zdi-dashboard.pages.dev/
+Live site: https://zdi.aivault.securityjunky.com/
 
 ## GitHub
 
