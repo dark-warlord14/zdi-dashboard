@@ -12,6 +12,8 @@ const App = {
 
     async init() {
         this.md = window.markdownit({ html: false, linkify: true, breaks: true });
+        const year = document.querySelector('[data-year]');
+        if (year) year.textContent = new Date().getFullYear();
         await this.loadData();
         window.addEventListener('hashchange', () => this.route());
         this.route();
@@ -32,13 +34,29 @@ const App = {
 
     route() {
         const hash = location.hash || '#/published';
-        document.querySelectorAll('.nav-link').forEach(link => {
-            link.classList.toggle('active', hash.startsWith(`#/${link.dataset.nav}`));
+        // An advisory page belongs to the Published tab.
+        const current = hash.startsWith('#/advisory/') ? 'published' : hash.slice(2).split(/[/?]/)[0];
+        document.querySelectorAll('.sd-tabs a[data-nav]').forEach(link => {
+            if (link.dataset.nav === current) link.setAttribute('aria-current', 'page');
+            else link.removeAttribute('aria-current');
         });
         if (hash.startsWith('#/advisory/')) return this.showDetail(hash.split('/')[2]);
-        if (hash.startsWith('#/stats')) return this.showStats();
-        if (hash.startsWith('#/upcoming')) return this.showList('upcoming');
+        if (hash.startsWith('#/stats')) { this.setTitle('Stats'); return this.showStats(); }
+        if (hash.startsWith('#/upcoming')) { this.setTitle('Upcoming'); return this.showList('upcoming'); }
+        this.setTitle('');
         return this.showList('published');
+    },
+
+    // Browser tab title: "<page> · ZDI advisories", or the site title on the first page.
+    setTitle(page) {
+        const site = 'ZDI advisories';
+        document.title = page ? `${page} · ${site}` : `${site} · Shantanu Ghumade`;
+    },
+
+    // A click anywhere on a row opens it. A click on the link itself, or with a modifier key, is left to the browser.
+    rowClick(event, href) {
+        if (event.target.closest('a') || event.metaKey || event.ctrlKey || event.shiftKey) return;
+        location.hash = href;
     },
 
     resetListStateIfNeeded(kind) {
@@ -63,9 +81,7 @@ const App = {
         const vendors = [...new Set(records.map(r => r.vendor).filter(Boolean))].sort();
 
         document.getElementById('app').innerHTML = `
-            <div class="tabs-title">
-                <h1>${kind === 'published' ? 'Published Advisories' : 'Upcoming Advisories'}</h1>
-            </div>
+            <h1 class="sd-h1">${kind === 'published' ? 'Published advisories' : 'Upcoming advisories'}</h1>
             <div class="stats-bar sd-stats">
                 ${Components.statCard('Published', this.published.length)}
                 ${Components.statCard('Upcoming', this.upcoming.length)}
@@ -73,7 +89,7 @@ const App = {
                 ${Components.statCard(kind === 'published' ? 'Published vendor names' : 'Upcoming vendor names', vendors.length)}
             </div>
             ${this.filtersHtml(kind, vendors)}
-            <div class="result-count">Showing ${page.length} of ${filtered.length} records</div>
+            <div class="result-count">${filtered.length ? `Showing ${(this.currentPage - 1) * this.pageSize + 1}–${(this.currentPage - 1) * this.pageSize + page.length} of ${filtered.length} advisories` : 'No advisories match your filters.'}</div>
             <div class="table-wrapper sd-table-wrap">${kind === 'published' ? this.publishedTable(page) : this.upcomingTable(page)}</div>
             <div id="pagination"></div>
         `;
@@ -110,7 +126,7 @@ const App = {
                         <option value="due_soon" ${this.filters.deadline === 'due_soon' ? 'selected' : ''}>Due soon</option>
                         <option value="future" ${this.filters.deadline === 'future' ? 'selected' : ''}>Future</option>
                     </select>`}
-                <button class="outline sd-btn-quiet" onclick="App.clearFilters()">Clear</button>
+                ${Object.values(this.filters).some(Boolean) ? `<button class="sd-btn-quiet" onclick="App.clearFilters()">Clear filters</button>` : ''}
             </div>
         `;
     },
@@ -137,20 +153,16 @@ const App = {
 
     publishedTable(records) {
         return `<table class="sd-table"><thead><tr>
-            ${this.th('zdi_id', 'ZDI ID')} ${this.th('vendor', 'Vendor')} ${this.th('cve', 'CVE')} ${this.th('cvss', 'CVSS')}
-            ${this.th('published_date', 'Published')} ${this.th('updated_date', 'Updated')} ${this.th('title', 'Title')}
+            ${this.th('zdi_id', 'ZDI ID')} ${this.th('title', 'Title')} ${this.th('vendor', 'Vendor')} ${this.th('cve', 'CVE')}
+            ${this.th('cvss', 'CVSS')} ${this.th('published_date', 'Published')}
         </tr></thead><tbody>${records.map(r => `
-            <tr onclick="location.hash='#/advisory/${r.zdi_id}'">
+            <tr data-href="#/advisory/${r.zdi_id}" onclick="App.rowClick(event, '#/advisory/${r.zdi_id}')">
                 <td class="id-cell sd-num">${Components.escapeHtml(r.zdi_id)}</td>
+                <td class="title-cell"><a class="sd-rowlink" href="#/advisory/${r.zdi_id}">${Components.escapeHtml(r.title)}</a></td>
                 <td>${Components.escapeHtml(r.vendor || 'N/A')}</td>
                 <td class="sd-num">${Components.escapeHtml(r.cve || 'N/A')}</td>
                 <td>${Components.cvssBadge(r.cvss)}</td>
                 <td class="sd-num">${Components.formatDate(r.published_date)}</td>
-                <td class="sd-num">${Components.formatDate(r.updated_date)}</td>
-                <td class="title-cell">
-                    <div>${Components.escapeHtml(r.title)}</div>
-                    ${r.description_snippet ? `<p class="description-snippet">${Components.escapeHtml(r.description_snippet)}</p>` : ''}
-                </td>
             </tr>`).join('')}</tbody></table>`;
     },
 
@@ -170,7 +182,7 @@ const App = {
     },
 
     th(field, label) {
-        const arrow = this.currentSort.field === field ? (this.currentSort.dir === 'asc' ? ' ▲' : ' ▼') : '';
+        const arrow = this.currentSort.field === field ? (this.currentSort.dir === 'asc' ? ' ▲' : ' ▼') : ' ↕';
         return `<th class="sortable" onclick="App.onSort('${field}')">${label}${arrow}</th>`;
     },
 
@@ -231,7 +243,7 @@ const App = {
     async showDetail(id) {
         const app = document.getElementById('app');
         app.innerHTML = '<p class="loading-initial">Loading advisory...</p>';
-        const notFound = () => { app.innerHTML = '<div class="panel">Advisory detail not found.</div>'; };
+        const notFound = () => { app.innerHTML = '<a href="#/published" class="sd-back">Back to advisories</a><p>Advisory not found.</p>'; };
 
         const indexRecord = (this.index || []).find(r => r.id === id);
         const year = indexRecord && indexRecord.published_date ? indexRecord.published_date.slice(0, 4) : null;
@@ -244,19 +256,33 @@ const App = {
         const detail = chunk[id];
         if (!detail) return notFound();
 
-        const markdown = this.detailMarkdown(detail);
+        this.setTitle(`${detail.zdi_id}: ${detail.title}`);
+        const list = values => (values || []).join(', ');
+        const metaItems = [
+            this.meta('ZDI ID', detail.zdi_id),
+            this.meta('ZDI-CAN', detail.zdi_can),
+            this.meta('CVE', this.cveText(detail)),
+            `<div><dt>CVSS</dt><dd>${Components.cvssBadge(detail.cvss)}</dd></div>`,
+            this.meta('Vendor', list(detail.affected_vendors)),
+            this.meta('Product', list(detail.affected_products)),
+            this.meta('Published', detail.advisory_date),
+            this.meta('Updated', detail.updated_date),
+            this.meta('Credit', detail.credit),
+            this.meta('CVSS vector', detail.cvss_vector),
+        ];
         app.innerHTML = `
-            <div class="detail-layout">
-                <article class="panel markdown">${this.md.render(markdown)}</article>
-                <aside class="panel meta-list">
-                    ${this.meta('ZDI ID', detail.zdi_id)}
-                    ${this.meta('ZDI-CAN', detail.zdi_can)}
-                    ${this.meta('CVE', this.cveText(detail))}
-                    ${this.meta('CVSS', detail.cvss)}
-                    ${this.meta('Vendor', (detail.affected_vendors || []).join(', '))}
-                    <a class="outline sd-btn-quiet" href="${detail.source_url}" target="_blank" rel="noopener">Source</a>
-                    <a class="outline sd-btn-quiet" href="/data/advisories/${year}.json">JSON</a>
-                </aside>
+            <div class="sd-detail">
+                <a href="#/published" class="sd-back">Back to advisories</a>
+                <div class="report-header">
+                    <h1 class="sd-h1">${Components.escapeHtml(detail.zdi_id)}: ${Components.escapeHtml(detail.title)}</h1>
+                    <a class="sd-link" href="${Components.escapeHtml(detail.source_url)}" target="_blank" rel="noopener">View on zerodayinitiative.com</a>
+                </div>
+                <dl class="sd-meta">${metaItems.join('')}</dl>
+                <div class="markdown sd-prose">${this.md.render(this.detailMarkdown(detail))}</div>
+                <hr>
+                <div class="detail-files">
+                    <a class="sd-btn-quiet" href="/data/advisories/${year}.json">${year}.json</a>
+                </div>
             </div>
         `;
     },
@@ -266,68 +292,103 @@ const App = {
     },
 
     detailMarkdown(detail) {
-        const lines = [
-            `# ${detail.zdi_id}: ${detail.title}`,
-            '',
-            '## Metadata',
-            '',
-            `- **ZDI ID:** ${detail.zdi_id || 'N/A'}`,
-            `- **ZDI-CAN:** ${detail.zdi_can || 'N/A'}`,
-            `- **Date:** ${detail.advisory_date || 'N/A'}`,
-            `- **Updated:** ${detail.updated_date || 'N/A'}`,
-            `- **CVE:** ${this.cveText(detail) || 'N/A'}`,
-            `- **CVSS:** ${detail.cvss ?? 'N/A'}`,
-            `- **CVSS Vector:** ${detail.cvss_vector || 'N/A'}`,
-            `- **Affected Vendors:** ${(detail.affected_vendors || []).join(', ') || 'N/A'}`,
-            `- **Affected Products:** ${(detail.affected_products || []).join(', ') || 'N/A'}`,
-            `- **Credit:** ${detail.credit || 'N/A'}`,
-            `- **Source:** ${detail.source_url}`,
-            '',
-        ];
+        // The title and the fields are shown above the text, so only the body goes here.
+        const lines = [];
         if (detail.vulnerability_details) {
-            lines.push('## Vulnerability Details', '', detail.vulnerability_details, '');
+            lines.push('## Vulnerability details', '', detail.vulnerability_details, '');
         }
         if (detail.additional_details) {
-            lines.push('## Additional Details', '', detail.additional_details, '');
+            lines.push('## Additional details', '', detail.additional_details, '');
         }
         if ((detail.disclosure_timeline || []).length) {
-            lines.push('## Disclosure Timeline', '', ...detail.disclosure_timeline.map(item => `- ${item}`), '');
+            lines.push('## Disclosure timeline', '', ...detail.disclosure_timeline.map(item => `- ${item}`), '');
         }
         return lines.join('\n');
     },
 
     meta(label, value) {
-        return `<div><span class="meta-label">${Components.escapeHtml(label)}</span><span class="meta-value">${Components.escapeHtml(value || 'N/A')}</span></div>`;
+        return `<div><dt>${Components.escapeHtml(label)}</dt><dd>${Components.escapeHtml(value || 'N/A')}</dd></div>`;
     },
 
     showStats() {
         const stats = this.stats || {};
         document.getElementById('app').innerHTML = `
-            <div class="tabs-title"><h1>Stats</h1></div>
+            <h1 class="sd-h1">Stats</h1>
             <div class="stats-bar sd-stats">
                 ${Components.statCard('Published', stats.total_published || this.published.length)}
                 ${Components.statCard('Upcoming', stats.total_upcoming || this.upcoming.length)}
                 ${Components.statCard('CVSS 7+ (all)', stats.high_cvss || 0)}
                 ${Components.statCard('With CVE', stats.cve_coverage || 0)}
             </div>
-            <div class="chart-grid">
-                <div class="panel"><canvas id="vendorsChart"></canvas></div>
-                <div class="panel"><canvas id="yearsChart"></canvas></div>
+            <div class="sd-charts">
+                <section class="sd-chart"><h2 class="sd-chart-title">Published by year</h2><div class="sd-chart-body"><canvas id="yearsChart"></canvas></div></section>
+                <section class="sd-chart"><h2 class="sd-chart-title">Top vendors</h2><div class="sd-chart-body"><canvas id="vendorsChart"></canvas></div></section>
+                <section class="sd-chart"><h2 class="sd-chart-title">CVSS distribution</h2><div class="sd-chart-body"><canvas id="cvssChart"></canvas></div></section>
+                <section class="sd-chart"><h2 class="sd-chart-title">Upcoming by vendor</h2><div class="sd-chart-body"><canvas id="upcomingChart"></canvas></div></section>
             </div>
         `;
-        this.renderBarChart('vendorsChart', Components.topEntries(stats.by_vendor, 12), 'Top vendors');
-        this.renderBarChart('yearsChart', Components.sortedEntries(stats.by_year), 'Published by year');
+        this.renderCharts();
     },
 
-    renderBarChart(id, entries, label) {
-        const ctx = document.getElementById(id);
-        if (!ctx || !window.Chart) return;
-        new Chart(ctx, {
-            type: 'bar',
-            data: { labels: entries.map(e => e[0]), datasets: [{ label, data: entries.map(e => e[1]) }] },
-            options: { responsive: true, plugins: { legend: { display: false } } }
-        });
+    renderCharts() {
+        if (!window.Chart) return;
+        const stats = this.stats || {};
+        (this.charts || []).forEach(chart => chart.destroy());
+        this.charts = [];
+
+        // Colors come from the shared design tokens, so the charts follow the theme.
+        const c = name => getComputedStyle(document.documentElement).getPropertyValue('--sd-' + name).trim();
+        Chart.defaults.color = c('muted');
+        Chart.defaults.borderColor = c('border');
+        Chart.defaults.font.family = "'Geist', -apple-system, sans-serif";
+        Chart.defaults.font.size = 11;
+        Chart.defaults.maintainAspectRatio = false;
+        Chart.defaults.plugins.legend.position = 'bottom';
+        Chart.defaults.plugins.legend.labels.boxWidth = 10;
+        Chart.defaults.plugins.legend.labels.boxHeight = 10;
+
+        const bar = (id, entries, label, horizontal) => {
+            const ctx = document.getElementById(id);
+            if (!ctx || !entries.length) return;
+            this.charts.push(new Chart(ctx, {
+                type: 'bar',
+                data: { labels: entries.map(e => e[0]), datasets: [{ label, data: entries.map(e => e[1]), backgroundColor: c('accent'), borderRadius: 4, borderSkipped: false }] },
+                options: { responsive: true, indexAxis: horizontal ? 'y' : 'x', plugins: { legend: { display: false } } }
+            }));
+        };
+        bar('yearsChart', Components.sortedEntries(stats.by_year), 'Advisories');
+        bar('vendorsChart', Components.topEntries(stats.by_vendor, 12), 'Advisories', true);
+
+        const count = records => {
+            const out = {};
+            records.forEach(r => { const k = r.vendor || 'Unknown'; out[k] = (out[k] || 0) + 1; });
+            return out;
+        };
+        bar('upcomingChart', Components.topEntries(count(this.upcoming || []), 10), 'Upcoming', true);
+
+        const bands = { critical: 0, high: 0, medium: 0, low: 0, unknown: 0 };
+        (this.published || []).forEach(r => { bands[Components.cvssBand(r.cvss)] += 1; });
+        const ctx = document.getElementById('cvssChart');
+        if (ctx) {
+            this.charts.push(new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Critical', 'High', 'Medium', 'Low', 'No score'],
+                    datasets: [{
+                        data: [bands.critical, bands.high, bands.medium, bands.low, bands.unknown],
+                        backgroundColor: [c('sev-critical'), c('sev-high'), c('sev-medium'), c('sev-low'), c('border-strong')],
+                        borderColor: c('bg'), borderWidth: 2,
+                    }]
+                },
+                options: { responsive: true },
+            }));
+        }
     }
 };
+
+// Chart.js reads its colors once, so redraw when the theme or mode changes.
+document.addEventListener('sd:themechange', () => {
+    if ((location.hash || '').startsWith('#/stats')) App.renderCharts();
+});
 
 document.addEventListener('DOMContentLoaded', () => App.init());
