@@ -48,18 +48,22 @@ const Components = {
         return value || 'N/A';
     },
 
+    // Same page buttons as the Chromium VRP archive: Prev, "Page 2 of 9", Next.
     pagination(current, total, onClick) {
         const wrap = document.createElement('div');
-        wrap.className = 'pagination';
-        const start = Math.max(1, current - 2);
-        const end = Math.min(total, current + 2);
-        for (let page = start; page <= end; page++) {
-            const button = document.createElement('button');
-            button.textContent = String(page);
-            button.className = page === current ? 'active' : '';
-            button.onclick = () => onClick(page);
-            wrap.appendChild(button);
-        }
+        wrap.className = 'sd-pager';
+        const button = (text, page, disabled) => {
+            const el = document.createElement('button');
+            el.className = 'sd-btn-quiet';
+            el.textContent = text;
+            el.disabled = disabled;
+            el.onclick = () => onClick(page);
+            return el;
+        };
+        const info = document.createElement('span');
+        info.className = 'sd-pager-info';
+        info.textContent = `Page ${current} of ${total}`;
+        wrap.append(button('Prev', current - 1, current <= 1), info, button('Next', current + 1, current >= total));
         return wrap;
     }
 };

@@ -24,7 +24,7 @@ def test_ui_assets_and_agent_files_exist():
 def test_index_exposes_published_upcoming_and_agents():
     html = (ROOT / "ui" / "index.html").read_text(encoding="utf-8")
 
-    assert "ZDI Advisories" in html
+    assert "ZDI advisories" in html
     assert 'data-nav="published"' in html
     assert 'data-nav="upcoming"' in html
     assert "/skill.md" in html
